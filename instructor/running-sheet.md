@@ -8,10 +8,9 @@ Not part of the website. Walk through it with the slides open (`quarto preview`,
 
 - [ ] Exercises download: zip `exercises/` and fix the link in `pre-work.qmd` (it's still a TODO)
 - [ ] Check survey answers: who uses which AI tools, who installed Codex or Claude Code
-- [ ] "Things I've made" screenshots and links (`1b`): course sites, CV, website
 - [ ] Rehearse and record the session 2 demo (`2a`) as a backup
 - [ ] Demo folder ready: your own copy of `exercises/eurovision` with `add-later/_quarto.yml` copied in, plus a saved copy next to it
-- [ ] Test Positron on a clean machine: Preview button, "Select for Compare", Ctrl+Space in YAML
+- [ ] Test Positron on a clean machine: Preview button, "Select for Compare"
 - [ ] Look at the dense slides at projector size: `1c` "YAML validation", `2d` "Anatomy of a website", `2a` "The ladder"
 
 On the day: arrive 08:30 for drop-in setup help.
@@ -39,7 +38,7 @@ On the day: arrive 08:30 for drop-in setup help.
 | Slide | Do |
 |---|---|
 | Quarto ... (×2) | Horst schematic. One source, many outputs; works in any editor |
-| Things I've made: course sites, CV, website | About 3 minutes total. Screenshots are TODO |
+| Things I've made: course sites, website | About 3 minutes total. Live iframes: AEA workshop site, cynthiahqy.com |
 | More: the Quarto gallery | Point to it, don't browse |
 
 ### 09:20–09:35 · Render your first document · `1b-quarto`
@@ -63,8 +62,8 @@ On the day: arrive 08:30 for drop-in setup help.
 | Basic components | YAML, Markdown, code |
 | YAML metadata | Indentation matters: set up debugging |
 | Why YAML? | Instead of command-line flags |
-| Change one line of YAML | **My turn:** HTML, Typst, Word side by side |
-| YAML completion | Ctrl+Space in the header |
+| One source, many formats | **My turn:** add typst and docx to the YAML, render, open all three side by side |
+| YAML completion | Start typing in the header; Positron suggests options |
 | Code cells and `#|` options | The four options in the table |
 | Cross-references, citations, inline code | Numbers from code: comes back in session 2 |
 | Exercise 1.2 | **Your turn** (12 min) |

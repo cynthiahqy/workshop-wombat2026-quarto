@@ -27,23 +27,27 @@ is an open-source scientific and technical publishing system built on [Pandoc](h
 
 ## Things I've made: course sites
 
-::: notes
-TODO: screenshot + link. LMU StatProg course sites: slides, practicals, quizzes. Reused and updated every term.
-About 3 minutes for all three examples.
-:::
+[cynthiahqy.github.io/monash-quarto-aea](https://cynthiahqy.github.io/monash-quarto-aea/) · [repo](https://github.com/cynthiahqy/monash-quarto-aea)
 
-## Things I've made: my CV
+```{=html}
+<iframe src="https://cynthiahqy.github.io/monash-quarto-aea/" width="100%" height="500" style="border: 1px solid #123233;" title="Meeting AEA Replication Standards using Quarto workshop site"></iframe>
+```
 
 ::: notes
-TODO: screenshot + link. One source → HTML and PDF (typst-academicv extension). Update it without reformatting.
+2023 Monash workshop on AEA replication standards: the starting point for today's slides. Slides, exercises and pages all in one Quarto website.
+About 3 minutes for both examples.
 :::
 
 ## Things I've made: my website
 
 [cynthiahqy.com](https://www.cynthiahqy.com)
 
+```{=html}
+<iframe src="https://www.cynthiahqy.com" width="100%" height="500" style="border: 1px solid #123233;" title="Cynthia Huang's website"></iframe>
+```
+
 ::: notes
-TODO: screenshot. Website and blog, branded with _brand.yml.
+Website and blog, branded with _brand.yml.
 :::
 
 ## More: the Quarto gallery
@@ -137,7 +141,9 @@ Output: report.html (and report.docx) next to report.qmd, plus a report_files/ f
 
 ## Basic components
 
-````markdown
+:::: columns
+::: {.column width="55%"}
+````{.markdown code-line-numbers="1-4|6,14|8-12"}
 ---
 title: "Douze Points?"
 format: html
@@ -148,35 +154,52 @@ format: html
 ```{{r}}
 #| label: fig-ranks
 #| fig-cap: "Final placing since 2015."
-ggplot(two, aes(year, rank, colour = artist_country)) + ...
+ggplot(two, aes(year, rank)) + ...
 ```
 
 As @fig-ranks shows, ...
 ````
+:::
 
+::: {.column width="45%"}
+::: incremental
 - **Metadata:** a YAML header between `---` lines
-- **Content:** Markdown text
-- **Code:** run by `knitr` (R) or Jupyter (Python)
+- **Content:** Markdown text: headings, paragraphs, links
+- **Code:** R code cells, run when you render
+:::
+:::
+::::
+
+::: notes
+Step through the highlights: YAML header, then Markdown, then the code cell. Open report.qmd and point to the same three parts.
+:::
 
 ## YAML metadata
 
+:::: columns
+::: {.column width="45%"}
 ```yaml
 key: value
 ```
 
-::: incremental
-- Controls options for the whole document: title, format, table of contents ...
-- No YAML header? Quarto uses the defaults
-- Options differ by format: HTML, PDF, Word
-- **Indentation matters!**
-:::
-
 ```yaml
+title: "Douze Points?"
 format:
   html:
     toc: true
     code-fold: true
 ```
+:::
+
+::: {.column width="55%"}
+::: incremental
+- Options for the whole document: title, format, table of contents ...
+- No YAML header? Quarto uses the defaults
+- Options differ by format: HTML, PDF, Word
+- **Indentation matters!** Two spaces per level
+:::
+:::
+::::
 
 ## Why YAML?
 
@@ -196,7 +219,17 @@ quarto render report.qmd --to html -M toc:true -M code-fold:true
 
 Write it once in the YAML header instead.
 
-## Change one line of YAML
+## One source, many formats
+
+:::: columns
+::: {.column width="45%"}
+Before:
+
+```yaml
+format: html
+```
+
+After:
 
 ```yaml
 format:
@@ -204,15 +237,28 @@ format:
   typst: default
   docx: default
 ```
+:::
+
+::: {.column width="55%"}
+`quarto render report.qmd` now makes:
+
+- `report.html`
+- `report.pdf` (via Typst)
+- `report.docx`
+
+The text and code don't change. You only edit the YAML.
+:::
+::::
 
 ::: notes
-Live demo: render report.qmd to all three formats. Show them side by side.
+The point: switching or adding an output format is a YAML change, not a rewrite. No copy-pasting into Word, no reformatting.
+Live demo: render report.qmd with all three formats and open them side by side.
 Typst is bundled, fast, and easy to customise. Use LaTeX when a journal template needs it.
 :::
 
 ## YAML completion
 
-In Positron, start typing an option in the YAML header and press <kbd>Ctrl + Space</kbd> to see what's available.
+In Positron, start typing an option in the YAML header and it suggests what's available.
 
 More options:
 

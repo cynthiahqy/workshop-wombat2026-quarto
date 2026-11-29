@@ -25,9 +25,8 @@ website:
   page-navigation: true
   open-graph: true
 
-  # TODO: uncomment once the GitHub repo exists
-  # repo-url: https://github.com/cynthiahqy/workshop-wombat2026-quarto
-  # repo-actions: [edit, issue]
+  repo-url: https://github.com/cynthiahqy/workshop-wombat2026-quarto
+  repo-actions: [edit, issue]
 
   sidebar:
     pinned: true
