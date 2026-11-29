@@ -92,13 +92,13 @@ On the day: arrive 08:30 for drop-in setup help.
 | Debugging steps | Render, find the stage, find the line, change one thing, still stuck? |
 | Exercise 1.3 | **Your turn** (8 min) |
 
-**Exercise 1.3 answers** (all tested with Quarto 1.10 and R):
+**Exercise 1.3 answers** (all tested with Quarto 1.10, R and tidyverse):
 
 | File | Error | Fix |
 |---|---|---|
 | `broken-yaml.qmd` | `YAMLException: bad indentation of a mapping entry (7:4)` | Line 7: indent `code-fold: true` by 4 spaces, like `toc` |
-| `missing-package.qmd` | `there is no package called 'ggplot'` … `Quitting from missing-package.qmd:6-11 [setup]` | `library(ggplot2)`. Point out: "not installed or misspelled?" |
-| `bad-path.qmd` | `cannot open the connection` (R doesn't name the file; the backtrace does) | `../eurovision/data/eurovision.csv` |
+| `missing-package.qmd` | `there is no package called 'tidyvese'` … `Quitting from missing-package.qmd:6-11 [setup]` | `library(tidyverse)`. Point out: "not installed, or misspelled?" |
+| `bad-path.qmd` | `'eurovision/data/eurovision.csv' does not exist in current working directory: '.../exercises/debugging'` | `../eurovision/data/eurovision.csv`. The message shows the folder it looked in |
 | *Stretch:* `crossref.qmd` | Renders, with `WARNING ... Unable to resolve crossref @fig-entries`; the text shows `?@fig-entries` | `#| label: fig-entries` |
 
 ### 10:10–10:20 · If time: from document to project · `1d-projects`
@@ -200,7 +200,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | `index.qmd` | `<style>` block moving the TOC: a workaround | Delete it; use `toc-location: left` in `_quarto.yml` |
 | `references.bib` | Wrong year (2021) and URL (`2021-05-18` week). The data is TidyTuesday 2022-05-17 | `year = {2022}`, URL `.../data/2022/2022-05-17` |
 | `votes.qmd` YAML | `output: html_document` is R Markdown syntax; ignored | Delete it (format comes from `_quarto.yml`) |
-| `votes.qmd` text | Typed and wrong: "most points from the United Kingdom, a total of 142". Actual finals 2015–2022: Sweden 75, Poland 60, UK 59 | Inline code: `` `r by_country$from_country[1]` `` and `` `r by_country$points[1]` `` |
+| `votes.qmd` text | Typed and wrong: "most points from the United Kingdom, a total of 142". Actual finals 2015–2022: Sweden 75, Poland 60, UK 59 | Inline code: `` `r by_country$from_country[1]` `` and `` `r by_country$points[1]` `` (`slice_max()` puts the top country first) |
 
 ### 12:10–12:15 · Handout and questions · `2f-wrap-up`
 

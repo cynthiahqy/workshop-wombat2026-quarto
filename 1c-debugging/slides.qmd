@@ -90,7 +90,7 @@ Two spaces per level
 processing file: missing-package.qmd
 2/5 [setup]
 Error in `library()`:
-! there is no package called 'ggplot'
+! there is no package called 'tidyvese'
 
 Quitting from missing-package.qmd:6-11 [setup]
 ```
@@ -101,7 +101,12 @@ Quitting from missing-package.qmd:6-11 [setup]
 ## Paths are relative to the `.qmd`
 
 ```r
-read.csv("data/eurovision.csv")   # looks next to the .qmd file
+read_csv("data/eurovision.csv")   # looks next to the .qmd file
+```
+
+```{.bash}
+! 'eurovision/data/eurovision.csv' does not exist in current
+  working directory: '.../exercises/debugging'.
 ```
 
 - Rendering runs from the folder the `.qmd` is in, not where your terminal is

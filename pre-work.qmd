@@ -31,7 +31,7 @@ Nothing below is required. We'll do it together in session 1.
 ### Packages
 
 ```r
-install.packages(c("rmarkdown", "knitr", "ggplot2"))
+install.packages(c("rmarkdown", "knitr", "tidyverse"))
 ```
 
 ### Download the exercises

@@ -6,8 +6,8 @@ format: html
 ```{r}
 #| label: setup
 #| include: false
-library(ggplot2)
-eurovision <- read.csv("../eurovision/data/eurovision.csv")
+library(tidyverse)
+eurovision <- read_csv("../eurovision/data/eurovision.csv")
 ```
 
 As @fig-entries shows, the contest has grown a lot.
@@ -16,7 +16,8 @@ As @fig-entries shows, the contest has grown a lot.
 #| label: entries
 #| fig-cap: "Number of entries per year."
 #| fig-alt: "Bar chart of the number of Eurovision entries per year."
-ggplot(eurovision, aes(year)) +
+eurovision |>
+  ggplot(aes(year)) +
   geom_bar() +
   theme_minimal()
 ```

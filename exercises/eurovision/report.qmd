@@ -9,16 +9,17 @@ bibliography: references.bib
 ```{r}
 #| label: setup
 #| include: false
-library(ggplot2)
-eurovision <- read.csv("data/eurovision.csv")
-finals <- subset(eurovision, section %in% c("final", "grand-final"))
+library(tidyverse)
+eurovision <- read_csv("data/eurovision.csv")
+finals <- eurovision |>
+  filter(section %in% c("final", "grand-final"))
 ```
 
 ## Introduction
 
 The Eurovision Song Contest has run almost every year since 1956. Australia has competed since 2015. Germany is one of the "Big Five" countries that qualify for the final automatically.
 
-This report uses data on `r length(unique(finals$year))` finals from TidyTuesday.
+This report uses data on `r n_distinct(finals$year)` finals from TidyTuesday.
 
 <!-- Exercise 1.2: cite the data source here using @tidytuesday2022eurovision -->
 
@@ -27,11 +28,11 @@ This report uses data on `r length(unique(finals$year))` finals from TidyTuesday
 ```{r}
 #| label: tbl-winners
 #| tbl-cap: "Eurovision winners, 2012–2022."
-winners <- subset(finals, winner == "TRUE" & year >= 2012,
-                  select = c(year, artist_country, artist, song, total_points))
-winners <- winners[order(-winners$year), ]
-knitr::kable(winners, row.names = FALSE,
-             col.names = c("Year", "Country", "Artist", "Song", "Points"))
+finals |>
+  filter(winner, year >= 2012) |>
+  select(year, artist_country, artist, song, total_points) |>
+  arrange(desc(year)) |>
+  knitr::kable(col.names = c("Year", "Country", "Artist", "Song", "Points"))
 ```
 
 ## Australia vs Germany
@@ -40,9 +41,9 @@ knitr::kable(winners, row.names = FALSE,
 #| label: fig-ranks
 #| fig-cap: "Final placing of Australia and Germany since 2015 (1 = winner)."
 #| fig-alt: "Line chart of final rank by year for Australia and Germany from 2015 to 2022. Australia mostly places in the top 10, while Germany often finishes near last."
-two <- subset(finals, artist_country %in% c("Australia", "Germany") & year >= 2015)
-two$rank <- as.numeric(two$rank)
-ggplot(two, aes(year, rank, colour = artist_country)) +
+finals |>
+  filter(artist_country %in% c("Australia", "Germany"), year >= 2015) |>
+  ggplot(aes(year, rank, colour = artist_country)) +
   geom_line() +
   geom_point(size = 3) +
   scale_y_reverse() +

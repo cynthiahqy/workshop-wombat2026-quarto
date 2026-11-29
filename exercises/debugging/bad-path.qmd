@@ -6,7 +6,8 @@ format: html
 ```{r}
 #| label: setup
 #| include: false
-eurovision <- read.csv("eurovision/data/eurovision.csv")
+library(tidyverse)
+eurovision <- read_csv("eurovision/data/eurovision.csv")
 ```
 
 The data has `r nrow(eurovision)` rows.

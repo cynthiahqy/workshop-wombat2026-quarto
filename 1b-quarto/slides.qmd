@@ -152,8 +152,8 @@ format: html
 ```{{r}}
 #| label: setup
 #| include: false
-library(ggplot2)
-eurovision <- read.csv("data/eurovision.csv")
+library(tidyverse)
+eurovision <- read_csv("data/eurovision.csv")
 ```
 
 ## Introduction
@@ -517,7 +517,7 @@ Same syntax for Python (in Jupyter).
 |---|---|
 | `@fig-ranks` | Figure 1 |
 | `[@tidytuesday2022eurovision]` | (Data Science Learning Community 2022) |
-| `` `r nrow(dat)` `` | 1,500 |
+| `` `r n_distinct(finals$year)` `` | 67 |
 
 Numbers come from code, so they stay right when the data changes.
 

@@ -6,12 +6,13 @@ output: html_document
 ```{r}
 #| label: setup
 #| include: false
-library(ggplot2)
-votes <- read.csv("../eurovision/data/eurovision-votes.csv")
-to_aus <- subset(votes, to_country == "Australia" & semi_final == "f" &
-                   from_country != "Australia")
-by_country <- aggregate(points ~ from_country, data = to_aus, FUN = sum)
-by_country <- head(by_country[order(-by_country$points), ], 10)
+library(tidyverse)
+votes <- read_csv("../eurovision/data/eurovision-votes.csv")
+by_country <- votes |>
+  filter(to_country == "Australia", semi_final == "f",
+         from_country != "Australia") |>
+  summarise(points = sum(points), .by = from_country) |>
+  slice_max(points, n = 10)
 ```
 
 Australia has received the most points from the United Kingdom, a total of 142 points in finals since 2015.
@@ -20,7 +21,8 @@ Australia has received the most points from the United Kingdom, a total of 142 p
 #| label: fig-top10
 #| fig-cap: "Top 10 countries by points given to Australia in finals."
 #| fig-alt: "Horizontal bar chart of the ten countries that gave Australia the most points in Eurovision finals."
-ggplot(by_country, aes(points, reorder(from_country, points))) +
+by_country |>
+  ggplot(aes(points, fct_reorder(from_country, points))) +
   geom_col() +
   labs(x = "Points", y = NULL) +
   theme_minimal()
