@@ -1,0 +1,27 @@
+---
+title: "3. Structure: projects and websites"
+---
+
+*10:45–11:25.* The **structure layer**: turn the report and slides into a project website with navigation and search, and split long documents into included files.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise
+
+1. Copy `add-later/_quarto.yml` into your project folder to make it a website. Keep only the report file for your language.
+2. Add the report and slides to the navbar, and check that search works.
+3. Move one section of the report into `_section.qmd` and include it with `{{</* include _section.qmd */>}}`.
+4. *Stretch:* add a page per country, or turn on `llms-txt: true` and look at what it generates.
+
+## Resources
+
+- [Websites](https://quarto.org/docs/websites/) · [Navigation](https://quarto.org/docs/websites/website-navigation.html)
+- [Includes](https://quarto.org/docs/authoring/includes.html)
+- [llms.txt for websites](https://quarto.org/docs/websites/website-llms.html)
+- [Publishing](https://quarto.org/docs/publishing/)

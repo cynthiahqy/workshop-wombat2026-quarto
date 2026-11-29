@@ -1,0 +1,39 @@
+---
+title: "Wrap-up"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+---
+
+## What we built
+
+One source → report, PDF, Word, slides and a website, and an AI extended it.
+
+## Four layers to take home
+
+| Layer | You set up once | The AI... |
+|---|---|---|
+| Content | `.qmd` | writes only this |
+| Style | `_brand.yml`, templates | never touches it |
+| Structure | `_quarto.yml`, includes | edits one file at a time |
+| Instructions | skills, preferences | follows your rules |
+
+## Checklist
+
+- Ask for Quarto source, not finished files
+- Numbers from code, references from a checked `.bib`
+- Use fixed tools first (Pandoc, DOI lookup), AI for judgement
+- Render, read, repeat; review changes in git
+- Write your rules once as a skill
+
+## Starter kit
+
+::: notes
+Point to starter-kit/ in the repo. TODO: QR code to workshop site.
+:::
+
+## Feedback · Thank you!
+
+::: notes
+TODO: feedback form + QR code; contact details
+:::

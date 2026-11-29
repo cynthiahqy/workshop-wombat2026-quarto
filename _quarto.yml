@@ -1,0 +1,70 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "index.qmd"
+    - "about.qmd"
+    - "pre-work.qmd"
+    - "0[0-5]-*/*.qmd"
+    - "!exercises/"
+    - "!starter-kit/"
+    - "!promo/"
+  resources:
+    - "exercises/**/*"
+    - "starter-kit/**/*"
+
+execute:
+  freeze: auto
+
+website:
+  title: "Introduction to Publishing with Quarto"
+  site-url: https://teaching.cynthiahqy.com/quarto-ai/
+  description: "WOMBAT 2026 tutorial: structure your documents so AI writes less and you check more, with Quarto as the worked example."
+  page-navigation: true
+  open-graph: true
+
+  # TODO: uncomment once the GitHub repo exists
+  # repo-url: https://github.com/cynthiahqy/workshop-wombat2026-quarto
+  # repo-actions: [edit, issue]
+
+  sidebar:
+    pinned: true
+    align: center
+    style: docked
+    search: true
+    collapse-level: 2
+    contents:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: pre-work.qmd
+        text: Pre-work
+      - text: "---"
+      - section: "Workshop"
+        contents:
+          - href: 00-opening/index.qmd
+            text: "Opening: why structure matters"
+          - href: 01-content/index.qmd
+            text: "1. Content: Quarto documents"
+          - href: 02-style/index.qmd
+            text: "2. Style: one source, many formats"
+          - href: 03-structure/index.qmd
+            text: "3. Structure: projects & websites"
+          - href: 04-ai/index.qmd
+            text: "4. Instructions: AI writes, Quarto formats"
+          - href: 05-wrap-up/index.qmd
+            text: "Wrap-up & starter kit"
+
+  page-footer:
+    left: "&copy; 2026 Cynthia Huang · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+    right: "Built with [Quarto](https://quarto.org/)"
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmos
+    toc: true
+    code-copy: true
+    code-overflow: wrap

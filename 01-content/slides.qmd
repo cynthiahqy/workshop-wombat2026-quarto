@@ -1,0 +1,75 @@
+---
+title: "1. Content"
+subtitle: "Quarto documents"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+bibliography: ../references.bib
+---
+
+# How Quarto works
+
+## The pipeline
+
+::: notes
+TODO: diagram. .qmd → knitr (R) / Jupyter (Python) runs code → .md → Pandoc → HTML / Typst / LaTeX / docx / revealjs.
+Adapt from BEX5482 01a-hello-quarto/slides.qmd.
+Key message: everything you write is plain text.
+:::
+
+## Anatomy of a `.qmd`
+
+::: notes
+YAML header, Markdown, code cells. Show the top of report.qmd.
+:::
+
+````markdown
+---
+title: "Douze Points?"
+format: html
+bibliography: references.bib
+---
+
+## Australia vs Germany
+
+```{{r}}
+#| label: fig-ranks
+#| fig-cap: "Final placing since 2015."
+ggplot(two, aes(year, rank, colour = artist_country)) + ...
+```
+
+As @fig-ranks shows, ... [@tidytuesday2022eurovision]
+````
+
+## Code cells and `#|` options
+
+::: notes
+label, echo, include, fig-cap, fig-alt, tbl-cap. Same syntax for R and Python.
+:::
+
+## Cross-references, citations, inline code
+
+::: notes
+`@fig-`, `@tbl-`, `[@key]`; inline `` `r ...` `` / `` `{python} ...` ``.
+:::
+
+## Why this matters when AI writes
+
+- Numbers come from **code**, not typed by the AI
+- References are **keys** to a `.bib` file you checked yourself
+- An AI is bad at typing references: only about half of AI-written BibTeX entries were fully correct [@rao2026bibtex]
+
+::: notes
+Anecdote: while preparing this workshop, the AI I worked with guessed a paper title for a .bib entry. Checking against arXiv caught it.
+:::
+
+# Your turn {background-color="#CCDA51"}
+
+## Exercise 1 {.task}
+
+In `exercises/my-report/`, with your TidyTuesday data:
+
+1. Render it
+2. Add a `.bib` entry for your dataset and cite it
+3. Fill in the table and figure; refer to `@tbl-summary` and `@fig-main`
+4. Write the conclusion, using inline code for at least one number

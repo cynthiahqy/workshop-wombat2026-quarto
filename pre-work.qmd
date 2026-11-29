@@ -1,0 +1,66 @@
+---
+title: "Pre-work"
+---
+
+Please do this **before** the workshop (about 20 minutes). Conference Wi-Fi can be slow. If you get stuck, come to the drop-in setup help from 08:30.
+
+## 1. Install Quarto
+
+- Quarto **1.9** or newer: <https://quarto.org/docs/get-started/>
+- Quarto includes Typst, so **you don't need LaTeX** to make PDFs.
+
+## 2. Install an editor
+
+Pick one: [Positron](https://positron.posit.co/), [RStudio](https://posit.co/download/rstudio-desktop/) or [VS Code](https://code.visualstudio.com/) with the [Quarto extension](https://marketplace.visualstudio.com/items?itemName=quarto.quarto).
+
+## 3. Set up R *or* Python
+
+You only need one.
+
+**R:**
+
+```r
+install.packages(c("rmarkdown", "knitr", "ggplot2"))
+```
+
+**Python:**
+
+```bash
+python3 -m pip install jupyter pandas matplotlib tabulate
+```
+
+## 4. Download the exercises
+
+<!-- TODO: link to zip / GitHub repo once ready -->
+
+Download and unzip the [exercises folder](). It contains a worked demo (`demo-eurovision/`) and the template for your own report (`my-report/`).
+
+## 5. Check it works
+
+In a terminal, inside `exercises/demo-eurovision/`:
+
+```bash
+quarto check
+quarto render report.qmd        # R users
+quarto render report-py.qmd     # Python users
+```
+
+If an HTML file opens with a chart of Eurovision results, you're ready. 🎤
+
+## 6. Pick a TidyTuesday dataset
+
+All morning you'll build a report on a [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset of your choice. Pick one and download it **before** the workshop: see [`exercises/my-report/README.md`](exercises/my-report/README.md) for suggestions and download code.
+
+Can't decide? You can use the Eurovision demo.
+
+## 7. AI tools: nothing to install
+
+You can do every AI exercise in a **web chat** (ChatGPT, Claude, Gemini, Copilot, ...). If you already use an assistant in your editor (e.g. Posit Assistant, GitHub Copilot) or a coding agent (e.g. Claude Code, Codex), bring it along.
+
+## 8. (Optional) Bring your own document
+
+In the last session you can convert a document you actually write into Quarto: a report, paper section, slides, CV or course notes.
+
+- Bring something **non-confidential**, since you may paste it into an AI chat.
+- Bring the **source file** if you can (`.docx`, `.tex`, `.Rmd`, `.ipynb`, `.md`) rather than a PDF.
+- No document? No problem: you'll keep working on your TidyTuesday report.

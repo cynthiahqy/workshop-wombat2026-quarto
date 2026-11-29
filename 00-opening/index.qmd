@@ -1,0 +1,22 @@
+---
+title: "Opening: why structure matters when AI writes"
+---
+
+*09:00–09:15.* Why learn a modular publishing framework when AI can write documents for you? Things made with Quarto, and the four layers we'll build this morning.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise
+
+Quick poll: R or Python? Which AI tools do you use to write?
+
+## Resources
+
+- Helveston (2026), [The Unreasonable Effectiveness of Quarto](https://www.jhelvy.com/blog/2026-05-12-quarto-optimal-claude-output/): token measurements
+- [Quarto gallery](https://quarto.org/docs/gallery/)

@@ -1,0 +1,62 @@
+---
+title: "Douze Points? Australia and Germany at Eurovision"
+author: "Your name"
+date: today
+format: html
+bibliography: references.bib
+jupyter: python3
+---
+
+```{python}
+#| label: setup
+#| include: false
+import pandas as pd
+import matplotlib.pyplot as plt
+from IPython.display import Markdown
+
+eurovision = pd.read_csv("data/eurovision.csv")
+finals = eurovision[eurovision["section"].isin(["final", "grand-final"])]
+```
+
+## Introduction
+
+The Eurovision Song Contest has run almost every year since 1956. Australia has competed since 2015. Germany is one of the "Big Five" countries that qualify for the final automatically.
+
+This report uses data on `{python} finals["year"].nunique()` finals from TidyTuesday.
+
+<!-- Exercise 1: cite the data source here using @tidytuesday2022eurovision -->
+
+## Recent winners
+
+```{python}
+#| label: tbl-winners
+#| tbl-cap: "Eurovision winners, 2012–2022."
+winners = (finals[finals["winner"] & (finals["year"] >= 2012)]
+           [["year", "artist_country", "artist", "song", "total_points"]]
+           .sort_values("year", ascending=False))
+winners.columns = ["Year", "Country", "Artist", "Song", "Points"]
+Markdown(winners.to_markdown(index=False))
+```
+
+## Australia vs Germany
+
+```{python}
+#| label: fig-ranks
+#| fig-cap: "Final placing of Australia and Germany since 2015 (1 = winner)."
+#| fig-alt: "Line chart of final rank by year for Australia and Germany from 2015 to 2022. Australia mostly places in the top 10, while Germany often finishes near last."
+two = finals[finals["artist_country"].isin(["Australia", "Germany"]) & (finals["year"] >= 2015)]
+fig, ax = plt.subplots()
+for country, d in two.groupby("artist_country"):
+    d = d.sort_values("year")
+    ax.plot(d["year"], d["rank"], marker="o", label=country)
+ax.invert_yaxis()
+ax.set_ylabel("Final rank")
+ax.legend(frameon=False)
+plt.show()
+```
+
+<!-- Exercise 1: refer to the figure and table in the text using @fig-ranks and @tbl-winners -->
+
+## Conclusion
+
+<!-- Exercise 1: write two sentences. Who does better, and why might that be? -->

@@ -1,0 +1,24 @@
+---
+title: "Wrap-up and starter kit"
+---
+
+*12:20–12:30.*
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise
+
+Take the [starter kit](../starter-kit/README.md) home.
+
+## Resources
+
+- [Quarto gallery](https://quarto.org/docs/gallery/)
+- [NUMBAT Hacky Hour](https://numbat.space/hacky-hour/)
+- [Quarto Monash templates](https://github.com/quarto-monash)
+<!-- TODO: feedback form link -->

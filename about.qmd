@@ -1,0 +1,39 @@
+---
+title: "About"
+---
+
+## Abstract (official listing)
+
+This course provides an introduction to scientific and technical publishing using Quarto. We will cover the basic syntax of Quarto documents, including R/Python code chunks, selected formats (PDF, presentations and websites), and customisation options. We will also discuss ways to use agentic assistance (e.g. Claude Code) to create and edit Quarto documents.
+
+## Abstract (revised)
+
+This hands-on tutorial introduces scientific and technical publishing with Quarto. We will cover the basic syntax of Quarto documents, including R/Python code chunks, then render the same content as a PDF, a slide deck and a website, with customisation options along the way. Over the morning you will build a personal website that can host your profile, papers and replication packages. We will also look at using agentic assistance (e.g. Claude Code) to create and edit Quarto documents, with workflows that work at every level, from web chat to coding agents.
+
+## Why this isn't just another intro to Quarto
+
+More and more documents are drafted with AI. Asking an AI for a finished Word or HTML file is expensive and hard to check. The AI writes all the formatting as well as the content. Every edit regenerates the whole file. Numbers and references are typed in rather than computed or looked up.
+
+A modular, plain-text publishing framework splits a document into layers: content, style, structure and instructions. The AI only writes the content, and everything else is set up once and reused. In one measurement, asking for a Quarto document instead of a Word document cut output tokens by about 7× [@helveston2026]. These ideas apply whatever tools you use. Quarto is the worked example.
+
+About two-thirds of the workshop is hands-on Quarto, and one-third applies it to AI workflows that work at every level, from web chat to coding agents.
+
+## Instructor: Cynthia Huang
+
+![](images/Cynthia_Huang.jpg){fig-align="left" width="180" style="border-radius:50%" fig-alt="Portrait photo of Cynthia Huang"}
+
+Cynthia Huang is a Post-Doctoral Research Fellow at LMU Munich. Her research focuses on using generative AI and LLMs for data preparation and data visualisation. She uses Quarto for papers, slides, course websites, her CV and personal website, and has written several Quarto extensions and templates.
+
+She has previously taught Quarto at Monash University, including *Meeting AEA Replication Standards using Quarto* (Department of Economics, 2023) and *Reproducibility in Economics Research* (BEX5482, 2025). She also teaches statistical programming with Quarto at LMU Munich.
+
+<!-- TODO: add website / LinkedIn / GitHub links -->
+
+::: {.aside}
+Curious how these materials were made? I built them with Quarto and Claude Code, and wrote about the process [on my blog](https://www.cynthiahqy.com/posts/quarto-workshop-in-public/). <!-- TODO: check link once the post is published -->
+:::
+
+## Acknowledgements
+
+Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) under the National Research Data Infrastructure – NFDI 27/2 – 460037581 – BERD@NFDI.
+
+Parts of these materials are adapted from earlier workshops by the instructor, which built on ["Reproducible Documents, Websites, and Books with Quarto"](https://github.com/mine-cetinkaya-rundel/quarto-sdss) by Mine Çetinkaya-Rundel (CC BY 4.0).

@@ -1,0 +1,57 @@
+---
+title: "Douze Points? Australia and Germany at Eurovision"
+author: "Your name"
+date: today
+format: html
+bibliography: references.bib
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(ggplot2)
+eurovision <- read.csv("data/eurovision.csv")
+finals <- subset(eurovision, section %in% c("final", "grand-final"))
+```
+
+## Introduction
+
+The Eurovision Song Contest has run almost every year since 1956. Australia has competed since 2015. Germany is one of the "Big Five" countries that qualify for the final automatically.
+
+This report uses data on `r length(unique(finals$year))` finals from TidyTuesday.
+
+<!-- Exercise 1: cite the data source here using @tidytuesday2022eurovision -->
+
+## Recent winners
+
+```{r}
+#| label: tbl-winners
+#| tbl-cap: "Eurovision winners, 2012–2022."
+winners <- subset(finals, winner == "TRUE" & year >= 2012,
+                  select = c(year, artist_country, artist, song, total_points))
+winners <- winners[order(-winners$year), ]
+knitr::kable(winners, row.names = FALSE,
+             col.names = c("Year", "Country", "Artist", "Song", "Points"))
+```
+
+## Australia vs Germany
+
+```{r}
+#| label: fig-ranks
+#| fig-cap: "Final placing of Australia and Germany since 2015 (1 = winner)."
+#| fig-alt: "Line chart of final rank by year for Australia and Germany from 2015 to 2022. Australia mostly places in the top 10, while Germany often finishes near last."
+two <- subset(finals, artist_country %in% c("Australia", "Germany") & year >= 2015)
+two$rank <- as.numeric(two$rank)
+ggplot(two, aes(year, rank, colour = artist_country)) +
+  geom_line() +
+  geom_point(size = 3) +
+  scale_y_reverse() +
+  labs(x = NULL, y = "Final rank", colour = NULL) +
+  theme_minimal()
+```
+
+<!-- Exercise 1: refer to the figure and table in the text using @fig-ranks and @tbl-winners -->
+
+## Conclusion
+
+<!-- Exercise 1: write two sentences. Who does better, and why might that be? -->

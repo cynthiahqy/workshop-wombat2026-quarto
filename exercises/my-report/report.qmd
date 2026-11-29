@@ -1,0 +1,51 @@
+---
+title: "TODO: a title about your dataset"
+author: "Your name"
+date: today
+format: html
+bibliography: references.bib
+---
+
+<!--
+Your TidyTuesday report (R version). Delete report-py.qmd if you're using R.
+See README.md for how to pick and download a dataset.
+For a finished example, see ../demo-eurovision/report.qmd.
+-->
+
+```{r}
+#| label: setup
+#| include: false
+library(ggplot2)
+# TODO: change to your downloaded file
+dat <- read.csv("data/YOUR-FILE.csv")
+```
+
+## Introduction
+
+<!-- Exercise 1:
+  - Say what the data is about in 2–3 sentences, and cite it (add an entry to references.bib first).
+  - Use inline code for at least one number, e.g. `r nrow(dat)` rows.
+-->
+
+## A table
+
+```{r}
+#| label: tbl-summary
+#| tbl-cap: "TODO: caption"
+knitr::kable(head(dat))
+```
+
+## A figure
+
+```{r}
+#| label: fig-main
+#| fig-cap: "TODO: caption"
+#| fig-alt: "TODO: describe the chart type, the data, and the main pattern."
+# TODO: make a plot of your data
+```
+
+<!-- Exercise 1: refer to the table and figure in the text using @tbl-summary and @fig-main -->
+
+## Conclusion
+
+<!-- Exercise 1: two sentences. What did you find? -->

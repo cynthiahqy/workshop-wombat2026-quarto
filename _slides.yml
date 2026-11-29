@@ -1,0 +1,11 @@
+author: "Cynthia Huang"
+footer: "WOMBAT 2026 · Introduction to Publishing with Quarto"
+# TODO: replace footer with published site URL once deployed
+date: 2026-11-30
+format:
+  revealjs:
+    theme: [default, ../style/slides.scss]
+    transition: fade
+    slide-number: true
+    chalkboard: true
+    date-format: long

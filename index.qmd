@@ -1,0 +1,45 @@
+---
+title: "Introduction to Publishing with Quarto"
+subtitle: "Structure your documents so AI writes less and you check more · WOMBAT 2026 Tutorial · Monday 30 November 2026, 09:00–12:30 · Room 8.53, Monash University"
+---
+
+Using ChatGPT, Claude or Copilot to write reports, papers or slides? This half-day workshop shows you how to **structure documents so AI writes less and you check more**, using [Quarto](https://quarto.org) as the worked example.
+
+You'll pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset and build one report on it, then turn it into a PDF, a slide deck and a small website. Then you'll get an AI to extend it, following rules you write. Bring a document you actually write, and you can leave with it in Quarto.
+
+- **Register:** <https://events.humanitix.com/wombat-2026-day-1-tutorials>
+- **Official listing:** [WOMBAT 2026 program page](https://wombat2026.numbat.space/program/tutorials/GH98C8.html)
+- **Before you come:** complete the [pre-work](pre-work.qmd) (about 20 minutes)
+
+## The big idea: one document, four layers
+
+| Layer | What you write | Why it matters when AI writes |
+|---|---|---|
+| **Content** | `.qmd`: text and code | It's the only thing the AI needs to write: short, readable, easy to check |
+| **Style** | `format:`, `_brand.yml`, templates | Formatting lives in files the AI never touches |
+| **Structure** | `_quarto.yml`, includes, websites | The AI edits one part instead of rewriting everything |
+| **Instructions** | skills, preferences file | You tell the AI your rules once |
+
+## Schedule
+
+| Time        | Session                                                                  |
+|-------------|--------------------------------------------------------------------------|
+| 08:30–09:00 | Setup help (optional, drop in)                                            |
+| 09:00–09:15 | [Opening: why structure matters when AI writes](00-opening/index.qmd)    |
+| 09:15–09:55 | [1. Content: Quarto documents](01-content/index.qmd)                     |
+| 09:55–10:30 | [2. Style: one source, many formats](02-style/index.qmd)                 |
+| 10:30–10:45 | Break                                                                    |
+| 10:45–11:25 | [3. Structure: projects and websites](03-structure/index.qmd)            |
+| 11:25–12:20 | [4. Instructions: AI writes, Quarto formats](04-ai/index.qmd)            |
+| 12:20–12:30 | [Wrap-up and starter kit](05-wrap-up/index.qmd)                          |
+
+## By the end of the workshop you will
+
+- understand the basics of the Quarto publishing framework and related tools, including pandoc, knitr, jupyter, typst, LaTeX and markdown
+- render pdf and html outputs using Quarto with format templates (e.g. Typst, LaTeX and revealjs)
+- set up and render a Quarto website with multiple webpages, navigation bar and search
+- understand how to access, install and personalise AI skills for Quarto
+
+------------------------------------------------------------------------
+
+![](https://i.creativecommons.org/l/by/4.0/88x31.png) Materials licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) by Cynthia Huang. Demo data (Eurovision) from [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-05-17) (CC0).

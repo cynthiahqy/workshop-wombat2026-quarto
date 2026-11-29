@@ -1,0 +1,26 @@
+---
+title: "2. Style: one source, many formats"
+---
+
+*09:55–10:30.* The **style layer**: one source to HTML, PDF (Typst), Word and slides, with branding set once in `_brand.yml`.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise
+
+1. Render your report to Typst PDF and Word: `quarto render report.qmd --to typst` and `--to docx`.
+2. Copy `add-later/_brand.yml` into your project and re-render all formats. Change one colour.
+3. Make a slide version: copy the report to `slides.qmd` and set `format: revealjs`.
+4. *Stretch:* apply a template: `quarto use template` or a Typst template.
+
+## Resources
+
+- [All formats](https://quarto.org/docs/output-formats/all-formats.html) · [Typst](https://quarto.org/docs/output-formats/typst.html) · [revealjs](https://quarto.org/docs/presentations/revealjs/)
+- [brand.yml](https://quarto.org/docs/authoring/brand.html)
+- [Journal templates](https://quarto.org/docs/journals/) · [Extensions](https://quarto.org/docs/extensions/)

@@ -1,0 +1,99 @@
+---
+title: "Introduction to Publishing with Quarto"
+subtitle: "Structure your documents so AI writes less and you check more"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+bibliography: ../references.bib
+---
+
+## About me
+
+::: {layout-ncol="2"}
+![](../images/Cynthia_Huang.jpg){style="border-radius:50%" height=300px fig-alt="Portrait of Cynthia Huang"}
+
+- Post-Doctoral Research Fellow, LMU Munich
+- Previously: PhD and Research Fellow at Monash EBS
+- Research: generative AI and LLMs for data preparation and visualisation
+:::
+
+## Quick poll
+
+::: notes
+Hands up: R? Python? Neither?
+Who uses AI to write documents? Web chat? Editor assistant? Coding agent?
+Who brought their own document?
+:::
+
+# Things I've made with Quarto
+
+## One person, one tool, many outputs
+
+::: notes
+TODO: screenshots, 1 slide each, about 5 minutes total. Candidates:
+
+- cynthiahqy.com: website and blog with _brand.yml
+- CV as HTML and PDF + typst-academicv extension
+- LMU StatProg course sites: slides, practicals, quizzes
+- posit::conf 2026 slides
+- Extensions: quarto-acmart, quarto-callouts-teachr, quarto-password
+- Templates: quarto-wiki-template, quarto-conf-scrapbook, quarto-replication-template
+- ggplot2-refactor-skill: an AI skill. Bridge to block 4.
+:::
+
+# Why structure matters when AI writes
+
+## "Make me a Word report"
+
+::: notes
+Contrast two prompts:
+- "Write a Word report on X": the AI writes all the formatting XML.
+- "Write a Quarto document on X that renders to Word": the AI writes Markdown, and Quarto does the formatting.
+:::
+
+## Output tokens for the same report
+
+| Output | AI writes final format | AI writes Quarto | Ratio |
+|---|---:|---:|---:|
+| Word | 8,097 | 1,121 | 7.2× |
+| HTML | 4,046 | 1,022 | 4× |
+| PDF (LaTeX) | 1,992 | 1,123 | 1.8× |
+
+::: {.small}
+One prompt, claude-haiku-4-5 [@helveston2026]. The gap grows with every editing turn, because the whole document is sent again each time.
+:::
+
+::: notes
+Be honest: one prompt, one model. The point is the mechanism, not the exact number.
+:::
+
+## It's not just tokens
+
+- **Checkable:** numbers come from code, not typed by the AI
+- **Reviewable:** plain-text diffs in git
+- **Reusable:** templates and branding written once
+- **Portable:** change one line of YAML to switch format
+
+## One document, four layers
+
+| Layer | What you write | Why it matters when AI writes |
+|---|---|---|
+| **Content** | `.qmd`: text and code | It's the only thing the AI needs to write |
+| **Style** | `format:`, `_brand.yml`, templates | Formatting lives in files the AI never touches |
+| **Structure** | `_quarto.yml`, includes, websites | The AI edits one part, not everything |
+| **Instructions** | skills, preferences file | You tell the AI your rules once |
+
+::: notes
+This table is the map for the morning. Blocks 1–3 = Quarto, block 4 = AI.
+:::
+
+## Today's project: TidyTuesday + Quarto
+
+- Pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset
+- By lunch: one source → report, PDF, slides and a website
+- Then an AI extends it, following your rules
+
+::: notes
+Demo throughout: Eurovision. Australia has competed since 2015 (2nd in 2016); Germany is in the Big Five and often finishes near last.
+No dataset yet? Use the Eurovision demo.
+:::

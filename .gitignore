@@ -1,0 +1,17 @@
+/.quarto/
+/_site/
+*_files/
+.DS_Store
+.Rproj.user
+.Rhistory
+.RData
+
+**/*.quarto_ipynb
+
+# Private planning notes: keep out of the public repo
+promo/
+node_modules/
+
+# Session exports (private)
+*-set-up-a-workshop-repo-*
+*.jsonl

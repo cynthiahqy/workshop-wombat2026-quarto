@@ -1,0 +1,71 @@
+---
+title: "3. Structure"
+subtitle: "Projects and websites"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+---
+
+# From documents to projects
+
+## `_quarto.yml`
+
+```yaml
+project:
+  type: website
+
+website:
+  title: "Douze Points"
+  navbar:
+    left:
+      - report.qmd
+      - slides.qmd
+  search: true
+```
+
+::: notes
+Shared settings for every file in the project. Adapt from AEA 2023 02c-websites-pt1.
+:::
+
+## Navigation and search
+
+::: notes
+navbar vs sidebar (this workshop site uses a sidebar).
+:::
+
+## Splitting documents with includes
+
+::: notes
+`{{</* include _section.qmd */>}}`. Files starting with _ are not rendered on their own.
+:::
+
+## Making your site readable by AI
+
+```yaml
+website:
+  llms-txt: true
+```
+
+::: notes
+New in Quarto 1.9: generates llms.txt plus a clean Markdown copy of each page. quarto.org does this itself: quarto.org/llms.txt.
+:::
+
+## Publishing
+
+::: notes
+Demo only: quarto publish quarto-pub. Mention GitHub Pages and Netlify. Adapt from AEA 2023 03b-publish.
+:::
+
+## Why this matters when AI writes
+
+- Paste or edit **one file**, not the whole document
+- The AI **extends** the project rather than regenerating it
+- `_quarto.yml` is a map of the project, for you and for the AI
+
+# Your turn {background-color="#CCDA51"}
+
+## Exercise 3 {.task}
+
+1. Copy `add-later/_quarto.yml` into your project folder
+2. Put the report and slides in the navbar and check search
+3. Move one section into `_section.qmd` and include it

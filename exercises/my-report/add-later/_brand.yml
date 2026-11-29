@@ -1,0 +1,17 @@
+# Exercise 2: copy this file into your project folder and re-render.
+# Docs: https://quarto.org/docs/authoring/brand.html
+color:
+  palette:
+    eurovision-blue: "#1d1d8c"
+    eurovision-pink: "#ff0087"
+  primary: eurovision-pink
+  foreground: "#1a1a1a"
+  background: "#ffffff"
+
+typography:
+  fonts:
+    - family: Inter
+      source: google
+  base: Inter
+  headings:
+    color: eurovision-blue
