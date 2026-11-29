@@ -6,4 +6,4 @@
 [[plugins]]
   package = "@quarto/netlify-plugin-quarto"
   [plugins.inputs]
-    version = "1.10.18"
+    version = "v1.10.18"   # GitHub release tag, with the v
