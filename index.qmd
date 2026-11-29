@@ -1,27 +1,65 @@
 ---
 title: "Introduction to Publishing with Quarto"
-subtitle: "Make something you can keep changing · WOMBAT 2026 Tutorial · Monday 30 November 2026, 09:00–12:30 · Room 8.53, Monash University"
+subtitle: "Make something you can keep changing"
 ---
 
-Two 90-minute sessions. First you learn to render, edit and fix [Quarto](https://quarto.org) documents yourself. Then you use AI to go further: a web chat is enough, and you can try a coding agent if you like. The skills from session 1 are what let you check the agent's work in session 2.
+## Workshop info
 
-You'll work on a short report about Eurovision, using [TidyTuesday](https://github.com/rfordatascience/tidytuesday) data. In session 2, AI helps you turn it into a small website, and you check its changes and go back when needed.
+**Date and Time:** Monday 30 November 2026, 09:00–12:30 (setup help from 08:30)
 
-- **Register:** <https://events.humanitix.com/wombat-2026-day-1-tutorials>
-- **Official listing:** [WOMBAT 2026 program page](https://wombat2026.numbat.space/program/tutorials/GH98C8.html)
-- **Before you come:** complete the [pre-work](pre-work.qmd): a 2-minute survey and two installs
+**Location:** Room 8.53, Monash University
 
-## Two sessions
+**Event:** Tutorial at [WOMBAT 2026](https://wombat2026.numbat.space/program/tutorials/GH98C8.html)
 
-| Session | Focus | You leave able to |
-|---|---|---|
-| **1. Foundations** | What is Quarto, practice, debugging | Render a document, edit it and fix a basic error |
-| **2. AI assistance** | Quarto accelerated with AI: web chat or coding agents | Build a small website with AI, check its changes and go back when needed |
+**Before the workshop:** see [Pre-work](pre-work.qmd)
+
+## Overview
+
+This workshop introduces scientific and technical publishing with Quarto, and how to use AI tools to build on what you've written. In the first session, participants will learn how to render, edit and debug Quarto documents themselves. In the second session, participants will use AI (a web chat, or optionally a coding agent) to turn a report into a small website, and learn how to check and undo the changes it makes.
+
+All exercises use a short R report on Eurovision results, with data from [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-05-17).
+
+Quarto is an open-source framework for authoring scientific and technical documents in formats such as HTML, PDF, MS Word, and more.
+
+## Learning objectives
+
+In this workshop, participants will:
+
+**Session 1: Foundations**
+
+- learn how Quarto turns plain text and code into HTML, PDF and Word documents
+- render and edit a Quarto document in Positron
+- read error messages and fix common render errors
+- *(optional)* turn a document into a Quarto website project
+
+**Session 2: Quarto accelerated with AI**
+
+- learn what web chats and coding agents can see and change, and how to work with them safely
+- plan a small website and point the AI to current Quarto documentation
+- build the website with AI, then review and fix its changes
+- go back to a saved version when something goes wrong
 
 ## Schedule
 
 | Time        | Session                                                                  |
 |-------------|--------------------------------------------------------------------------|
+| 08:30–09:00 | Setup help (optional, drop in)                                            |
+| | **Session 1: foundations** |
+| 09:00–09:10 | [Welcome and setup check](1a-welcome/index.qmd)                          |
+| 09:10–09:55 | [What is Quarto? Render your first document](1b-quarto/index.qmd)        |
+| 09:55–10:10 | [Debugging](1c-debugging/index.qmd)                                      |
+| 10:10–10:30 | [If time: from document to project · Recap](1d-projects/index.qmd)       |
+| 10:30–10:45 | Break                                                                    |
+| | **Session 2: Quarto accelerated with AI** (times approximate) |
+| 10:45–10:55 | [Why, and a demo](2a-agents/index.qmd)                                   |
+| 10:55–11:10 | [Working safely](2b-safety/index.qmd)                                    |
+| 11:10–11:22 | [Plan and point to docs](2c-plan/index.qmd)                              |
+| 11:22–11:52 | [Build the website](2d-website/index.qmd)                                |
+| 11:52–12:10 | [Review and fix](2e-review/index.qmd)                                    |
+| 12:10–12:15 | [Handout and questions](2f-wrap-up/index.qmd)                            |
+| 12:15–12:30 | Buffer                                                                   |
+
+--------------------------------------------------------------------------|
 | 08:30–09:00 | Setup help (optional, drop in)                                            |
 | | **Session 1: foundations** |
 | 09:00–09:10 | [Welcome and setup check](1a-welcome/index.qmd)                          |
