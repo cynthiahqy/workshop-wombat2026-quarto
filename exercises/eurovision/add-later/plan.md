@@ -1,30 +1,25 @@
-# Plan: my website
+# Plan: Quarto website project
 
-<!-- Exercise 2.2. Ask the AI to fill this in (plan only, no code), then edit it yourself.
-     Exercise 2.3: ask the AI to build the website from your edited plan. -->
+<!-- Exercise 2.2: ask the AI to fill this in (plan only, no code), then read and edit it yourself.
+     Exercise 2.3: ask the AI to build the website project from your edited plan. -->
 
-## Audience
+## Goal
 
-Who is this site for? What do they want to know?
-
-## Data
-
-- Files: `data/eurovision.csv` (results), `data/eurovision-votes.csv` (votes)
-- Data dictionary: `data/README.md`
+Turn `report.qmd` into a Quarto website project.
 
 ## Pages
 
 | File | Title | What it shows |
 |---|---|---|
 | `index.qmd` | Home | What the site is about, and links to the pages |
-| `report.qmd` | Report | My report from session 1 |
-| `TODO.qmd` | TODO | One question about the data, answered with a figure |
+| `report.qmd` | Report | My report from session 1, unchanged |
+| `about.qmd` | About | *(optional)* Where the data comes from, and who made the site |
 
-Question ideas: Which countries give Australia the most points? Do juries and televoters agree? How have points totals changed over time? Do host countries do better?
+## `_quarto.yml`
 
-## Navigation
-
-Navbar with: Home, Report, ...
+- Project type: website
+- Website title, and a navbar with: Home, Report, ...
+- Options shared by every page, e.g. `format: html` with a table of contents
 
 ## Rules
 

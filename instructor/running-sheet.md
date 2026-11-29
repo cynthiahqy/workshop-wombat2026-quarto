@@ -165,9 +165,9 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Point the AI to current Quarto docs | `llms.txt`, Posit skills |
 | A skill is a Markdown file | Instructions are always read; a skill loads when needed |
 | Prompting for a plan | Plan first, no building. Mention plan mode (Claude Code: Shift+Tab) |
-| Exercise 2.2: plan with AI | **Your turn** (8 min): instructions file, AI drafts `plan.md`, they cut it to one page |
+| Exercise 2.2: plan with AI | **Your turn** (8 min): instructions file, AI drafts `plan.md` for a website project, they read and edit it |
 
-**Watch for:** plans that are too big, or questions the data can't answer. One new page is enough.
+**Watch for:** plans that rewrite `report.qmd`, or skip `type: website`. The core is: `_quarto.yml`, a home page, a navbar.
 
 #### Build the website (about 30 min)
 

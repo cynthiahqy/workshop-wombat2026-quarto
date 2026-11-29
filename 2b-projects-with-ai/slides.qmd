@@ -9,7 +9,7 @@ bibliography: ../references.bib
 
 # Plan before you prompt
 
-## Plan the website
+## Plan the website project {.smaller}
 
 ```{.markdown filename="plan.md"}
 ## Pages
@@ -17,13 +17,16 @@ bibliography: ../references.bib
 | File        | Title  | What it shows                          |
 |-------------|--------|----------------------------------------|
 | index.qmd   | Home   | What the site is about, links to pages |
-| report.qmd  | Report | My report from session 1               |
-| votes.qmd   | Votes  | Who gives Australia the most points?   |
+| report.qmd  | Report | My report from session 1, unchanged    |
+
+## _quarto.yml
+
+- Project type: website, with a navbar: Home, Report
+- Options shared by every page: format html, table of contents
 
 ## Rules
 
 - Don't edit report.qmd or anything in data/
-- Compute every number in a code cell
 ```
 
 ::: notes
@@ -76,21 +79,21 @@ Install Posit's skills: `npx skills add posit-dev/skills` (any agent), or Claude
 
 ## Prompting for a plan {.smaller}
 
-Ask for a plan first, not the website. Then **you** edit the plan: it's yours, not the AI's.
+Before the AI changes any files, ask it to plan the Quarto website project. Then **you** read and edit the plan: it's yours, not the AI's.
 
 :::: columns
 ::: {.column width="50%"}
 **Coding agent**
 
-> Read AGENTS.md and data/README.md. Don't build anything yet. Propose a small website about this data: 2–3 pages, one question per page, and the navigation. Write it to plan.md, following add-later/plan.md.
+> Read AGENTS.md and report.qmd. Don't change any files yet. Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Write the plan to plan.md, following add-later/plan.md.
 :::
 
 ::: {.column width="50%"}
 **Web chat**
 
-Paste `data/README.md`, the instructions and `add-later/plan.md`, then:
+Paste `report.qmd`, the instructions and `add-later/plan.md`, then:
 
-> Fill in this plan for a small website about this data: 2–3 pages, one question per page. Don't write any code yet.
+> Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Don't write any code yet.
 :::
 ::::
 
@@ -107,21 +110,21 @@ Why plan first: you check the idea before any files change. Cheaper to fix a pla
 
 1. Copy `starter-kit/CLAUDE.md` into your folder (Codex: rename to `AGENTS.md`)
 2. Prompt for a plan (previous slide)
-3. Edit `plan.md`: cut it to **one** new page
+3. Read `plan.md` and change anything you don't like
 4. Save a copy of your folder
 :::
 
 ::: {.column width="50%"}
 **Web chat**
 
-1. New chat: paste `data/README.md`, `starter-kit/CLAUDE.md` and `add-later/plan.md`
+1. New chat: paste `report.qmd`, `starter-kit/CLAUDE.md` and `add-later/plan.md`
 2. Prompt for a plan (previous slide)
-3. Save the answer as `plan.md` and cut it to **one** new page
+3. Save the answer as `plan.md`; change anything you don't like
 4. Save a copy of your folder
 :::
 ::::
 
-Can the data actually answer your page's question?
+Check the plan: a website project (`type: website`), `report.qmd` unchanged, a home page, and a navbar.
 
 # Websites are projects
 
@@ -185,7 +188,7 @@ Now a second prompt, to carry out the plan you edited.
 ::: {.column width="50%"}
 **Coding agent**
 
-> Read plan.md and AGENTS.md. Build the website in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
+> Read plan.md and AGENTS.md. Build the Quarto website project in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
 :::
 
 ::: {.column width="50%"}
@@ -193,7 +196,7 @@ Now a second prompt, to carry out the plan you edited.
 
 Paste your edited plan, the instructions and the preferences skill, then:
 
-> Write the .qmd files and the changes to _quarto.yml for the website in this plan. Return only the files.
+> Write _quarto.yml and the new .qmd files for the Quarto website project in this plan. Return only the files.
 :::
 ::::
 
@@ -221,11 +224,11 @@ Paste your edited plan, the instructions and the preferences skill, then:
 :::
 ::::
 
-*Finished early?* Ask for a dashboard page (`format: dashboard`), or publish with [Netlify Drop](https://app.netlify.com/drop).
+*Finished early?* Ask for a new page that explores a question about the data, or a dashboard page (`format: dashboard`), or publish with [Netlify Drop](https://app.netlify.com/drop).
 
 ::: notes
-25 minutes. Point it at data/README.md (data dictionary).
-Eurovision example: "Which countries give Australia the most points?" using eurovision-votes.csv.
+25 minutes. The core task is turning report.qmd into a website project: _quarto.yml, a home page, a navbar.
+Finished early: a new page on a question about the data, e.g. which countries give Australia the most points (eurovision-votes.csv, with data/README.md as context).
 No _quarto.yml yet (skipped 1.4)? Copy add-later/_quarto.yml first.
 Netlify Drop: drag the _site folder in; link lasts 24 hours without an account.
 :::

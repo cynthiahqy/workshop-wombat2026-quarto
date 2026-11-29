@@ -12,7 +12,7 @@ title: "Quarto projects with AI"
 
 ## Exercise 2.2: plan with AI
 
-Ask for a plan first, not the website. Then edit the plan yourself: cut it to **one** new page. Can the data actually answer its question?
+Before the AI changes any files, ask it to plan how to turn your existing report into a Quarto website project. Then read the plan and edit it yourself: it's your plan, not the AI's. Check that it makes a website project (`type: website` in `_quarto.yml`), keeps `report.qmd` as it is, adds a home page, and links the pages in a navbar.
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -21,9 +21,9 @@ Ask for a plan first, not the website. Then edit the plan yourself: cut it to **
 1. Copy [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) into your folder (for Codex, rename it to `AGENTS.md`).
 2. Prompt:
 
-   > Read AGENTS.md and data/README.md. Don't build anything yet. Propose a small website about this data: 2–3 pages, one question per page, and the navigation. Write it to plan.md, following add-later/plan.md.
+   > Read AGENTS.md and report.qmd. Don't change any files yet. Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Write the plan to plan.md, following add-later/plan.md.
 
-3. Edit `plan.md`: cut it to one new page.
+3. Read `plan.md` and change anything you don't like.
 4. Save a copy of your folder.
 :::
 
@@ -33,12 +33,12 @@ Ask for a plan first, not the website. Then edit the plan yourself: cut it to **
 ::: {.column width="48%"}
 **Web chat**
 
-1. New chat: paste `data/README.md`, [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) and [`add-later/plan.md`](../exercises/eurovision/add-later/plan.md).
+1. New chat: paste `report.qmd`, [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) and [`add-later/plan.md`](../exercises/eurovision/add-later/plan.md).
 2. Prompt:
 
-   > Fill in this plan for a small website about this data: 2–3 pages, one question per page. Don't write any code yet.
+   > Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Don't write any code yet.
 
-3. Save the answer as `plan.md` and cut it to one new page.
+3. Save the answer as `plan.md`, and change anything you don't like.
 4. Save a copy of your folder.
 :::
 ::::
@@ -53,7 +53,7 @@ A second, separate prompt: build what's in your edited plan.
 
 1. Prompt:
 
-   > Read plan.md and AGENTS.md. Build the website in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
+   > Read plan.md and AGENTS.md. Build the Quarto website project in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
 
 2. Approve commands one by one.
 3. `quarto preview`: does every page open from the navbar?
@@ -68,7 +68,7 @@ A second, separate prompt: build what's in your edited plan.
 
 1. Paste your edited plan, the instructions and the [preferences skill](../starter-kit/skills/my-quarto-preferences/SKILL.md). Prompt:
 
-   > Write the .qmd files and the changes to _quarto.yml for the website in this plan. Return only the files.
+   > Write _quarto.yml and the new .qmd files for the Quarto website project in this plan. Return only the files.
 
 2. Save each file it gives you into your folder.
 3. `quarto preview`; paste any errors back.
@@ -76,7 +76,7 @@ A second, separate prompt: build what's in your edited plan.
 :::
 ::::
 
-*Finished early?* Ask for a dashboard page with `format: dashboard`, or publish your `_site` folder with [Netlify Drop](https://app.netlify.com/drop).
+*Finished early?* Ask for a new page that explores a question about the data, or a dashboard page with `format: dashboard`, or publish your `_site` folder with [Netlify Drop](https://app.netlify.com/drop).
 
 ## Exercise 2.4: review and fix
 
@@ -96,5 +96,4 @@ A second, separate prompt: build what's in your edited plan.
 - [Websites](https://quarto.org/docs/websites/) · [Navigation](https://quarto.org/docs/websites/website-navigation.html)
 - [Dashboards](https://quarto.org/docs/dashboards/)
 - [Publishing](https://quarto.org/docs/publishing/)
-- Rao & Callison-Burch (2026), [BibTeX Citation Errors in Scientific Publishing Agents](https://arxiv.org/abs/2604.03159)
 - [Managing extensions](https://quarto.org/docs/extensions/managing.html)
