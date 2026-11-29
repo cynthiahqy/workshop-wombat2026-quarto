@@ -28,6 +28,7 @@ On the day: arrive 08:30 for drop-in setup help.
 | Setup check | **Your turn:** Positron → Terminal → New Terminal → `quarto check`. Note who has no R; help them during the Our turn |
 | Session overview | Times for both sessions. Session 1 skills are how you check the AI in session 2 |
 | Building documents in layers | Segue: "how do you make something you can keep changing?" Map for the day; it comes back in `2a` |
+| Workshop Expectations | Click through: what I'll assume, then what I'll teach |
 | How we'll work | My / Our / Your turn. Show the site, the zip link, full-screen slides |
 | Today's project | Everyone uses Eurovision |
 
@@ -55,22 +56,27 @@ On the day: arrive 08:30 for drop-in setup help.
 
 **Exercise 1.1 check:** the output is `report.html` (and `report.docx`) next to `report.qmd`, plus a `report_files/` folder. Stop `quarto preview` with Ctrl+C.
 
-### 09:35–09:55 · Practice: YAML and code cells · `1b-quarto` (anatomy)
+### 09:35–09:55 · Document formats and practice · `1b-quarto` (from the AEA Document Formats deck)
 
 | Slide | Do |
 |---|---|
-| Basic components | YAML, Markdown, code |
-| YAML metadata | Indentation matters: set up debugging |
-| Why YAML? | Instead of command-line flags |
-| One source, many formats | **My turn:** add typst and docx to the YAML, render, open all three side by side |
-| YAML completion | Start typing in the header; Positron suggests options |
+| Basic Components | YAML, Markdown, code. Example is the AEA anatomy file (R + Stata) |
+| YAML Metadata · Markdown Content · Code Blocks | Quick |
+| Many Quarto formats & features | Point at the tables, don't read them |
+| Our Turn: Quarto Formats | **Our turn.** AEA wording: `my_first_doc.qmd`, RStudio, `latex`. Do it with `report.qmd` in Positron |
+| YAML options · Why YAML? | Indentation matters: sets up debugging |
+| YAML validation (×2) | Invalid vs valid: comes back in `1c` |
+| Quarto linting · Quarto YAML Intelligence | AEA screenshots are RStudio; in Positron, just start typing |
+| Your turn: Quarto YAML Intelligence | **Your turn** (5 min): add a TOC and numbered sections |
+| More YAML? More Features! (×2) | Point to the guides, don't browse |
+| One source, many formats | Picture of the report as HTML, PDF and Word |
 | Code cells and `#|` options | The four options in the table |
 | Cross-references, citations, inline code | Numbers from code: comes back in session 2 |
-| Exercise 1.2 | **Your turn** (12 min) |
+| Exercise 1.2 | **Your turn** (10 min) |
+
+**Timing:** this section is now much longer than 20 minutes. In the AEA workshop the formats deck took about 30. If behind: skip "Many Quarto formats & features", one "YAML validation" (it's repeated in `1c`), and the two "More YAML?" slides.
 
 **Exercise 1.2 watch for:** changing `label: fig-ranks` to something without `fig-` (renders `?@fig-ranks`), YAML indentation. Both are good lead-ins to debugging.
-
-**If behind:** skip "Why YAML?" and "YAML completion".
 
 ### 09:55–10:10 · Debugging · `1c-debugging`
 
@@ -213,7 +219,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 ## Where to cut if behind
 
 1. `1d` exercise 1.4 (session 2 works from the demo folder)
-2. `1b` "Why YAML?" and "YAML completion"
+2. `1b` "Many Quarto formats & features", one "YAML validation", the two "More YAML?" slides
 3. `2a` shorten the demo to show only the result
 4. `2c` skip "A skill is a Markdown file" (it's in the starter kit)
 5. `2e` drop step 4 of exercise 2.4 (going back)

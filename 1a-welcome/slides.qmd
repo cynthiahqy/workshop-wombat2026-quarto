@@ -72,6 +72,36 @@ Segue from the overview: the subtitle is "make something you can keep changing".
 The only layers slide in session 1: a map for the day. We come back to it at the start of session 2.
 :::
 
+## Workshop Expectations {.smaller}
+
+::: columns
+::: {.column width="50%"}
+::: {.fragment .fade-in-then-semi-out}
+I'll **assume** you
+
+-   work with small-medium data
+
+-   have written some R code, or are happy to copy and edit it
+
+-   have heard of markdown
+
+-   can use and edit a template even if you don't fully understand what it is doing
+:::
+:::
+
+::: {.column width="50%"}
+::: {.fragment .fade-in}
+I'll **teach** you
+
+-   Quarto syntax and formats
+
+-   how to read and fix render errors
+
+-   how to use AI on a Quarto project, and check what it changes
+:::
+:::
+:::
+
 ## How we'll work
 
 - **My turn:** I show, you watch
