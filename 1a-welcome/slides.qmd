@@ -112,8 +112,8 @@ Stuck at any point? Put your hand up.
 
 Slides, exercises and links:
 
-- [🔗 Workshop website](../index.qmd)
-- [📦 exercises.zip](../exercises.zip)
+- 🔗 Workshop website: [wombat2026-quarto.netlify.app](https://wombat2026-quarto.netlify.app/)
+- 📦 Exercises: [wombat2026-quarto.netlify.app/exercises.zip](https://wombat2026-quarto.netlify.app/exercises.zip)
 
 ::: notes
 Show how to open the slides full screen and use the sidebar.

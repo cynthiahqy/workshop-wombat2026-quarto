@@ -1,6 +1,5 @@
 author: "Cynthia Huang"
-footer: "WOMBAT 2026 · Introduction to Publishing with Quarto"
-# TODO: replace footer with published site URL once deployed
+footer: "WOMBAT 2026 · Introduction to Publishing with Quarto · [wombat2026-quarto.netlify.app](https://wombat2026-quarto.netlify.app/)"
 date: 2026-11-30
 format:
   revealjs:

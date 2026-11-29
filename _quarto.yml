@@ -20,7 +20,7 @@ execute:
 
 website:
   title: "Introduction to Publishing with Quarto"
-  site-url: https://teaching.cynthiahqy.com/quarto-ai/  # TODO: set to the Netlify URL after first publish
+  site-url: https://wombat2026-quarto.netlify.app/
   description: "WOMBAT 2026 tutorial: learn to render and fix Quarto yourself, then build a small website with AI and check its work."
   page-navigation: true
   open-graph: true
