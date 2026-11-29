@@ -10,7 +10,7 @@ Not part of the website. Walk through it with the slides open (`quarto preview`,
 - [ ] Check survey answers: who uses which AI tools, who installed Codex or Claude Code
 - [ ] "Things I've made" screenshots and links (`1b`): course sites, CV, website
 - [ ] Rehearse and record the session 2 demo (`2a`) as a backup
-- [ ] Demo folder ready: a copy of `exercises/demo-eurovision` with `add-later/_quarto.yml` copied in, plus a saved copy next to it
+- [ ] Demo folder ready: your own copy of `exercises/eurovision` with `add-later/_quarto.yml` copied in, plus a saved copy next to it
 - [ ] Test Positron on a clean machine: Preview button, "Select for Compare", Ctrl+Space in YAML
 - [ ] Look at the dense slides at projector size: `1c` "YAML validation", `2d` "Anatomy of a website", `2a` "The ladder"
 
@@ -30,7 +30,7 @@ On the day: arrive 08:30 for drop-in setup help.
 | Today: two sessions | Session 1 skills are how you check the AI in session 2 |
 | One document, four layers | Map for the day. Don't dwell, it comes back in `2a` |
 | How we'll work | Show the site, full-screen slides, the sidebar |
-| Today's project | Dataset or Eurovision demo |
+| Today's project | Everyone uses Eurovision |
 
 **If behind:** skip "How we'll work".
 
@@ -46,7 +46,7 @@ On the day: arrive 08:30 for drop-in setup help.
 
 | Slide | Do |
 |---|---|
-| My turn: a tour of Quarto in Positron | **My turn** (5 min): open `exercises/demo-eurovision`, Preview, change a word and save, terminal `quarto render` / `quarto preview`, visual mode |
+| My turn: a tour of Quarto in Positron | **My turn** (5 min): open `exercises/eurovision`, Preview, change a word and save, terminal `quarto render` / `quarto preview`, visual mode |
 | Rendering options | Preview button, terminal, `quarto::quarto_render()` |
 | Under the hood | knitr/Jupyter → `.md` → Pandoc. "Everything you write is plain text" |
 | Exercise 1.1 | **Your turn** (8 min) |
@@ -66,7 +66,7 @@ On the day: arrive 08:30 for drop-in setup help.
 | Cross-references, citations, inline code | Numbers from code: comes back in session 2 |
 | Exercise 1.2 | **Your turn** (12 min) |
 
-**Exercise 1.2 watch for:** `label: main` without `fig-` (renders `?@fig-main`), YAML indentation. Both are good lead-ins to debugging.
+**Exercise 1.2 watch for:** changing `label: fig-ranks` to something without `fig-` (renders `?@fig-ranks`), YAML indentation. Both are good lead-ins to debugging.
 
 **If behind:** skip "Why YAML?" and "YAML completion".
 
@@ -90,7 +90,7 @@ On the day: arrive 08:30 for drop-in setup help.
 |---|---|---|
 | `broken-yaml.qmd` | `YAMLException: bad indentation of a mapping entry (7:4)` | Line 7: indent `code-fold: true` by 4 spaces, like `toc` |
 | `missing-package.qmd` | `there is no package called 'ggplot'` … `Quitting from missing-package.qmd:6-11 [setup]` | `library(ggplot2)`. Point out: "not installed or misspelled?" |
-| `bad-path.qmd` | `cannot open the connection` (R doesn't name the file; the backtrace does) | `../demo-eurovision/data/eurovision.csv` |
+| `bad-path.qmd` | `cannot open the connection` (R doesn't name the file; the backtrace does) | `../eurovision/data/eurovision.csv` |
 | *Stretch:* `crossref.qmd` | Renders, with `WARNING ... Unable to resolve crossref @fig-entries`; the text shows `?@fig-entries` | `#| label: fig-entries` |
 
 ### 10:10–10:20 · If time: from document to project · `1d-projects`
@@ -104,7 +104,7 @@ Skip to the recap if debugging ran over. Session 2 works either way.
 | A website in one file | `format:` in `_quarto.yml` applies to every page |
 | Exercise 1.4 | **Your turn** (5 min): copy `add-later/_quarto.yml`, `quarto preview` |
 
-**Exercise 1.4 watch for:** `my-report` users who haven't set their data file yet: `quarto preview` fails on `data/YOUR-FILE.csv`. Use `demo-eurovision` instead.
+**Exercise 1.4 watch for:** there's no `index.qmd` yet, so Quarto uses `README.md` as the home page, and `add-later/plan.md` shows up as a page too. Both are fine: the AI adds a real `index.qmd` in session 2.
 
 ### 10:20–10:30 · Recap and slack · `1d-projects`
 
@@ -170,7 +170,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Prompting for a website | Agent prompt vs web chat prompt |
 | Exercise 2.3 | **Your turn** (20+ min). Circulate. Pair web-chat users with agent users to compare |
 
-**Fallback** (no site, broken setup): `exercises/demo-eurovision` with `add-later/_quarto.yml`.
+**Fallback** (broken folder): unzip a fresh `exercises/eurovision` and copy in `add-later/_quarto.yml`.
 **Finished early:** dashboard page, or Netlify Drop (drag `_site/` in; the link lasts 24 hours without an account).
 
 ### 11:52–12:10 · Review and fix · `2e-review`

@@ -13,8 +13,7 @@ Instructor: Cynthia Huang (LMU Munich)
 | `index.qmd`, `about.qmd`, `pre-work.qmd` | Landing page, abstract/bio, setup |
 | `1a-…` – `1d-…` | Session 1 blocks: `index.qmd` (page) + `slides.qmd` (revealjs outline) |
 | `2a-…` – `2f-…` | Session 2 blocks, same layout |
-| `exercises/demo-eurovision/` | Instructor's worked example (R) and fallback project |
-| `exercises/my-report/` | Participant template for any TidyTuesday dataset, plus files to add later |
+| `exercises/eurovision/` | The project for both sessions: report, data, data dictionary, and files to add later |
 | `exercises/debugging/` | Broken files for session 1 (R) |
 | `exercises/review-practice/` | A small AI-written site with five planted problems (session 2) |
 | `starter-kit/` | Take-home: preferences skill, CLAUDE.md, web chat prompt, checklist |

@@ -1,9 +1,9 @@
-# Exercise 1.4 (or session 2): copy this file into your report folder to make it a website.
+# Exercise 1.4 (or session 2): copy this file into exercises/eurovision/ to make it a website.
 project:
   type: website
 
 website:
-  title: "My TidyTuesday report"   # TODO: change
+  title: "Douze Points"
   navbar:
     left:
       - href: report.qmd

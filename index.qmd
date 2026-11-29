@@ -5,7 +5,7 @@ subtitle: "Make something you can keep changing · WOMBAT 2026 Tutorial · Monda
 
 Two 90-minute sessions. First you learn to render, edit and fix [Quarto](https://quarto.org) documents yourself. Then you use AI to go further: a web chat is enough, and you can try a coding agent if you like. The skills from session 1 are what let you check the agent's work in session 2.
 
-You'll pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset and build a report on it. In session 2, AI helps you turn it into a small website, and you check its changes and go back when needed.
+You'll work on a short report about Eurovision, using [TidyTuesday](https://github.com/rfordatascience/tidytuesday) data. In session 2, AI helps you turn it into a small website, and you check its changes and go back when needed.
 
 - **Register:** <https://events.humanitix.com/wombat-2026-day-1-tutorials>
 - **Official listing:** [WOMBAT 2026 program page](https://wombat2026.numbat.space/program/tutorials/GH98C8.html)

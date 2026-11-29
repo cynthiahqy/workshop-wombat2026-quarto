@@ -7,7 +7,7 @@ format: html
 #| label: setup
 #| include: false
 library(ggplot2)
-eurovision <- read.csv("../demo-eurovision/data/eurovision.csv")
+eurovision <- read.csv("../eurovision/data/eurovision.csv")
 ```
 
 As @fig-entries shows, the contest has grown a lot.

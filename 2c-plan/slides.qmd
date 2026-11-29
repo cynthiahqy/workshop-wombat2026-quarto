@@ -26,7 +26,7 @@ metadata-files:
 ```
 
 ::: notes
-Template: exercises/my-report/add-later/plan.md. Five minutes of planning saves twenty minutes of undoing.
+Template: exercises/eurovision/add-later/plan.md. Five minutes of planning saves twenty minutes of undoing.
 :::
 
 ## Project instructions file

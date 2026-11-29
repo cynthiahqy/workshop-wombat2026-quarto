@@ -80,13 +80,13 @@ Slides, exercises and links: [🔗 the workshop website](../index.qmd) · [exerc
 Show how to open the slides full screen and use the sidebar.
 :::
 
-## Today's project: TidyTuesday + Quarto
+## Today's project: Eurovision
 
-- Pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset, or use the Eurovision demo
+- A short report on Eurovision results, from [TidyTuesday](https://github.com/rfordatascience/tidytuesday) data
 - Session 1: a report you can render, edit and fix yourself
 - Session 2: AI helps you turn it into a small website
 
 ::: notes
-Demo throughout: Eurovision. Australia has competed since 2015 (2nd in 2016); Germany is in the Big Five and often finishes near last.
-No dataset yet? Use the Eurovision demo.
+Australia has competed since 2015 (2nd in 2016); Germany is in the Big Five and often finishes near last.
+Everyone uses the same data, so we can compare outputs.
 :::

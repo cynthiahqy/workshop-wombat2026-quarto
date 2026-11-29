@@ -47,12 +47,12 @@ format:
 
 ::: notes
 format: in _quarto.yml applies to every page. A page's own YAML overrides it.
-Optional segment: skip if debugging ran long. Session 2 starts from a project either way (fallback: exercises/demo-eurovision).
+Optional segment: skip if debugging ran long. If skipped, everyone copies add-later/_quarto.yml at the start of exercise 2.3.
 :::
 
 ## Exercise 1.4: make it a project {.task}
 
-1. Copy `add-later/_quarto.yml` into your report folder
+1. Copy `add-later/_quarto.yml` into `exercises/eurovision/`
 2. Run `quarto preview` (no file name)
 3. Change the title in `_quarto.yml` and watch the site update
 

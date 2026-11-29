@@ -7,7 +7,7 @@ output: html_document
 #| label: setup
 #| include: false
 library(ggplot2)
-votes <- read.csv("../demo-eurovision/data/eurovision-votes.csv")
+votes <- read.csv("../eurovision/data/eurovision-votes.csv")
 to_aus <- subset(votes, to_country == "Australia" & semi_final == "f" &
                    from_country != "Australia")
 by_country <- aggregate(points ~ from_country, data = to_aus, FUN = sum)

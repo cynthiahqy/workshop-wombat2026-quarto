@@ -59,7 +59,7 @@ TODO: screenshot. Website and blog, branded with _brand.yml.
 ## My turn: a tour of Quarto in Positron
 
 ::: notes
-Open the folder exercises/demo-eurovision in Positron (File > Open Folder).
+Open the folder exercises/eurovision in Positron (File > Open Folder).
 
 - Open report.qmd: YAML header, Markdown, code cells
 - Click Preview (or Cmd/Ctrl+Shift+K): renders and opens a preview pane
@@ -101,14 +101,14 @@ quarto preview report.qmd              # re-renders when you save
 ## Exercise 1.1: render your first document
 
 ::: task
-1. In Positron, open the folder `exercises/demo-eurovision` (or `my-report`)
+1. In Positron, open the folder `exercises/eurovision`
 2. Open `report.qmd` and click **Preview**
 3. Change a sentence and save. Does the preview update?
 4. In the terminal, run `quarto render report.qmd`. Where did the output go?
 :::
 
 ::: notes
-10 minutes. my-report users: set the file name in the setup cell first (see the README).
+8 minutes.
 :::
 
 # Anatomy of a `.qmd`
@@ -229,14 +229,14 @@ Numbers come from code, so they stay right when the data changes.
 
 ## Exercise 1.2: practice {.task}
 
-In `exercises/my-report/` (or `demo-eurovision/`):
+In `exercises/eurovision/report.qmd`:
 
 1. Change YAML options: add `toc: true`, try `code-fold: true`
 2. Change code cells: edit the figure's `#| fig-cap` and `#| fig-alt`, try `#| echo: false`
-3. Refer to the figure in the text with `@` + its label (`@fig-ranks` in the demo, `@fig-main` in my-report)
+3. Refer to the figure in the text with `@fig-ranks`, and the table with `@tbl-winners`
 4. Write two sentences under Conclusion. Render.
 
-*Stretch:* render to Typst (`--to typst`); cite your dataset; use inline code for one number.
+*Stretch:* render to Typst (`--to typst`); cite the data with `@tidytuesday2022eurovision`; use inline code for one number.
 
 ::: notes
 20 minutes. Walk round. Common slips: label without fig- prefix, YAML indentation (good lead-in to debugging).

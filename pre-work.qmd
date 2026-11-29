@@ -36,11 +36,11 @@ install.packages(c("rmarkdown", "knitr", "ggplot2"))
 
 ### Download the exercises
 
-Download and unzip [`exercises.zip`](exercises.zip). It contains the exercises (a worked demo, a template for your own report, debugging and review files) and the starter kit.
+Download and unzip [`exercises.zip`](exercises.zip). It contains the exercises (the Eurovision project, debugging and review files) and the starter kit.
 
 ### Check it works
 
-In a terminal, inside `exercises/demo-eurovision/`:
+In a terminal, inside `exercises/eurovision/`:
 
 ```bash
 quarto check
@@ -48,7 +48,3 @@ quarto render report.qmd
 ```
 
 If an HTML file opens with a chart of Eurovision results, you're ready. 🎤
-
-### Pick a TidyTuesday dataset
-
-You'll build a report on a [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset of your choice. See [`exercises/my-report/README.md`](exercises/my-report/README.md) for suggestions and download code. Can't decide? Use the Eurovision demo.

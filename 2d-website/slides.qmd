@@ -18,7 +18,7 @@ metadata-files:
 
 ::: {layout-ncol="2"}
 ```
-my-report/
+eurovision/
 ├── _quarto.yml
 ├── index.qmd
 ├── report.qmd
@@ -84,8 +84,8 @@ Then: save the files, `quarto preview`, paste errors back.
 *Finished early?* Ask for a dashboard page (`format: dashboard`), or publish with [Netlify Drop](https://app.netlify.com/drop).
 
 ::: notes
-25 minutes. Give it the week's README (data dictionary) as context.
+25 minutes. Point it at data/README.md (data dictionary).
 Eurovision example: "Which countries give Australia the most points?" using eurovision-votes.csv.
-Fallback: exercises/demo-eurovision + add-later/_quarto.yml.
+No _quarto.yml yet (skipped 1.4)? Copy add-later/_quarto.yml first.
 Netlify Drop: drag the _site folder in; link lasts 24 hours without an account.
 :::

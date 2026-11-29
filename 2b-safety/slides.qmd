@@ -37,8 +37,8 @@ Codex and Claude Code both ask before editing files or running commands by defau
 
 ```
 exercises/
-├── my-report/        # the AI works here
-└── my-report-v1/     # your copy: don't touch
+├── eurovision/        # the AI works here
+└── eurovision-v1/     # your copy: don't touch
 ```
 
 - Copy the folder before each big ask
@@ -71,6 +71,6 @@ Same as the session 1 routine, plus a check and a way back. You review the chang
 
 ## Exercise 2.1: save a copy {.task}
 
-1. Copy your report folder: `my-report/` → `my-report-v1/`
-2. Agent users: start the agent **inside** `my-report/`
+1. Copy your project folder: `eurovision/` → `eurovision-v1/`
+2. Agent users: start the agent **inside** `eurovision/`
 3. *Stretch:* `git init` and a first commit

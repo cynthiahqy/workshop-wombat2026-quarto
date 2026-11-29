@@ -82,8 +82,9 @@ You review the result and the changes, not every keystroke.
 ## Demo: one prompt to a small website
 
 ::: notes
-In exercises/demo-eurovision, with _quarto.yml copied in and a saved copy of the folder.
-Prompt: "Add a page votes.qmd that answers: which countries give Australia the most points in finals? Use data/eurovision-votes.csv. Compute every number in code. Add it to the navbar. Render to check it works."
+In a separate copy of exercises/eurovision (not the participants' folder), with _quarto.yml copied in and a saved copy next to it.
+Prompt: "Add a page winners.qmd that answers: which countries have won Eurovision most often since 1990? Use data/eurovision.csv and data/README.md. Compute every number in code. Add it to the navbar. Render to check it works."
+Use a different question from the participants' plan ideas, so the demo doesn't give away their exercise.
 Point out: it reads _quarto.yml, writes one new file, edits the navbar, renders, fixes an error.
 Then show what changed (the agent's list of edits; git diff for the stretch crowd).
 Record it beforehand as a backup.

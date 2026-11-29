@@ -9,7 +9,7 @@ Who is this site for? What do they want to know?
 
 ## Data
 
-- File(s): `data/...`
+- Files: `data/eurovision.csv` (results), `data/eurovision-votes.csv` (votes)
 - Data dictionary: `data/README.md`
 
 ## Pages
@@ -19,6 +19,8 @@ Who is this site for? What do they want to know?
 | `index.qmd` | Home | What the site is about, and links to the pages |
 | `report.qmd` | Report | My report from session 1 |
 | `TODO.qmd` | TODO | One question about the data, answered with a figure |
+
+Question ideas: Which countries give Australia the most points? Do juries and televoters agree? Does running order matter? Do host countries do better?
 
 ## Navigation
 
