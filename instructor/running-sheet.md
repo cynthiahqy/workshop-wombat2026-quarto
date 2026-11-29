@@ -1,0 +1,220 @@
+# Running sheet: Intro to Publishing with Quarto
+
+WOMBAT 2026 · Monday 30 November · 09:00–12:30 · Room 8.53 · 5 participants
+
+Not part of the website. Walk through it with the slides open (`quarto preview`, then each block's `slides.html`). Press `s` in a deck for speaker notes.
+
+## Before Monday
+
+- [ ] Exercises download: zip `exercises/` and fix the link in `pre-work.qmd` (it's still a TODO)
+- [ ] Check survey answers: who uses which AI tools, who installed Codex or Claude Code
+- [ ] "Things I've made" screenshots and links (`1b`): course sites, CV, website
+- [ ] Rehearse and record the session 2 demo (`2a`) as a backup
+- [ ] Demo folder ready: a copy of `exercises/demo-eurovision` with `add-later/_quarto.yml` copied in, plus a saved copy next to it
+- [ ] Feedback form and QR codes (`2f`)
+- [ ] Test Positron on a clean machine: Preview button, "Select for Compare", Ctrl+Space in YAML
+- [ ] Look at the dense slides at projector size: `1c` "YAML validation", `2d` "Anatomy of a website", `2a` "The ladder"
+
+On the day: arrive 08:30 for drop-in setup help.
+
+---
+
+## Session 1: foundations (09:00–10:30)
+
+### 09:00–09:10 · Welcome and setup check · `1a-welcome`
+
+| Slide | Do |
+|---|---|
+| About me | 30 seconds |
+| About you | Go round: name, R or Python, one thing they'd like to make |
+| Setup check | **Your turn:** everyone runs `quarto check`. Note who has no R or Python; help them during exercise 1.1 |
+| Today: two sessions | Session 1 skills are how you check the AI in session 2 |
+| One document, four layers | Map for the day. Don't dwell, it comes back in `2a` |
+| How we'll work | Show the site, full-screen slides, the sidebar |
+| Today's project | Dataset or Eurovision demo |
+
+**If behind:** skip "How we'll work".
+
+### 09:10–09:20 · What is Quarto? · `1b-quarto` (first section)
+
+| Slide | Do |
+|---|---|
+| Quarto ... (×2) | Horst schematic. One source, many outputs; works in any editor |
+| Things I've made: course sites, CV, website | About 3 minutes total. Screenshots are TODO |
+| More: the Quarto gallery | Point to it, don't browse |
+
+### 09:20–09:35 · Render your first document · `1b-quarto`
+
+| Slide | Do |
+|---|---|
+| My turn: a tour of Quarto in Positron | **My turn** (5 min): open `exercises/demo-eurovision`, Preview, change a word and save, terminal `quarto render` / `quarto preview`, visual mode |
+| Rendering options | Preview button, terminal, `quarto::quarto_render()` |
+| Under the hood | knitr/Jupyter → `.md` → Pandoc. "Everything you write is plain text" |
+| Exercise 1.1 | **Your turn** (8 min) |
+
+**Exercise 1.1 check:** the output is `report.html` next to `report.qmd`, plus a `report_files/` folder.
+
+### 09:35–09:55 · Practice: YAML and code cells · `1b-quarto` (anatomy)
+
+| Slide | Do |
+|---|---|
+| Basic components | YAML, Markdown, code |
+| YAML metadata | Indentation matters: set up debugging |
+| Why YAML? | Instead of command-line flags |
+| Change one line of YAML | **My turn:** HTML, Typst, Word side by side |
+| YAML completion | Ctrl+Space in the header |
+| Code cells and `#|` options | The four options in the table |
+| Cross-references, citations, inline code | Numbers from code: comes back in session 2 |
+| Exercise 1.2 | **Your turn** (12 min) |
+
+**Exercise 1.2 watch for:** `label: main` without `fig-` (renders `?@fig-main`), YAML indentation. Both are good lead-ins to debugging.
+
+**If behind:** skip "Why YAML?" and "YAML completion".
+
+### 09:55–10:10 · Debugging · `1c-debugging`
+
+| Slide | Do |
+|---|---|
+| Which stage failed? | YAML → code → output |
+| Reading a YAML error | Line:column, ignore the stack trace |
+| YAML validation | Invalid vs valid |
+| Reading a code error | Cell label and lines |
+| Paths are relative to the `.qmd` | |
+| `quarto check` | When nothing renders |
+| Other gotchas | Cloud drives (Dropbox!), Windows paths, warnings |
+| A routine | Render, read, change one thing, render |
+| Exercise 1.3 | **Your turn** (8 min) |
+
+**Exercise 1.3 answers** (all tested with Quarto 1.10, R and Python):
+
+| File | Error | Fix |
+|---|---|---|
+| `broken-yaml.qmd` | `YAMLException: bad indentation of a mapping entry (7:4)` | Line 7: indent `code-fold: true` by 4 spaces, like `toc` |
+| `missing-package.qmd` | `there is no package called 'ggplot'` … `Quitting from missing-package.qmd:6-11 [setup]` | `library(ggplot2)`. Point out: "not installed or misspelled?" |
+| `missing-package-py.qmd` | `ModuleNotFoundError: No module named 'matplotlib.pyplt'` | `matplotlib.pyplot` |
+| `bad-path.qmd` | `cannot open the connection` (R doesn't name the file; the backtrace does) | `../demo-eurovision/data/eurovision.csv` |
+| `bad-path-py.qmd` | `FileNotFoundError: ... 'demo-eurovision/data/eurovision.csv'` | Same: add `../` |
+| *Stretch:* `crossref.qmd` / `-py` | Renders, with `WARNING ... Unable to resolve crossref @fig-entries`; the text shows `?@fig-entries` | `#| label: fig-entries` |
+
+### 10:10–10:20 · If time: from document to project · `1d-projects`
+
+Skip to the recap if debugging ran over. Session 2 works either way.
+
+| Slide | Do |
+|---|---|
+| Quarto projects ... | One command, shared YAML, one output folder |
+| Project types | `default`, `website`, `book` |
+| A website in one file | `format:` in `_quarto.yml` applies to every page |
+| Exercise 1.4 | **Your turn** (5 min): copy `add-later/_quarto.yml`, `quarto preview` |
+
+**Exercise 1.4 watch for:** both `report.qmd` and `report-py.qmd` still in the folder. Quarto renders both, and one fails. Delete the one for the other language.
+
+### 10:20–10:30 · Recap and slack · `1d-projects`
+
+| Slide | Do |
+|---|---|
+| What you can do now | |
+| Next: the AI writes, you check | Bridge. Agent users: check it starts during the break |
+
+### 10:30–10:45 · Break
+
+Help anyone with agent installs.
+
+---
+
+## Session 2: Quarto accelerated with AI (10:45–12:15)
+
+Times are approximate, with about 15 minutes of slack spread through. Everyone works at their own level: web chat, or Codex / Claude Code.
+
+### 10:45–10:55 · Why, and a demo · `2a-agents`
+
+| Slide | Do |
+|---|---|
+| "Make me a Word report" | Two prompts |
+| Output tokens for the same report | One prompt, one model: it's about the mechanism |
+| It's not just tokens | |
+| One project, four layers | The session 2 map: structure and instructions |
+| The ladder | Agent optional; same steps at every level |
+| What a coding agent adds | |
+| Demo | **My turn** (4 min). Prompt is in the speaker notes. Show what changed at the end |
+
+**If the demo fails:** play the recording, or turn the failure into the point: read the error together.
+
+### 10:55–11:10 · Working safely · `2b-safety`
+
+| Slide | Do |
+|---|---|
+| Web chat vs coding agent | Sees / runs / changes |
+| Ground rules | Project folder, read approvals, no sensitive data, no secrets |
+| Save a copy before you ask | Show "Select for Compare" in Positron |
+| Stretch: git | Only for those who have it |
+| The loop | Same as the session 1 routine, plus a check and a way back |
+| Exercise 2.1 | **Your turn** (3 min): copy the folder, start the agent inside it |
+
+### 11:10–11:22 · Plan and point to docs · `2c-plan`
+
+| Slide | Do |
+|---|---|
+| Plan the website | Template: `add-later/plan.md` |
+| Project instructions file | `starter-kit/CLAUDE.md`, or `AGENTS.md` for Codex |
+| Point the AI to current Quarto docs | `llms.txt`, Posit skills |
+| A skill is a Markdown file | Instructions are always read; a skill loads when needed |
+| Exercise 2.2 | **Your turn** (6 min) |
+
+**Watch for:** plans that are too big. One new page is enough.
+
+### 11:22–11:52 · Build the website · `2d-website`
+
+| Slide | Do |
+|---|---|
+| Why a project? | |
+| Anatomy of a website | |
+| `_quarto.yml` | Two things to check: a new `.qmd` **and** the navbar |
+| Prompting for a website | Agent prompt vs web chat prompt |
+| Exercise 2.3 | **Your turn** (20+ min). Circulate. Pair web-chat users with agent users to compare |
+
+**Fallback** (no site, broken setup): `exercises/demo-eurovision` with `add-later/_quarto.yml`.
+**Finished early:** dashboard page, or Netlify Drop (drag `_site/` in; the link lasts 24 hours without an account).
+
+### 11:52–12:10 · Review and fix · `2e-review`
+
+| Slide | Do |
+|---|---|
+| It renders. Is it right? | |
+| Known failure modes | Citation anecdote |
+| Built-in first | `toc-location: left`, not CSS |
+| See what changed | What to look for |
+| Go back | Copy the file back; git as stretch |
+| Exercise 2.4 | **Your turn** (10 min) |
+
+**`review-practice/` answers** (five planted problems; the site renders cleanly with no warnings):
+
+| Where | Problem | Fix |
+|---|---|---|
+| `_quarto.yml` | `toc-style: floating` is not a Quarto option; ignored silently | Delete it, or use `toc-location: left` |
+| `index.qmd` | `<style>` block moving the TOC: a workaround | Delete it; use `toc-location: left` in `_quarto.yml` |
+| `references.bib` | Wrong year (2021) and URL (`2021-05-18` week). The data is TidyTuesday 2022-05-17 | `year = {2022}`, URL `.../data/2022/2022-05-17` |
+| `votes.qmd` YAML | `output: html_document` is R Markdown syntax; ignored | Delete it (format comes from `_quarto.yml`) |
+| `votes.qmd` text | Typed and wrong: "most points from the United Kingdom, a total of 142". Actual finals 2015–2022: Sweden 75, Poland 60, UK 59 | Inline code: `` `r by_country$from_country[1]` `` and `` `r by_country$points[1]` `` (Python: `` `{python} by_country.index[0]` ``) |
+
+### 12:10–12:15 · Handout and questions · `2f-wrap-up`
+
+| Slide | Do |
+|---|---|
+| What we built | |
+| Four layers to take home | |
+| Checklist | |
+| Starter kit | Plus next steps: `_brand.yml`, publishing |
+| Questions · Feedback | Feedback form (TODO) |
+
+### 12:15–12:30 · Buffer
+
+---
+
+## Where to cut if behind
+
+1. `1d` exercise 1.4 (session 2 works from the demo folder)
+2. `1b` "Why YAML?" and "YAML completion"
+3. `2a` shorten the demo to show only the result
+4. `2c` skip "A skill is a Markdown file" (it's in the starter kit)
+5. `2e` drop step 4 of exercise 2.4 (going back)
