@@ -56,8 +56,8 @@ website:
         contents:
           - href: 2a-working-with-ai/index.qmd
             text: "Working with AI"
-          - href: 2b-building-with-ai/index.qmd
-            text: "Building a website with AI"
+          - href: 2b-projects-with-ai/index.qmd
+            text: "Quarto projects with AI"
           - href: 2c-wrap-up/index.qmd
             text: "Wrap-up"
 

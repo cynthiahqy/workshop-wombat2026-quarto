@@ -14,7 +14,6 @@ title: "Working with AI"
 
 1. Copy your project folder: `eurovision/` → `eurovision-v1/`.
 2. Using a coding agent? Start it **inside** `eurovision/`.
-3. *Stretch:* run `git init` in your report folder and make a first commit, so every change shows up as a diff.
 
 ## Resources
 

@@ -1,5 +1,5 @@
 ---
-title: "Building a website with AI"
+title: "Quarto projects with AI"
 ---
 
 ## Slides
@@ -10,20 +10,27 @@ title: "Building a website with AI"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise 2.2: write the plan
+## Exercise 2.2: plan with AI
 
-1. Copy [`add-later/plan.md`](../exercises/eurovision/add-later/plan.md) into your folder and fill it in.
-2. Add a project instructions file: copy [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) into your folder (for Codex, rename it to `AGENTS.md`).
-3. Save a copy of your folder (stretch: commit).
+1. Add a project instructions file: copy [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) into your folder (for Codex, rename it to `AGENTS.md`).
+2. Ask the AI for a plan, not a website. Coding agent:
 
-*Using a web chat?* Keep the plan, the instructions and [your preferences skill](../starter-kit/skills/my-quarto-preferences/SKILL.md) ready to paste.
+   > Read AGENTS.md and data/README.md. Don't build anything yet. Propose a small website about this data: 2–3 pages, one question per page, and the navigation. Write it to plan.md, following add-later/plan.md.
+
+   Web chat: paste `data/README.md`, the instructions and [`add-later/plan.md`](../exercises/eurovision/add-later/plan.md), and ask it to fill in the plan without writing any code. Save its answer as `plan.md`.
+3. Edit `plan.md` yourself: cut it to **one** new page. Can the data actually answer its question?
+4. Save a copy of your folder.
 
 ## Exercise 2.3: build the website
 
-1. Ask the AI to build the site from your plan. Point it at `data/README.md` (the data dictionary). Eurovision example: *Which countries give Australia the most points?* using `eurovision-votes.csv`.
+1. In a new prompt, ask the AI to build the site from your edited plan. Coding agent:
+
+   > Read plan.md and AGENTS.md. Build the website in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
+
+   Web chat: paste your edited plan, the instructions and the [preferences skill](../starter-kit/skills/my-quarto-preferences/SKILL.md), and ask for the `.qmd` files and the changes to `_quarto.yml`.
 2. With an agent: approve commands one by one. With a web chat: save the files it gives you, render them yourself, and paste errors back.
 3. Render with `quarto preview`. Does every page open from the navbar?
-4. Save a copy when it renders (stretch: commit).
+4. Save a copy when it renders.
 5. *Finished early?* Ask for a dashboard page with `format: dashboard`, or publish your `_site` folder with [Netlify Drop](https://app.netlify.com/drop).
 
 ## Exercise 2.4: review and fix
@@ -32,7 +39,6 @@ title: "Building a website with AI"
 2. Check: are the numbers computed? Are the options real? Are the references right? Did it touch files the plan said not to?
 3. Fix one problem yourself, or ask the AI to. Render.
 4. Go back to your saved copy for one change, and check the site still renders.
-5. *Stretch:* do the same with git: `git diff`, `git restore`.
 
 *Nothing to fix, or no site yet?* Use [`exercises/review-practice/`](../exercises/review-practice/README.md). It has five problems.
 

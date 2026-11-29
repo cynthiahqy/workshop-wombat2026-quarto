@@ -138,7 +138,7 @@ For anyone who hasn't used git. Positron's Source Control panel (left sidebar) s
 Adapted from the AEA "Git and GitHub" aside.
 :::
 
-## Stretch: git as your undo button
+## Worth learning later: git
 
 ```bash
 git init                 # once, in the project folder
@@ -147,6 +147,8 @@ git add -A && git commit -m "before the AI"
 git diff                 # what changed?
 git restore .            # throw it all away
 ```
+
+You might want to use git to version control your projects. Not needed today: saving a copy does the same job.
 
 No GitHub needed. Coding agents work best in a git folder.
 
@@ -166,4 +168,3 @@ Same as the session 1 routine, plus a check and a way back. You review the chang
 
 1. Copy your project folder: `eurovision/` → `eurovision-v1/`
 2. Agent users: start the agent **inside** `eurovision/`
-3. *Stretch:* `git init` and a first commit

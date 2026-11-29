@@ -1,7 +1,7 @@
 # Plan: my website
 
-<!-- Exercise 2.2. Fill this in before you ask the AI for anything.
-     Then give it to the AI (an agent reads it from the folder; in a web chat, paste it). -->
+<!-- Exercise 2.2. Ask the AI to fill this in (plan only, no code), then edit it yourself.
+     Exercise 2.3: ask the AI to build the website from your edited plan. -->
 
 ## Audience
 

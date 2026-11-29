@@ -1,5 +1,5 @@
 ---
-title: "Building a website with AI"
+title: "Quarto projects with AI"
 subtitle: "Plan, build, review"
 format: revealjs
 metadata-files:
@@ -74,13 +74,33 @@ Instructions file = always read. Skill = loaded when the task needs it.
 Install Posit's skills: `npx skills add posit-dev/skills` (any agent), or Claude Code `/plugin marketplace add posit-dev/skills`. Web chat: download SKILL.md and attach it.
 :::
 
-## Exercise 2.2: write the plan {.task}
+## Prompting for a plan
 
-1. Copy `add-later/plan.md` into your folder and fill it in
-2. Add a project instructions file: copy `starter-kit/CLAUDE.md` (Codex: rename to `AGENTS.md`)
-3. Save a copy of your folder
+Ask for a plan first, not the website.
 
-*Web chat:* keep the plan, instructions and `starter-kit/skills/my-quarto-preferences/SKILL.md` ready to paste.
+**Coding agent:**
+
+> Read AGENTS.md and data/README.md. Don't build anything yet. Propose a small website about this data: 2–3 pages, one question per page, and the navigation. Write it to plan.md, following add-later/plan.md.
+
+**Web chat:** paste `data/README.md`, the instructions and `add-later/plan.md`, then:
+
+> Fill in this plan for a small website about this data: 2–3 pages, one question per page. Don't write any code yet.
+
+Then **you** edit the plan: it's yours, not the AI's.
+
+::: notes
+Some agents have a plan mode (Claude Code: Shift+Tab). Use it if you know it; the prompt works either way.
+Why plan first: you check the idea before any files change. Cheaper to fix a plan than a website.
+:::
+
+## Exercise 2.2: plan with AI {.task}
+
+1. Add a project instructions file: copy `starter-kit/CLAUDE.md` into your folder (Codex: rename to `AGENTS.md`)
+2. Ask the AI for a plan, not a website (previous slide)
+3. Edit `plan.md`: cut it to **one** new page. Can the data actually answer its question?
+4. Save a copy of your folder
+
+*Web chat:* save the plan it gives you as `plan.md`.
 
 # Websites are projects
 
@@ -136,15 +156,17 @@ format:
 The two things the AI must change when it adds a page: a new .qmd, and the navbar. Check both.
 :::
 
-## Prompting for a website
+## Prompting to build from the plan
+
+Now a second prompt, to carry out the plan you edited.
 
 **Coding agent:**
 
 > Read plan.md and AGENTS.md. Build the website in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
 
-**Web chat:** paste the plan, instructions and preferences skill, then:
+**Web chat:** paste your edited plan, the instructions and the preferences skill, then:
 
-> Write index.qmd, votes.qmd and the changes to _quarto.yml for the website in this plan. Return only the files.
+> Write the .qmd files and the changes to _quarto.yml for the website in this plan. Return only the files.
 
 Then: save the files, `quarto preview`, paste errors back.
 
@@ -152,7 +174,7 @@ Then: save the files, `quarto preview`, paste errors back.
 
 ## Exercise 2.3: build the website {.task}
 
-1. Ask the AI to build the site from your plan
+1. Ask the AI to build the site from your edited plan (previous slide)
 2. Agent: approve commands one by one. Web chat: save its files, render, paste errors back
 3. Render with `quarto preview`. Does every page open from the navbar?
 4. Save a copy when it renders
@@ -200,7 +222,7 @@ format:
 
 - **Agent:** read its list of edits before you approve
 - **Any tool:** compare a file with your saved copy (Positron: **Select for Compare**)
-- **Stretch:** `git diff`
+- **If you use git:** `git diff`
 
 Look for: new files you didn't ask for, `<style>` or `<script>`, numbers in the text, new `.bib` entries, edits to files the plan said not to touch.
 
@@ -209,7 +231,7 @@ Look for: new files you didn't ask for, `<style>` or `<script>`, numbers in the 
 - Copy the file back from your saved folder
 - Or ask the AI to undo **one** change, and check it did
 
-Stretch, with git:
+If you use git:
 
 ```bash
 git restore votes.qmd   # throw away changes to one file

@@ -52,7 +52,7 @@ In this workshop, participants will:
 | 10:30–10:45 | Break                                                                    |
 | | **Session 2: Quarto accelerated with AI** (times approximate) |
 | 10:45–11:10 | [Working with AI](2a-working-with-ai/index.qmd)                          |
-| 11:10–12:10 | [Building a website with AI](2b-building-with-ai/index.qmd)               |
+| 11:10–12:10 | [Quarto projects with AI](2b-projects-with-ai/index.qmd)                  |
 | 12:10–12:15 | [Wrap-up](2c-wrap-up/index.qmd)                                          |
 | 12:15–12:30 | Buffer                                                                   |
 

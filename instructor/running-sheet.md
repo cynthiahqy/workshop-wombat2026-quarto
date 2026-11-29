@@ -150,11 +150,11 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Ground rules | Project folder, read approvals, no sensitive data, no secrets |
 | Save a copy before you ask | Show "Select for Compare" in Positron |
 | Aside: what is git? | One minute for anyone new to git: commit, diff, restore. GitHub not needed |
-| Stretch: git | Only for those who have it |
+| Worth learning later: git | Not an exercise: "you might want git for version control". Saving a copy does the job today |
 | The loop | Same as the session 1 routine, plus a check and a way back |
 | Exercise 2.1 | **Your turn** (3 min): copy the folder, start the agent inside it |
 
-### 11:10–12:10 · Building a website with AI · `2b-building-with-ai`
+### 11:10–12:10 · Quarto projects with AI · `2b-projects-with-ai`
 
 #### Plan and point to docs (about 12 min)
 
@@ -164,9 +164,10 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Project instructions file | `starter-kit/CLAUDE.md`, or `AGENTS.md` for Codex |
 | Point the AI to current Quarto docs | `llms.txt`, Posit skills |
 | A skill is a Markdown file | Instructions are always read; a skill loads when needed |
-| Exercise 2.2 | **Your turn** (6 min) |
+| Prompting for a plan | Plan first, no building. Mention plan mode (Claude Code: Shift+Tab) |
+| Exercise 2.2: plan with AI | **Your turn** (8 min): instructions file, AI drafts `plan.md`, they cut it to one page |
 
-**Watch for:** plans that are too big. One new page is enough.
+**Watch for:** plans that are too big, or questions the data can't answer. One new page is enough.
 
 #### Build the website (about 30 min)
 
@@ -175,7 +176,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Why a project? | |
 | Anatomy of a website | |
 | `_quarto.yml` | Two things to check: a new `.qmd` **and** the navbar |
-| Prompting for a website | Agent prompt vs web chat prompt |
+| Prompting to build from the plan | A second, separate prompt: build what's in the edited plan |
 | Exercise 2.3 | **Your turn** (20+ min). Circulate. Pair web-chat users with agent users to compare |
 
 **Fallback** (broken folder): unzip a fresh `exercises/eurovision` and copy in `add-later/_quarto.yml`.
@@ -229,9 +230,9 @@ Session 2 under plan B (about 90 minutes):
 | 15 | `1c` Debugging | Nothing. Skip the crossref stretch if needed |
 | 5 | `2a` Working with AI: why | Skip the token table and the ladder |
 | 10 | `2a` Working with AI: safety | Skip the git stretch slide |
-| 7 | `2b` Building: plan | Skip "A skill is a Markdown file". The plan template is enough |
-| 25 | `2b` Building: build | Nothing: this is the core |
-| 13 | `2b` Building: review | Drop step 4 of exercise 2.4 (going back); point early finishers to `review-practice/` |
+| 7 | `2b` Projects: plan | Skip "A skill is a Markdown file". The plan template is enough |
+| 25 | `2b` Projects: build | Nothing: this is the core |
+| 13 | `2b` Projects: review | Drop step 4 of exercise 2.4 (going back); point early finishers to `review-practice/` |
 | 5 | `2c` Wrap-up | Checklist and starter kit only |
 
 Exercise 1.4 isn't needed: everyone copies `add-later/_quarto.yml` at the start of exercise 2.3.
