@@ -262,7 +262,7 @@ Same as the session 1 routine, plus a check and a way back. You review the chang
 
 # Your turn {background-color="#CCDA51"}
 
-## Exercise 2.4: review and fix {.task}
+## Exercise: review and fix {.task}
 
 1. Open `exercises/review-practice/`.
 2. Check yourself or with AI: numbers computed? Options real? References right? Files you said not to touch?

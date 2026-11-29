@@ -78,7 +78,7 @@ A second, separate prompt: build what's in your edited plan. Check the result li
 
 You don't need to save copies: the original is always at [`exercises.zip`](../exercises.zip). Download and unzip it again as `exercises-original/` to compare files (in Positron, right-click two files → **Select for Compare** / **Compare with Selected**) or to copy an original file back.
 
-## Exercise 2.4: review and fix
+## Exercise: review and fix
 
 1. Open [`exercises/review-practice/`](../exercises/review-practice/README.md).
 2. Check yourself or with AI: numbers computed? Options real? References right? Files you said not to touch?

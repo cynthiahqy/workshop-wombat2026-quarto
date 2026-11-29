@@ -192,7 +192,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Worth learning later: git | Not an exercise: "you might want git for version control" |
 | Aside: what is git? | One minute for anyone new to git: commit, diff, restore. GitHub not needed |
 | The loop | Ask, render, check what changed, keep or go back |
-| Exercise 2.4 | **Your turn** (10 min): `review-practice/` |
+| Exercise: review and fix | **Your turn** (10 min): `review-practice/` |
 | Build your own Quarto project | **Your turn**, if time: adapt the planning prompt to their own project |
 
 **`review-practice/` answers** (five planted problems; the site renders cleanly with no warnings):
