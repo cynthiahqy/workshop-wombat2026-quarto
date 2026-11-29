@@ -36,9 +36,7 @@ install.packages(c("rmarkdown", "knitr", "ggplot2"))
 
 ### Download the exercises
 
-<!-- TODO: link to zip / GitHub repo once ready -->
-
-Download and unzip the [exercises folder](). It contains a worked demo (`demo-eurovision/`) and the template for your own report (`my-report/`).
+Download and unzip [`exercises.zip`](exercises.zip). It contains the exercises (a worked demo, a template for your own report, debugging and review files) and the starter kit.
 
 ### Check it works
 

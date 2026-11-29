@@ -74,7 +74,7 @@ The only four-layer slide in session 1: a map for the day. We come back to it at
 
 Stuck at any point? Put your hand up.
 
-Slides, exercises and links: [🔗 teaching.cynthiahqy.com/quarto-ai](https://teaching.cynthiahqy.com/quarto-ai/)
+Slides, exercises and links: [🔗 the workshop website](../index.qmd) · [exercises.zip](../exercises.zip)
 
 ::: notes
 Show how to open the slides full screen and use the sidebar.

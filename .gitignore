@@ -15,3 +15,6 @@ node_modules/
 # Session exports (private)
 *-set-up-a-workshop-repo-*
 *.jsonl
+
+# Built by make-zip.sh
+exercises.zip
