@@ -59,30 +59,6 @@ In this workshop, participants will:
 | 12:10–12:15 | [Handout and questions](2f-wrap-up/index.qmd)                            |
 | 12:15–12:30 | Buffer                                                                   |
 
---------------------------------------------------------------------------|
-| 08:30–09:00 | Setup help (optional, drop in)                                            |
-| | **Session 1: foundations** |
-| 09:00–09:10 | [Welcome and setup check](1a-welcome/index.qmd)                          |
-| 09:10–09:55 | [What is Quarto? Render your first document](1b-quarto/index.qmd)        |
-| 09:55–10:10 | [Debugging](1c-debugging/index.qmd)                                      |
-| 10:10–10:30 | [If time: from document to project · Recap](1d-projects/index.qmd)       |
-| 10:30–10:45 | Break                                                                    |
-| | **Session 2: Quarto accelerated with AI** (times approximate) |
-| 10:45–10:55 | [Why, and a demo](2a-agents/index.qmd)                                   |
-| 10:55–11:10 | [Working safely](2b-safety/index.qmd)                                    |
-| 11:10–11:22 | [Plan and point to docs](2c-plan/index.qmd)                              |
-| 11:22–11:52 | [Build the website](2d-website/index.qmd)                                |
-| 11:52–12:10 | [Review and fix](2e-review/index.qmd)                                    |
-| 12:10–12:15 | [Handout and questions](2f-wrap-up/index.qmd)                            |
-| 12:15–12:30 | Buffer                                                                   |
-
-## By the end of the workshop you will
-
-- understand the basics of the Quarto publishing framework and related tools, including pandoc, knitr, jupyter, typst and markdown
-- render and edit a Quarto document, and fix common render errors yourself
-- turn a document into a Quarto project and website
-- use AI (a web chat or a coding agent) to build a small website, check its changes, and go back to a saved version
-
 ------------------------------------------------------------------------
 
 ![](https://i.creativecommons.org/l/by/4.0/88x31.png) Materials licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) by Cynthia Huang. Demo data (Eurovision) from [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-05-17) (CC0).
