@@ -6,17 +6,27 @@ title: "About"
 
 This course provides an introduction to scientific and technical publishing using Quarto. We will cover the basic syntax of Quarto documents, including R/Python code chunks, selected formats (PDF, presentations and websites), and customisation options. We will also discuss ways to use agentic assistance (e.g. Claude Code) to create and edit Quarto documents.
 
-## Abstract (revised)
+## Workshop Abstract
 
-This hands-on tutorial introduces scientific and technical publishing with Quarto. We will cover the basic syntax of Quarto documents, including R/Python code chunks, then render the same content as a PDF, a slide deck and a website, with customisation options along the way. Over the morning you will build a personal website that can host your profile, papers and replication packages. We will also look at using agentic assistance (e.g. Claude Code) to create and edit Quarto documents, with workflows that work at every level, from web chat to coding agents.
+This workshop aims to give participants a working foundation in Quarto, and a safe way to use AI tools with it. Participants will learn how to write, render and debug Quarto documents themselves, then use AI (a web chat, or optionally a coding agent) to turn a short report into a small website.
 
-## Why this isn't just another intro to Quarto
+In this workshop, participants will:
 
-More and more documents are drafted with AI. Asking an AI for a finished Word or HTML file is expensive and hard to check. The AI writes all the formatting as well as the content. Every edit regenerates the whole file. Numbers and references are typed in rather than computed or looked up.
+-   learn the basic syntax of Quarto documents: YAML options, Markdown and R code cells
 
-A modular, plain-text publishing framework splits a document into layers: content, style, structure and instructions. The AI only writes the content, and everything else is set up once and reused. In one measurement, asking for a Quarto document instead of a Word document cut output tokens by about 7× [@helveston2026]. These ideas apply whatever tools you use. Quarto is the worked example.
+-   render the same document to HTML, PDF and Word
 
-Session 1 is hands-on Quarto: render, practise and debug. Session 2 applies it with AI, from web chat to coding agents, building a small website whose changes you check yourself.
+-   read error messages and fix common render errors
+
+-   build a small Quarto website with AI, and check and undo the changes it makes
+
+The exercises use a short report on Eurovision results, with data from [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-05-17).
+
+## Why Quarto when AI can write documents?
+
+Asking an AI for a finished Word or HTML file means it has to write all of the formatting as well as the content, and rewrite the whole file every time you ask for a change. Asking for a Quarto document instead means it only writes the text and code, and Quarto handles the formatting. In one measurement, this cut the length of the AI's output by about 7× for a Word report [@helveston2026].
+
+It also makes the AI's work easier to check: numbers are computed in code, references come from a `.bib` file you control, and every change is visible in plain text.
 
 ## Instructor: Cynthia Huang
 
