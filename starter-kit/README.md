@@ -5,7 +5,7 @@ Take these home and adapt them.
 | File | What it's for | Works with |
 |---|---|---|
 | `skills/my-quarto-preferences/SKILL.md` | Your personal rules for writing Quarto | Any tool: install as a skill, add to a chat project, or paste |
-| `CLAUDE.md` | Project instructions for coding agents (copy to `AGENTS.md` for Codex and others) | Claude Code, Codex, Copilot |
+| `AGENTS.md` | Project instructions for coding agents | Codex, Copilot, Gemini CLI, Claude Code |
 | `prompt-template.md` | A prompt for web chat | ChatGPT, Claude, Gemini, Copilot |
 | `checklist.md` | What to check before you trust AI-written documents | Everyone |
 

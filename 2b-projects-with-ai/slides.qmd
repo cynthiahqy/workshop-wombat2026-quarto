@@ -35,7 +35,7 @@ Template: exercises/eurovision/add-later/plan.md. Five minutes of planning saves
 
 ## Project instructions file
 
-```{.markdown filename="AGENTS.md (Codex) / CLAUDE.md (Claude Code)"}
+```{.markdown filename="AGENTS.md"}
 This is a Quarto project.
 
 - Render with `quarto render`. Preview with `quarto preview`.
@@ -48,7 +48,7 @@ This is a Quarto project.
 - Web chat: paste it at the top of your first message
 
 ::: notes
-Copy from starter-kit/CLAUDE.md.
+Copy from starter-kit/AGENTS.md. Works with any coding agent: the prompts say "Read AGENTS.md". Claude Code users who want it loaded automatically can add a CLAUDE.md with the line @AGENTS.md.
 :::
 
 ## Point the AI to current Quarto docs
@@ -108,7 +108,7 @@ Why plan first: you check the idea before any files change. Cheaper to fix a pla
 ::: {.column width="50%"}
 **Coding agent**
 
-1. Copy `starter-kit/CLAUDE.md` into your folder (Codex: rename to `AGENTS.md`)
+1. Copy `starter-kit/AGENTS.md` into your folder
 2. Prompt for a plan (previous slide)
 3. Read `plan.md` and change anything you don't like
 4. Save a copy of your folder
@@ -117,7 +117,7 @@ Why plan first: you check the idea before any files change. Cheaper to fix a pla
 ::: {.column width="50%"}
 **Web chat**
 
-1. New chat: paste `report.qmd`, `starter-kit/CLAUDE.md` and `add-later/plan.md`
+1. New chat: paste `report.qmd`, `starter-kit/AGENTS.md` and `add-later/plan.md`
 2. Prompt for a plan (previous slide)
 3. Save the answer as `plan.md`; change anything you don't like
 4. Save a copy of your folder
@@ -126,63 +126,9 @@ Why plan first: you check the idea before any files change. Cheaper to fix a pla
 
 Check the plan: a website project (`type: website`), `report.qmd` unchanged, a home page, and a navbar.
 
-# Websites are projects
-
-## Why a project?
-
-- The AI adds **one page**, instead of rewriting a long document
-- Shared settings live in one place, `_quarto.yml`, so every page looks the same
-- `_quarto.yml` is a map of the project, for you and for the AI
-
-## Anatomy of a website
-
-::: {layout-ncol="2"}
-```
-eurovision/
-├── _quarto.yml
-├── index.qmd
-├── report.qmd
-├── votes.qmd
-├── references.bib
-├── data/
-└── _site/        # the rendered website
-```
-
-- `_quarto.yml`: project, website and shared options
-- One `.qmd` per page
-- `data/`, images, `.bib`: everything the pages need
-- `_site/`: output, ready to publish
-:::
-
-## `_quarto.yml`
-
-```{.yaml filename="_quarto.yml"}
-project:
-  type: website
-
-website:
-  title: "Douze Points"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - href: report.qmd
-        text: Report
-      - href: votes.qmd
-        text: Votes
-
-format:
-  html:
-    toc: true
-```
-
-::: notes
-The two things the AI must change when it adds a page: a new .qmd, and the navbar. Check both.
-:::
-
 ## Prompting to build from the plan {.smaller}
 
-Now a second prompt, to carry out the plan you edited.
+Now a second prompt, to carry out the plan you edited. Check the result like in session 1: `_quarto.yml`, one `.qmd` per page, a navbar.
 
 :::: columns
 ::: {.column width="50%"}

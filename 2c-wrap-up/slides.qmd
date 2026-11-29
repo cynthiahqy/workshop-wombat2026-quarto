@@ -30,7 +30,7 @@ metadata-files:
 
 ## Starter kit
 
-[`starter-kit/`](../starter-kit/README.md): preferences skill, `CLAUDE.md`, web chat prompt template, checklist
+[`starter-kit/`](../starter-kit/README.md): preferences skill, `AGENTS.md`, web chat prompt template, checklist
 
 More:
 

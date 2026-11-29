@@ -16,7 +16,7 @@ Instructor: Cynthia Huang (LMU Munich)
 | `exercises/eurovision/` | The project for both sessions: report, data, data dictionary, and files to add later |
 | `exercises/debugging/` | Broken files for session 1 (R) |
 | `exercises/review-practice/` | A small AI-written site with five planted problems (session 2) |
-| `starter-kit/` | Take-home: preferences skill, CLAUDE.md, web chat prompt, checklist |
+| `starter-kit/` | Take-home: preferences skill, AGENTS.md, web chat prompt, checklist |
 
 ## Build
 

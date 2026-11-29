@@ -1,6 +1,6 @@
 # Project instructions
 
-This is a Quarto project. Copy this file to `AGENTS.md` for tools other than Claude Code.
+This is a Quarto project. Most coding agents (Codex, Copilot, Gemini CLI, Posit Assistant) read `AGENTS.md` automatically. Claude Code loads `CLAUDE.md` automatically: if you want that, add a `CLAUDE.md` containing the line `@AGENTS.md`.
 
 - Render with `quarto render` (whole project) or `quarto render <file>`.
 - Preview with `quarto preview`.

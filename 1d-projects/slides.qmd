@@ -26,6 +26,31 @@ project:
 - `website`: websites and blogs
 - `book`: books
 
+## Why a project?
+
+- Add a page without touching the others
+- Shared settings live in one place, `_quarto.yml`, so every page looks the same
+- `_quarto.yml` is a map of the project, for you and, in session 2, for the AI
+
+## Anatomy of a website
+
+::: {layout-ncol="2"}
+```
+eurovision/
+├── _quarto.yml
+├── index.qmd
+├── report.qmd
+├── references.bib
+├── data/
+└── _site/      # output
+```
+
+- `_quarto.yml`: project, website and shared options
+- One `.qmd` per page
+- `data/`, images, `.bib`: everything the pages need
+- `_site/`: output, ready to publish
+:::
+
 ## A website in one file
 
 ```{.yaml filename="_quarto.yml"}
@@ -36,6 +61,8 @@ website:
   title: "Douze Points"
   navbar:
     left:
+      - href: index.qmd
+        text: Home
       - href: report.qmd
         text: Report
 
@@ -46,7 +73,8 @@ format:
 
 ::: notes
 format: in _quarto.yml applies to every page. A page's own YAML overrides it.
-Optional segment: skip if debugging ran long. If skipped, everyone copies add-later/_quarto.yml at the start of exercise 2.3.
+Adding a page = a new .qmd plus a line in the navbar. That's what to check when the AI does it in session 2.
+If short on time: show these slides, skip exercise 1.4. Everyone copies add-later/_quarto.yml at the start of exercise 2.3 anyway.
 :::
 
 ## Exercise 1.4: make it a project {.task}

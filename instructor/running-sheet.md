@@ -9,7 +9,7 @@ Not part of the website. Walk through it with the slides open (`quarto preview`,
 - [ ] Exercises download: zip `exercises/` and fix the link in `pre-work.qmd` (it's still a TODO)
 - [ ] Check survey answers: who uses which AI tools, who installed Codex or Claude Code
 - [ ] Test Positron on a clean machine: Preview button, "Select for Compare"
-- [ ] Look at the dense slides at projector size: `1c` "YAML validation", `2b` "Anatomy of a website", `2a` "The ladder"
+- [ ] Look at the dense slides at projector size: `1c` "YAML validation", `1d` "Anatomy of a website", `2a` "The ladder"
 
 On the day: arrive 08:30 for drop-in setup help.
 
@@ -99,15 +99,17 @@ On the day: arrive 08:30 for drop-in setup help.
 | `bad-path.qmd` | `'eurovision/data/eurovision.csv' does not exist in current working directory: '.../exercises/debugging'` | `../eurovision/data/eurovision.csv`. The message shows the folder it looked in |
 | *Stretch:* `crossref.qmd` | Renders, with `WARNING ... Unable to resolve crossref @fig-entries`; the text shows `?@fig-entries` | `#| label: fig-entries` |
 
-### 10:10–10:20 · From document to project (optional) · `1d-projects`
+### 10:10–10:20 · From document to project · `1d-projects`
 
-Skip to the recap if debugging ran over. Session 2 works either way.
+Always show the slides (about 5 min): session 2 relies on them. Skip exercise 1.4 if debugging ran over.
 
 | Slide | Do |
 |---|---|
 | Quarto projects ... | One command, shared YAML, one output folder |
 | Project types | `default`, `website`, `book` |
-| A website in one file | `format:` in `_quarto.yml` applies to every page |
+| Why a project? | Add a page without touching the others; `_quarto.yml` is the map |
+| Anatomy of a website | One `.qmd` per page; `_site/` is the output |
+| A website in one file | `format:` in `_quarto.yml` applies to every page. Adding a page = new `.qmd` + a navbar line |
 | Exercise 1.4 | **Your turn** (5 min): copy `add-later/_quarto.yml`, `quarto preview` |
 
 **Exercise 1.4 watch for:** there's no `index.qmd` yet, so Quarto uses `README.md` as the home page, and `add-later/plan.md` shows up as a page too. Both are fine: the AI adds a real `index.qmd` in session 2.
@@ -161,7 +163,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Slide | Do |
 |---|---|
 | Plan the website | Template: `add-later/plan.md` |
-| Project instructions file | `starter-kit/CLAUDE.md`, or `AGENTS.md` for Codex |
+| Project instructions file | `starter-kit/AGENTS.md` for every agent; the prompts say "Read AGENTS.md" |
 | Point the AI to current Quarto docs | `llms.txt`, Posit skills |
 | A skill is a Markdown file | Instructions are always read; a skill loads when needed |
 | Prompting for a plan | Plan first, no building. Mention plan mode (Claude Code: Shift+Tab) |
@@ -173,9 +175,6 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 
 | Slide | Do |
 |---|---|
-| Why a project? | |
-| Anatomy of a website | |
-| `_quarto.yml` | Two things to check: a new `.qmd` **and** the navbar |
 | Prompting to build from the plan | A second, separate prompt: build what's in the edited plan |
 | Exercise 2.3 | **Your turn** (20+ min). Circulate. Pair web-chat users with agent users to compare |
 
@@ -220,7 +219,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 
 ### Plan B: session 1 runs long → debugging opens session 2
 
-If `1b` runs past about 10:05, stop after exercise 1.2. Do the `1d` recap (skip exercise 1.4), then break. Open session 2 with `1c` debugging. It works as a bridge: "this is how you'll check the AI's work".
+If `1b` runs past about 10:05, stop after exercise 1.2. Do the `1d` slides and recap (skip exercise 1.4), then break. Open session 2 with `1c` debugging. It works as a bridge: "this is how you'll check the AI's work".
 
 Session 2 under plan B (about 90 minutes):
 
@@ -238,7 +237,7 @@ Exercise 1.4 isn't needed: everyone copies `add-later/_quarto.yml` at the start 
 
 ### Smaller cuts
 
-1. `1d` exercise 1.4 (everyone copies `add-later/_quarto.yml` in exercise 2.3 anyway)
+1. `1d` exercise 1.4 (keep the slides; everyone copies `add-later/_quarto.yml` in exercise 2.3 anyway)
 2. `1b` "Many Quarto formats & features", one "YAML validation", the two "More YAML?" slides
 3. `2a` skip the token table
 4. `2b` skip "A skill is a Markdown file" (it's in the starter kit)

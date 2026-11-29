@@ -18,7 +18,7 @@ Before the AI changes any files, ask it to plan how to turn your existing report
 ::: {.column width="48%"}
 **Coding agent**
 
-1. Copy [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) into your folder (for Codex, rename it to `AGENTS.md`).
+1. Copy [`starter-kit/AGENTS.md`](../starter-kit/AGENTS.md) into your folder.
 2. Prompt:
 
    > Read AGENTS.md and report.qmd. Don't change any files yet. Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Write the plan to plan.md, following add-later/plan.md.
@@ -33,7 +33,7 @@ Before the AI changes any files, ask it to plan how to turn your existing report
 ::: {.column width="48%"}
 **Web chat**
 
-1. New chat: paste `report.qmd`, [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) and [`add-later/plan.md`](../exercises/eurovision/add-later/plan.md).
+1. New chat: paste `report.qmd`, [`starter-kit/AGENTS.md`](../starter-kit/AGENTS.md) and [`add-later/plan.md`](../exercises/eurovision/add-later/plan.md).
 2. Prompt:
 
    > Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Don't write any code yet.
