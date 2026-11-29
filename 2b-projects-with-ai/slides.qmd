@@ -7,9 +7,43 @@ metadata-files:
 bibliography: ../references.bib
 ---
 
-# Plan before you prompt
+# Give AI context and information
 
-## Plan the website project {.smaller}
+## Point the AI to current Quarto docs
+
+Models learn Quarto from old examples: R Markdown `output:`, options that changed.
+
+- Current docs for AI: [quarto.org/llms.txt](https://quarto.org/llms.txt)
+- Posit's Quarto skills: [github.com/posit-dev/skills](https://github.com/posit-dev/skills/tree/main/quarto)
+
+## Skills contain reusable instructions
+
+```markdown
+---
+name: my-quarto-preferences
+description: Use when writing or editing Quarto documents.
+---
+
+- Put chunk options in `#|` comments.
+- Every figure needs a label, caption and alt text.
+- Only cite keys that exist in references.bib.
+```
+
+::: notes
+YAML + Markdown: participants know this format now.
+Instructions file = always read. Skill = loaded when the task needs it.
+Install Posit's skills: `npx skills add posit-dev/skills` (any agent), or Claude Code `/plugin marketplace add posit-dev/skills`. Web chat: download SKILL.md and attach it.
+:::
+
+## Projects need plans
+
+* Coding agents are very powerful, but it can be hard to review a whole new website.
+* Planning elements one at a time helps keep things manageable.
+* Before the AI changes any files, ask it to plan the Quarto website project.
+
+## From doc to website {.smaller}
+
+Here's a sample plan for a website around the eurovision report.
 
 ```{.markdown filename="plan.md"}
 ## Pages
@@ -33,7 +67,10 @@ bibliography: ../references.bib
 Template: exercises/eurovision/add-later/plan.md. Five minutes of planning saves twenty minutes of undoing.
 :::
 
-## Project instructions file
+
+## AGENTS.md
+
+Put an `AGENTS.md` file inside your project folder to tell AI agents what the folder is for.
 
 ```{.markdown filename="AGENTS.md"}
 This is a Quarto project.
@@ -51,41 +88,15 @@ This is a Quarto project.
 Copy from starter-kit/AGENTS.md. Works with any coding agent: the prompts say "Read AGENTS.md". Claude Code users who want it loaded automatically can add a CLAUDE.md with the line @AGENTS.md.
 :::
 
-## Point the AI to current Quarto docs
-
-Models learn Quarto from old examples: R Markdown `output:`, options that changed.
-
-- Current docs for AI: [quarto.org/llms.txt](https://quarto.org/llms.txt)
-- Posit's Quarto skills: [github.com/posit-dev/skills](https://github.com/posit-dev/skills/tree/main/quarto)
-
-## A skill is a Markdown file
-
-```markdown
----
-name: my-quarto-preferences
-description: Use when writing or editing Quarto documents.
----
-
-- Put chunk options in `#|` comments.
-- Every figure needs a label, caption and alt text.
-- Only cite keys that exist in references.bib.
-```
-
-::: notes
-YAML + Markdown: participants know this format now.
-Instructions file = always read. Skill = loaded when the task needs it.
-Install Posit's skills: `npx skills add posit-dev/skills` (any agent), or Claude Code `/plugin marketplace add posit-dev/skills`. Web chat: download SKILL.md and attach it.
-:::
-
 ## Prompting for a plan {.smaller}
 
-Before the AI changes any files, ask it to plan the Quarto website project. Then **you** read and edit the plan: it's yours, not the AI's.
+Your results will different depending on the model you use, and how much information you provide. It can be useful to provide templates
 
 :::: columns
 ::: {.column width="50%"}
 **Coding agent**
 
-> Read AGENTS.md and report.qmd. Don't change any files yet. Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Write the plan to plan.md, following add-later/plan.md.
+> Read AGENTS.md and report.qmd. Don't change any files yet. Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Write the plan to plan.md, **following add-later/plan.md.**
 :::
 
 ::: {.column width="50%"}
@@ -102,7 +113,7 @@ Some agents have a plan mode (Claude Code: Shift+Tab). Use it if you know it; th
 Why plan first: you check the idea before any files change. Cheaper to fix a plan than a website.
 :::
 
-## Exercise 2.2: plan with AI {.task .smaller}
+## Demo: plan with AI {.task .smaller}
 
 :::: columns
 ::: {.column width="50%"}
@@ -111,7 +122,6 @@ Why plan first: you check the idea before any files change. Cheaper to fix a pla
 1. Copy `starter-kit/AGENTS.md` into your folder
 2. Prompt for a plan (previous slide)
 3. Read `plan.md` and change anything you don't like
-4. Save a copy of your folder
 :::
 
 ::: {.column width="50%"}
@@ -120,7 +130,6 @@ Why plan first: you check the idea before any files change. Cheaper to fix a pla
 1. New chat: paste `report.qmd`, `starter-kit/AGENTS.md` and `add-later/plan.md`
 2. Prompt for a plan (previous slide)
 3. Save the answer as `plan.md`; change anything you don't like
-4. Save a copy of your folder
 :::
 ::::
 
@@ -146,9 +155,7 @@ Paste your edited plan, the instructions and the preferences skill, then:
 :::
 ::::
 
-# Your turn {background-color="#CCDA51"}
-
-## Exercise 2.3: build the website {.task .smaller}
+## Demo: build the website {.task .smaller}
 
 :::: columns
 ::: {.column width="50%"}
@@ -157,7 +164,6 @@ Paste your edited plan, the instructions and the preferences skill, then:
 1. New prompt: build from your plan (previous slide)
 2. Approve commands one by one
 3. `quarto preview`: does every page open from the navbar?
-4. Save a copy when it renders
 :::
 
 ::: {.column width="50%"}
@@ -166,11 +172,10 @@ Paste your edited plan, the instructions and the preferences skill, then:
 1. Paste your plan, instructions and preferences skill; prompt (previous slide)
 2. Save each file it gives you into your folder
 3. `quarto preview`; paste any errors back
-4. Save a copy when it renders
 :::
 ::::
 
-*Finished early?* Ask for a new page that explores a question about the data, or a dashboard page (`format: dashboard`), or publish with [Netlify Drop](https://app.netlify.com/drop).
+*Extension:* Ask for a new page that explores a question about the data, or a dashboard page (`format: dashboard`), or publish with [Netlify Drop](https://app.netlify.com/drop).
 
 ::: notes
 25 minutes. The core task is turning report.qmd into a website project: _quarto.yml, a home page, a navbar.
@@ -179,66 +184,95 @@ No _quarto.yml yet (skipped 1.4)? Copy add-later/_quarto.yml first.
 Netlify Drop: drag the _site folder in; link lasts 24 hours without an account.
 :::
 
-# What goes wrong
+## Prompting for new features
 
-## It renders. Is it right?
+When adding new things to a Quarto project, it's worth chatting with AI about implementation options.
 
-A clean render means Quarto understood the file. It doesn't mean the content is correct.
+> I want to add a gallery of images to my website. Are there any built in features in Quarto that support this?
 
-## Known failure modes
+This helps keep your projects simple, since it's always better to use built in features, than let your coding agent reinvent the wheel.
 
-- **Outdated syntax:** R Markdown `output: html_document` instead of `format: html`
-- **Invented options:** YAML keys that don't exist. Quarto often ignores them silently
-- **Typed numbers:** values written into the text instead of computed
-- **Wrong references:** only about half of AI-written BibTeX entries were fully correct [@rao2026bibtex]
-- **Workarounds:** custom CSS or JavaScript where a YAML option exists
+# Reviewing AI output
 
-::: notes
-Anecdote: while preparing this workshop, the AI I worked with guessed a paper title for a .bib entry. Checking against arXiv caught it.
-:::
+## Save a copy before you edit
 
-## Built-in first
-
-1. A built-in YAML option
-2. A vetted extension
-3. Custom code, as a last resort
-
-```yaml
-format:
-  html:
-    toc-location: left     # not 15 lines of CSS
+```
+exercises/
+├── eurovision/        # the AI works here
+└── eurovision-v1/     # your copy: don't touch
 ```
 
-## See what changed
+- Copy the folder before each big ask
+- Something went wrong? Copy the file back
+- See what changed: the agent lists its edits; in Positron, right-click two files → **Select for Compare** / **Compare with Selected**
 
-- **Agent:** read its list of edits before you approve
-- **Any tool:** compare a file with your saved copy (Positron: **Select for Compare**)
-- **If you use git:** `git diff`
-
-Look for: new files you didn't ask for, `<style>` or `<script>`, numbers in the text, new `.bib` entries, edits to files the plan said not to touch.
-
-## Go back
-
-- Copy the file back from your saved folder
-- Or ask the AI to undo **one** change, and check it did
-
-If you use git:
+## Worth learning later: git
 
 ```bash
-git restore votes.qmd   # throw away changes to one file
-git revert HEAD         # undo the last commit
+git init                 # once, in the project folder
+git add -A && git commit -m "before the AI"
+# ... ask the AI ...
+git diff                 # what changed?
+git restore .            # throw it all away
 ```
+
+You might want to use git to version control your projects. Not needed today: saving a copy does the same job.
+
+No GitHub needed. Coding agents work best in a git folder.
+
+## Aside: what is git?
+
+**Git** is version control: "save a copy", but built in and tidy.
+
+::: incremental
+- A **commit** is a snapshot of your whole project folder, with a message saying what changed
+- **Diff**: see exactly which lines changed since the last snapshot
+- **Restore**: go back to any snapshot
+- Time travel with messages, not just timestamps
+:::
+
+. . .
+
+**GitHub** is a website for storing and sharing git projects. You don't need it today.
+
+::: notes
+For anyone who hasn't used git. Positron's Source Control panel (left sidebar) shows the same changes without the terminal.
+Adapted from the AEA "Git and GitHub" aside.
+:::
+
+## The loop
+
+1. Save a copy (or commit)
+2. Ask
+3. Render
+4. Check what changed
+5. Keep it, or go back
+
+::: notes
+Same as the session 1 routine, plus a check and a way back. You review the changes, not the conversation.
+:::
 
 # Your turn {background-color="#CCDA51"}
 
 ## Exercise 2.4: review and fix {.task}
 
-1. Compare your site with your saved copy. What did the AI change?
-2. Check: numbers computed? Options real? References right? Files you said not to touch?
+1. Open `exercises/review-practice/`.
+2. Check yourself or with AI: numbers computed? Options real? References right? Files you said not to touch?
 3. Fix one problem yourself, or ask the AI to. Render.
-4. Go back to your saved copy for one change, and check the site still renders
 
-*Nothing to fix, or no site yet?* Use `exercises/review-practice/`: it has five problems.
+::: notes
+15 minutes. review-practice answers are in the running sheet.
+:::
+
+# Your turn {background-color="#CCDA51"}
+
+## Build your own Quarto project
+
+1. Pick a Quarto project you'd like to create. Look at the Quarto Gallery for ideas
+2. Adapt the planning prompt to your project type and contents.
+3. Look up any new features or YAML options recommended in the plan.
+3. Create the recommended files manually or with a coding agent.
+4. Render & try to debug issues as they come up.
 
 ::: notes
 15 minutes. review-practice answers are in the running sheet.
