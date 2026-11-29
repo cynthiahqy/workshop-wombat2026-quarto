@@ -102,7 +102,7 @@ quarto preview report.qmd              # re-renders when you save
 
 ::: task
 1. In Positron, open the folder `exercises/demo-eurovision` (or `my-report`)
-2. Open `report.qmd` (R) or `report-py.qmd` (Python) and click **Preview**
+2. Open `report.qmd` and click **Preview**
 3. Change a sentence and save. Does the preview update?
 4. In the terminal, run `quarto render report.qmd`. Where did the output go?
 :::
@@ -213,7 +213,7 @@ More options:
 | `echo: false` | Hide the code, show the output |
 | `include: false` | Run the code, show nothing |
 
-Same syntax for R and Python.
+Same syntax for Python (in Jupyter).
 
 ## Cross-references, citations, inline code
 
@@ -221,7 +221,7 @@ Same syntax for R and Python.
 |---|---|
 | `@fig-ranks` | Figure 1 |
 | `[@tidytuesday2022eurovision]` | (Data Science Learning Community 2022) |
-| `` `r nrow(dat)` `` / `` `{python} len(dat)` `` | 1,500 |
+| `` `r nrow(dat)` `` | 1,500 |
 
 Numbers come from code, so they stay right when the data changes.
 
@@ -232,8 +232,8 @@ Numbers come from code, so they stay right when the data changes.
 In `exercises/my-report/` (or `demo-eurovision/`):
 
 1. Change YAML options: add `toc: true`, try `code-fold: true`
-2. Change code cells: fill in the figure, add `#| fig-cap` and `#| fig-alt`, try `#| echo: false`
-3. Refer to the figure in the text with `@fig-main`
+2. Change code cells: edit the figure's `#| fig-cap` and `#| fig-alt`, try `#| echo: false`
+3. Refer to the figure in the text with `@` + its label (`@fig-ranks` in the demo, `@fig-main` in my-report)
 4. Write two sentences under Conclusion. Render.
 
 *Stretch:* render to Typst (`--to typst`); cite your dataset; use inline code for one number.

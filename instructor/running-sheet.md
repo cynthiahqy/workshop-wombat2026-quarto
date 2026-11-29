@@ -11,7 +11,6 @@ Not part of the website. Walk through it with the slides open (`quarto preview`,
 - [ ] "Things I've made" screenshots and links (`1b`): course sites, CV, website
 - [ ] Rehearse and record the session 2 demo (`2a`) as a backup
 - [ ] Demo folder ready: a copy of `exercises/demo-eurovision` with `add-later/_quarto.yml` copied in, plus a saved copy next to it
-- [ ] Feedback form and QR codes (`2f`)
 - [ ] Test Positron on a clean machine: Preview button, "Select for Compare", Ctrl+Space in YAML
 - [ ] Look at the dense slides at projector size: `1c` "YAML validation", `2d` "Anatomy of a website", `2a` "The ladder"
 
@@ -26,8 +25,8 @@ On the day: arrive 08:30 for drop-in setup help.
 | Slide | Do |
 |---|---|
 | About me | 30 seconds |
-| About you | Go round: name, R or Python, one thing they'd like to make |
-| Setup check | **Your turn:** everyone runs `quarto check`. Note who has no R or Python; help them during exercise 1.1 |
+| About you | Go round: name, used R before?, one thing they'd like to make |
+| Setup check | **Your turn:** everyone runs `quarto check`. Note who has no R; help them during exercise 1.1 |
 | Today: two sessions | Session 1 skills are how you check the AI in session 2 |
 | One document, four layers | Map for the day. Don't dwell, it comes back in `2a` |
 | How we'll work | Show the site, full-screen slides, the sidebar |
@@ -85,16 +84,14 @@ On the day: arrive 08:30 for drop-in setup help.
 | A routine | Render, read, change one thing, render |
 | Exercise 1.3 | **Your turn** (8 min) |
 
-**Exercise 1.3 answers** (all tested with Quarto 1.10, R and Python):
+**Exercise 1.3 answers** (all tested with Quarto 1.10 and R):
 
 | File | Error | Fix |
 |---|---|---|
 | `broken-yaml.qmd` | `YAMLException: bad indentation of a mapping entry (7:4)` | Line 7: indent `code-fold: true` by 4 spaces, like `toc` |
 | `missing-package.qmd` | `there is no package called 'ggplot'` … `Quitting from missing-package.qmd:6-11 [setup]` | `library(ggplot2)`. Point out: "not installed or misspelled?" |
-| `missing-package-py.qmd` | `ModuleNotFoundError: No module named 'matplotlib.pyplt'` | `matplotlib.pyplot` |
 | `bad-path.qmd` | `cannot open the connection` (R doesn't name the file; the backtrace does) | `../demo-eurovision/data/eurovision.csv` |
-| `bad-path-py.qmd` | `FileNotFoundError: ... 'demo-eurovision/data/eurovision.csv'` | Same: add `../` |
-| *Stretch:* `crossref.qmd` / `-py` | Renders, with `WARNING ... Unable to resolve crossref @fig-entries`; the text shows `?@fig-entries` | `#| label: fig-entries` |
+| *Stretch:* `crossref.qmd` | Renders, with `WARNING ... Unable to resolve crossref @fig-entries`; the text shows `?@fig-entries` | `#| label: fig-entries` |
 
 ### 10:10–10:20 · If time: from document to project · `1d-projects`
 
@@ -107,7 +104,7 @@ Skip to the recap if debugging ran over. Session 2 works either way.
 | A website in one file | `format:` in `_quarto.yml` applies to every page |
 | Exercise 1.4 | **Your turn** (5 min): copy `add-later/_quarto.yml`, `quarto preview` |
 
-**Exercise 1.4 watch for:** both `report.qmd` and `report-py.qmd` still in the folder. Quarto renders both, and one fails. Delete the one for the other language.
+**Exercise 1.4 watch for:** `my-report` users who haven't set their data file yet: `quarto preview` fails on `data/YOUR-FILE.csv`. Use `demo-eurovision` instead.
 
 ### 10:20–10:30 · Recap and slack · `1d-projects`
 
@@ -195,7 +192,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | `index.qmd` | `<style>` block moving the TOC: a workaround | Delete it; use `toc-location: left` in `_quarto.yml` |
 | `references.bib` | Wrong year (2021) and URL (`2021-05-18` week). The data is TidyTuesday 2022-05-17 | `year = {2022}`, URL `.../data/2022/2022-05-17` |
 | `votes.qmd` YAML | `output: html_document` is R Markdown syntax; ignored | Delete it (format comes from `_quarto.yml`) |
-| `votes.qmd` text | Typed and wrong: "most points from the United Kingdom, a total of 142". Actual finals 2015–2022: Sweden 75, Poland 60, UK 59 | Inline code: `` `r by_country$from_country[1]` `` and `` `r by_country$points[1]` `` (Python: `` `{python} by_country.index[0]` ``) |
+| `votes.qmd` text | Typed and wrong: "most points from the United Kingdom, a total of 142". Actual finals 2015–2022: Sweden 75, Poland 60, UK 59 | Inline code: `` `r by_country$from_country[1]` `` and `` `r by_country$points[1]` `` |
 
 ### 12:10–12:15 · Handout and questions · `2f-wrap-up`
 
@@ -205,7 +202,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Four layers to take home | |
 | Checklist | |
 | Starter kit | Plus next steps: `_brand.yml`, publishing |
-| Questions · Feedback | Feedback form (TODO) |
+| Questions · Thank you! | |
 
 ### 12:15–12:30 · Buffer
 

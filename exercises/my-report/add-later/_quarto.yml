@@ -1,6 +1,4 @@
 # Exercise 1.4 (or session 2): copy this file into your report folder to make it a website.
-# Keep only the report file for your language (report.qmd OR report-py.qmd),
-# otherwise Quarto will try to render both.
 project:
   type: website
 
@@ -8,7 +6,7 @@ website:
   title: "My TidyTuesday report"   # TODO: change
   navbar:
     left:
-      - href: report.qmd            # Python users: report-py.qmd
+      - href: report.qmd
         text: Report
       # Session 2: add any new pages here
   search: true

@@ -22,4 +22,3 @@ The [starter kit](../starter-kit/README.md): preferences skill, `CLAUDE.md`, pro
 - [brand.yml](https://quarto.org/docs/authoring/brand.html)
 - [NUMBAT Hacky Hour](https://numbat.space/hacky-hour/)
 - [Quarto Monash templates](https://github.com/quarto-monash)
-<!-- TODO: feedback form link -->

@@ -15,7 +15,7 @@ title: "What is Quarto? Render your first document"
 ## Exercise 1.1: render your first document
 
 1. In Positron, open the folder `exercises/demo-eurovision` (or `my-report`).
-2. Open `report.qmd` (R) or `report-py.qmd` (Python) and click **Preview**.
+2. Open `report.qmd` and click **Preview**.
 3. Change a sentence and save. Does the preview update?
 4. In the terminal, run `quarto render report.qmd`. Where did the output go?
 
@@ -24,8 +24,8 @@ title: "What is Quarto? Render your first document"
 Work in `exercises/my-report/` with your TidyTuesday dataset (see its README), or in `exercises/demo-eurovision/`.
 
 1. Change YAML options: add `toc: true`, try `code-fold: true`.
-2. Change code cells: fill in the figure, add `#| fig-cap` and `#| fig-alt`, try `#| echo: false`.
-3. Refer to the figure in the text with `@fig-main`.
+2. Change code cells: edit the figure's `#| fig-cap` and `#| fig-alt` (in `my-report`, fill in the plot first), try `#| echo: false`.
+3. Refer to the figure in the text with `@` and its label: `@fig-ranks` in the demo, `@fig-main` in `my-report`.
 4. Write two sentences under Conclusion. Render.
 5. *Stretch:* render to Typst with `--to typst`; add a `.bib` entry for your dataset and cite it; use inline code for at least one number.
 

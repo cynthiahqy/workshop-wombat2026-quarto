@@ -2,7 +2,7 @@ project:
   type: website
   render:
     - index.qmd
-    - votes.qmd        # Python users: votes-py.qmd
+    - votes.qmd
 
 website:
   title: "Douze Points"
@@ -10,7 +10,7 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: votes.qmd   # Python users: votes-py.qmd
+      - href: votes.qmd
         text: Votes
 
 format:

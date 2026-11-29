@@ -17,9 +17,9 @@ title: "Debugging"
 In `exercises/debugging/`, make each file render:
 
 1. `broken-yaml.qmd`: YAML indentation
-2. `missing-package.qmd` (Python: `missing-package-py.qmd`): a package that can't be loaded
-3. `bad-path.qmd` (Python: `bad-path-py.qmd`): a data file that can't be found
-4. *Stretch:* `crossref.qmd` (Python: `crossref-py.qmd`) renders. What's wrong with it?
+2. `missing-package.qmd`: a package that can't be loaded
+3. `bad-path.qmd`: a data file that can't be found
+4. *Stretch:* `crossref.qmd` renders. What's wrong with it?
 
 See [`exercises/debugging/README.md`](../exercises/debugging/README.md) for the routine.
 

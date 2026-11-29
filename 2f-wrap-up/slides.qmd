@@ -41,8 +41,8 @@ Next steps:
 TODO: QR code to workshop site.
 :::
 
-## Questions · Feedback · Thank you!
+## Questions · Thank you!
 
 ::: notes
-TODO: feedback form + QR code; contact details
+TODO: contact details
 :::

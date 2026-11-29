@@ -26,29 +26,19 @@ Can't decide? Use the Eurovision demo (`../demo-eurovision/`).
 
 Each week's page has a **README** with download code and a data dictionary. Copy the CSV link(s) and save them into `data/`:
 
-**R**
-
 ```r
 download.file("PASTE-CSV-URL", "data/my-data.csv")
-```
-
-**Python**
-
-```python
-import pandas as pd
-pd.read_csv("PASTE-CSV-URL").to_csv("data/my-data.csv", index=False)
 ```
 
 Also save the week's README as `data/README.md`. It's the perfect context to give the AI in session 2.
 
 ## 3. Set up the template
 
-- Delete the report file for the language you're **not** using (`report.qmd` = R, `report-py.qmd` = Python).
 - Change `data/YOUR-FILE.csv` in the setup cell to your file name.
 
 ## Files
 
-- `report.qmd` / `report-py.qmd`: your report (exercises 1.1 and 1.2)
+- `report.qmd`: your report (exercises 1.1 and 1.2)
 - `references.bib`: add your dataset's entry (stretch, exercise 1.2)
 - `add-later/_quarto.yml`: copy in to make a website project (exercise 1.4, or session 2)
 - `add-later/plan.md`: plan for your website (exercise 2.2)

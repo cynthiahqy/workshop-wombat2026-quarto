@@ -9,11 +9,11 @@ Work through them in order. For each one:
 3. Change **one** thing
 4. Render again
 
-| File | R or Python? |
+| File | What's broken |
 |---|---|
-| `broken-yaml.qmd` | either (no code) |
-| `missing-package.qmd` / `missing-package-py.qmd` | pick your language |
-| `bad-path.qmd` / `bad-path-py.qmd` | pick your language |
-| *Stretch:* `crossref.qmd` / `crossref-py.qmd` | renders, but something is wrong |
+| `broken-yaml.qmd` | won't render |
+| `missing-package.qmd` | won't render |
+| `bad-path.qmd` | won't render |
+| *Stretch:* `crossref.qmd` | renders, but something is wrong |
 
-Stuck? Run `quarto check` to see whether Quarto can find R or Python at all.
+Stuck? Run `quarto check` to see whether Quarto can find R at all.

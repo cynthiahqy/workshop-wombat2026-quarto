@@ -14,7 +14,7 @@ title: "Welcome and setup check"
 
 ## Exercise
 
-Run `quarto check` and render `exercises/demo-eurovision/report.qmd` (or `report-py.qmd`). Stuck? Ask a helper or pair up.
+Run `quarto check` and render `exercises/demo-eurovision/report.qmd`. Stuck? Ask a helper or pair up.
 
 ## Resources
 

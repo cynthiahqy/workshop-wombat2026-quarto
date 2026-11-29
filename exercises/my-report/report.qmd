@@ -7,7 +7,7 @@ bibliography: references.bib
 ---
 
 <!--
-Your TidyTuesday report (R version). Delete report-py.qmd if you're using R.
+Your TidyTuesday report.
 See README.md for how to pick and download a dataset.
 For a finished example, see ../demo-eurovision/report.qmd.
 -->

@@ -97,7 +97,6 @@ Quitting from missing-package.qmd:6-11 [setup]
 
 - `[setup]`: the label of the cell that failed
 - `6-11`: the lines of that cell
-- Python: look for the last line, e.g. `ModuleNotFoundError: No module named ...`
 
 ## Paths are relative to the `.qmd`
 
@@ -114,7 +113,7 @@ read.csv("data/eurovision.csv")   # looks next to the .qmd file
 quarto check
 ```
 
-- Checks Quarto, Pandoc, Typst, and whether it can find R/knitr and Python/Jupyter
+- Checks Quarto, Pandoc, Typst, and whether it can find R and knitr
 - Use it when **nothing** renders, not when one file breaks
 
 ## Other gotchas
@@ -141,8 +140,8 @@ The same loop the AI should follow in session 2, and the one you use to check it
 In `exercises/debugging/`, make each file render:
 
 1. `broken-yaml.qmd`
-2. `missing-package.qmd` (Python: `missing-package-py.qmd`)
-3. `bad-path.qmd` (Python: `bad-path-py.qmd`)
+2. `missing-package.qmd`
+3. `bad-path.qmd`
 
 *Stretch:* `crossref.qmd` renders. What's wrong with it?
 

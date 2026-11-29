@@ -20,7 +20,7 @@ bibliography: ../references.bib
 ## About you
 
 - Name, and what you work on
-- R, Python, or neither?
+- Used R before?
 - One thing you'd like to make with Quarto
 
 ::: notes
@@ -33,12 +33,12 @@ Check the survey results beforehand: who uses which AI tools, who installed Code
 ::: task
 - Quarto and Positron installed?
 - In a terminal: `quarto check`
-- Is R or Python found?
+- Is R found?
 :::
 
 ::: notes
-Everyone runs this now. Help with installs (R/Python, packages) here.
-`quarto check` lists Quarto, Pandoc, Typst, and whether it found R/knitr and Python/Jupyter.
+Everyone runs this now. Help with installs (R, packages) here.
+`quarto check` lists Quarto, Pandoc, Typst, and whether it found R and knitr. Today is R only.
 Anyone still stuck: pair up and keep fixing it during the first exercise.
 :::
 

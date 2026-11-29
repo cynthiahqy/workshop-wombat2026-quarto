@@ -15,7 +15,7 @@ Which AI tools do you use, if any (Claude, ChatGPT, Gemini, Copilot, coding agen
 - [Quarto](https://quarto.org/docs/get-started/) **1.9** or newer. Quarto includes Typst, so **you don't need LaTeX** to make PDFs.
 - [Positron](https://positron.posit.co/download)
 
-To run code in your documents you also need R *or* Python. If you already use one, you're set. If not, we'll sort it out together on Monday.
+To run code in your documents you also need [R](https://cran.r-project.org/). If you already use it, you're set. If not, we'll sort it out together on Monday.
 
 ## 3. Optional: a coding agent
 
@@ -30,16 +30,8 @@ Nothing below is required. We'll do it together in session 1.
 
 ### Packages
 
-**R:**
-
 ```r
 install.packages(c("rmarkdown", "knitr", "ggplot2"))
-```
-
-**Python:**
-
-```bash
-python3 -m pip install jupyter pandas matplotlib tabulate
 ```
 
 ### Download the exercises
@@ -54,8 +46,7 @@ In a terminal, inside `exercises/demo-eurovision/`:
 
 ```bash
 quarto check
-quarto render report.qmd        # R users
-quarto render report-py.qmd     # Python users
+quarto render report.qmd
 ```
 
 If an HTML file opens with a chart of Eurovision results, you're ready. 🎤
