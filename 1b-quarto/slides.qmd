@@ -222,33 +222,25 @@ Write it once in the YAML header instead.
 ## One source, many formats
 
 :::: columns
-::: {.column width="45%"}
-Before:
-
-```yaml
-format: html
-```
-
-After:
-
+::: {.column width="30%"}
 ```yaml
 format:
   html: default
   typst: default
   docx: default
 ```
+
+```bash
+quarto render report.qmd
+```
 :::
 
-::: {.column width="55%"}
-`quarto render report.qmd` now makes:
-
-- `report.html`
-- `report.pdf` (via Typst)
-- `report.docx`
-
-The text and code don't change. You only edit the YAML.
+::: {.column width="70%"}
+![](images/one-source-many-formats.png){fig-alt="The Eurovision report rendered three ways, side by side: report.html in a web browser, report.pdf via Typst, and report.docx in Word. Same title, text, code and winners table in each."}
 :::
 ::::
+
+The text and code don't change. You only edit the YAML.
 
 ::: notes
 The point: switching or adding an output format is a YAML change, not a rewrite. No copy-pasting into Word, no reformatting.
