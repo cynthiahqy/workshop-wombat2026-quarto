@@ -12,9 +12,12 @@ title: "From document to project"
 
 ## Exercise 1.4: make it a project
 
-1. Copy `add-later/_quarto.yml` into `exercises/eurovision/`.
+In Positron: **File → Open Folder** → `exercises/eurovision`
+
+1. Move `_quarto.yml` and `index.qmd` from `add-later/` up into `eurovision/`.
 2. Run `quarto preview` (no file name).
-3. Change the title in `_quarto.yml` and watch the site update.
+3. Click between Home and Report in the navbar.
+4. Change the title in `_quarto.yml` and watch the site update.
 
 ## Resources
 

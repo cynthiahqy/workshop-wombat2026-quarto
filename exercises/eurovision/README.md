@@ -6,7 +6,7 @@
 - `data/README.md`: data dictionary. Give it to the AI in session 2.
 - `references.bib`: the data citation
 - `add-later/`: files you copy in later
-  - `_quarto.yml`: makes the folder a website (exercise 1.4, or session 2)
+  - `_quarto.yml` and `index.qmd`: make the folder a website with a home page (exercise 1.4)
   - `plan.md`: plan for your website (exercise 2.2)
   - `_brand.yml`: optional, if you want to brand your site
 

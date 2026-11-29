@@ -115,9 +115,9 @@ Always show the slides (about 5 min): session 2 relies on them. Skip exercise 1.
 | Why a project? | Add a page without touching the others; `_quarto.yml` is the map |
 | Anatomy of a website | One `.qmd` per page; `_site/` is the output |
 | A website in one file | `format:` in `_quarto.yml` applies to every page. Adding a page = new `.qmd` + a navbar line |
-| Exercise 1.4 | **Your turn** (5 min): copy `add-later/_quarto.yml`, `quarto preview` |
+| Exercise 1.4 | **Your turn** (5 min): move `add-later/_quarto.yml` and `add-later/index.qmd` up into `eurovision/`, `quarto preview`, click Home/Report |
 
-**Exercise 1.4 watch for:** there's no `index.qmd` yet, so Quarto uses `README.md` as the home page, and `add-later/plan.md` shows up as a page too. Both are fine: the AI adds a real `index.qmd` in session 2.
+**Exercise 1.4 watch for:** running `quarto preview report.qmd` instead of `quarto preview` (no navbar). Copying instead of moving is fine: `_quarto.yml` only renders top-level `.qmd` files and skips `add-later/`, `README.md` and `plan.md`. Tested: the site is exactly `index.html` + `report.html`.
 
 ### 10:20–10:30 · Recap and slack · `1d-projects`
 
@@ -185,7 +185,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Demo: build the website | **Demo, they follow along** (20 min). Circulate. Pair web-chat users with agent users to compare |
 | Prompting for new features | Ask about built-in options before building |
 
-**Fallback** (broken folder): unzip a fresh `exercises/eurovision` and copy in `add-later/_quarto.yml`.
+**Fallback** (broken folder): unzip a fresh `exercises/eurovision`, move in `add-later/_quarto.yml` and `add-later/index.qmd`, and continue from there.
 **Extension:** data-question page, dashboard page, or Netlify Drop (drag `_site/` in; the link lasts 24 hours without an account).
 
 #### Reviewing AI output (about 20 min)
@@ -240,11 +240,11 @@ Session 2 under plan B (about 90 minutes):
 | 13 | `2b` Projects: review | Skip the git slides and "Build your own Quarto project" |
 | 5 | `2c` Wrap-up | Checklist and starter kit only |
 
-Exercise 1.4 isn't needed: everyone copies `add-later/_quarto.yml` at the start of the build demo.
+Exercise 1.4 isn't needed: the AI builds `_quarto.yml` and `index.qmd` from the plan in session 2.
 
 ### Smaller cuts
 
-1. `1d` exercise 1.4 (keep the slides; everyone copies `add-later/_quarto.yml` in the build demo anyway)
+1. `1d` exercise 1.4 (keep the slides; the AI builds the website in session 2 anyway)
 2. `1b` "Many Quarto formats & features", one "YAML validation", the two "More YAML?" slides
 3. `2a` skip the token table
 4. `2b` skip the two skills slides (the preferences skill is in the starter kit)

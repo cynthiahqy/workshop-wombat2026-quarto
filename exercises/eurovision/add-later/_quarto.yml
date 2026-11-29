@@ -1,11 +1,16 @@
-# Exercise 1.4 (or session 2): copy this file into exercises/eurovision/ to make it a website.
+# Exercise 1.4: move this file and index.qmd into exercises/eurovision/ to make it a website.
 project:
   type: website
+  render:
+    - "*.qmd"          # pages: .qmd files only (skips README.md, plan.md)
+    - "!add-later/"    # not the templates
 
 website:
   title: "Douze Points"
   navbar:
     left:
+      - href: index.qmd
+        text: Home
       - href: report.qmd
         text: Report
       # Session 2: add any new pages here

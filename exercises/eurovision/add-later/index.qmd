@@ -1,0 +1,14 @@
+---
+title: "Douze Points"
+subtitle: "Exploring Eurovision finals"
+---
+
+This site explores results from the Eurovision Song Contest finals, 1956–2022.
+
+## Pages
+
+- [Report](report.qmd): winners, and whether running order matters
+
+## Data
+
+Contest entries, results and votes from [TidyTuesday, 17 May 2022](https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-05-17).

@@ -74,16 +74,17 @@ format:
 ::: notes
 format: in _quarto.yml applies to every page. A page's own YAML overrides it.
 Adding a page = a new .qmd plus a line in the navbar. That's what to check when the AI does it in session 2.
-If short on time: show these slides, skip exercise 1.4. Everyone copies add-later/_quarto.yml at the start of the build demo anyway.
+If short on time: show these slides, skip exercise 1.4. In session 2 the AI builds the website from the plan either way.
 :::
 
 ## Exercise 1.4: make it a project {.task}
 
 In Positron: **File → Open Folder** → `exercises/eurovision`
 
-1. Move `add-later/_quarto.yml` into `/_quarto.yml`
+1. Move `_quarto.yml` and `index.qmd` from `add-later/` up into `eurovision/`
 2. Run `quarto preview` (no file name)
-3. Change the title in `_quarto.yml` and watch the site update
+3. Click between Home and Report in the navbar
+4. Change the title in `_quarto.yml` and watch the site update
 
 # Recap
 

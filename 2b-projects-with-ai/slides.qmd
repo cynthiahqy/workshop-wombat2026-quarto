@@ -185,7 +185,7 @@ Paste your edited plan, the instructions and the preferences skill, then:
 ::: notes
 25 minutes. The core task is turning report.qmd into a website project: _quarto.yml, a home page, a navbar.
 Finished early: a new page on a question about the data, e.g. which countries give Australia the most points (eurovision-votes.csv, with data/README.md as context).
-No _quarto.yml yet (skipped 1.4)? Copy add-later/_quarto.yml first.
+Did exercise 1.4? The plan builds on that site (e.g. a better home page). Skipped it? The AI builds _quarto.yml and index.qmd from scratch.
 Netlify Drop: drag the _site folder in; link lasts 24 hours without an account.
 :::
 
