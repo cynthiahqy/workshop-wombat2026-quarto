@@ -33,7 +33,7 @@ This is a Quarto project.
 - Web chat: paste it at the top of your first message
 
 ::: notes
-Copy from starter-kit/AGENTS.md. Works with any coding agent: the prompts say "Read AGENTS.md". Claude Code users who want it loaded automatically can add a CLAUDE.md with the line @AGENTS.md.
+Copy from starter-kit/AGENTS.md. Works with any coding agent: the prompts say "Read AGENTS.md". Claude Code users who want it loaded automatically can add a CLAUDE.md with the line `@AGENTS.md`.
 :::
 
 ## Skills contain reusable instructions
@@ -199,17 +199,21 @@ This helps keep your projects simple, since it's always better to use built in f
 
 # Reviewing AI output
 
-## Save a copy before you edit
+## Keep the original
+
+Your original is always online: download [exercises.zip](https://wombat2026-quarto.netlify.app/exercises.zip) again.
 
 ```
-exercises/
-├── eurovision/        # the AI works here
-└── eurovision-v1/     # your copy: don't touch
+exercises/            # the AI works here
+exercises-original/   # fresh download: don't touch
 ```
 
-- Copy the folder before each big ask
-- Something went wrong? Copy the file back
-- See what changed: the agent lists its edits; in Positron, right-click two files → **Select for Compare** / **Compare with Selected**
+- **Compare:** in Positron, right-click two files → **Select for Compare** / **Compare with Selected**
+- **Go back:** copy the original file over the edited one
+
+::: notes
+No need to save copies today: the zip on the website is the "before" version. Unzip it a second time, rename the folder exercises-original.
+:::
 
 ## Worth learning later: git
 
@@ -221,7 +225,7 @@ git diff                 # what changed?
 git restore .            # throw it all away
 ```
 
-You might want to use git to version control your projects. Not needed today: saving a copy does the same job.
+You might want to use git to version control your projects. Not needed today: the original download does the same job.
 
 No GitHub needed. Coding agents work best in a git folder.
 
@@ -247,11 +251,10 @@ Adapted from the AEA "Git and GitHub" aside.
 
 ## The loop
 
-1. Save a copy (or commit)
-2. Ask
-3. Render
-4. Check what changed
-5. Keep it, or go back
+1. Ask
+2. Render
+3. Check what changed (against the original, or with `git diff`)
+4. Keep it, or go back
 
 ::: notes
 Same as the session 1 routine, plus a check and a way back. You review the changes, not the conversation.

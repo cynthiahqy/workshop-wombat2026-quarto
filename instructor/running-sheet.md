@@ -8,7 +8,7 @@ Not part of the website. Walk through it with the slides open (`quarto preview`,
 
 - [ ] Exercises download: zip `exercises/` and fix the link in `pre-work.qmd` (it's still a TODO)
 - [ ] Check survey answers: who uses which AI tools, who installed Codex or Claude Code
-- [ ] Test Positron on a clean machine: Preview button, "Select for Compare"
+- [ ] Test Positron on a clean machine: Preview button, "Select for Compare" between `exercises/` and a fresh `exercises-original/`
 - [ ] Look at the dense slides at projector size: `1c` "YAML validation", `1d` "Anatomy of a website", `2a` "The ladder"
 
 On the day: arrive 08:30 for drop-in setup help.
@@ -144,53 +144,56 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | The ladder | Agent optional; same steps at every level |
 | What a coding agent adds | |
 
-#### Working safely (about 15 min)
+#### Working safely and what can go wrong (about 15 min)
 
 | Slide | Do |
 |---|---|
 | Web chat vs coding agent | Sees / runs / changes |
 | Ground rules | Project folder, read approvals, no sensitive data, no secrets |
-| Save a copy before you ask | Show "Select for Compare" in Positron |
-| Aside: what is git? | One minute for anyone new to git: commit, diff, restore. GitHub not needed |
-| Worth learning later: git | Not an exercise: "you might want git for version control". Saving a copy does the job today |
-| The loop | Same as the session 1 routine, plus a check and a way back |
-| Exercise 2.1 | **Your turn** (3 min): copy the folder, start the agent inside it |
+| It renders. Is it right? | |
+| Known failure modes | Citation anecdote |
+| Use built-in features first | `toc-location: left`, not CSS. Link to the extensions explainer |
+| See what changed | Compare with the original from `exercises.zip` (Positron "Select for Compare") |
+| Go back | Copy the original file back from a fresh download; or `git restore` |
 
 ### 11:10–12:10 · Quarto projects with AI · `2b-projects-with-ai`
 
-#### Plan and point to docs (about 12 min)
+#### Context and plans (about 12 min)
 
 | Slide | Do |
 |---|---|
-| Plan the website | Template: `add-later/plan.md` |
-| Project instructions file | `starter-kit/AGENTS.md` for every agent; the prompts say "Read AGENTS.md" |
 | Point the AI to current Quarto docs | `llms.txt`, Posit skills |
-| A skill is a Markdown file | Instructions are always read; a skill loads when needed |
-| Prompting for a plan | Plan first, no building. Mention plan mode (Claude Code: Shift+Tab) |
-| Exercise 2.2: plan with AI | **Your turn** (8 min): instructions file, AI drafts `plan.md` for a website project, they read and edit it |
+| AGENTS.md gives instructions | `starter-kit/AGENTS.md` for every agent; the prompts say "Read AGENTS.md" |
+| Skills contain reusable instructions | Instructions are always read; a skill loads when needed |
+| Accessing and installing skills | `npx skills add posit-dev/skills`; web chat: paste the link |
+| Projects need plans | |
+| From doc to website | Template: `add-later/plan.md` |
+| Prompts for a plan | Plan first, no building. Mention plan mode (Claude Code: Shift+Tab) |
+| Demo: plan with AI | **Demo, they follow along** (8 min): instructions file, AI drafts `plan.md`, they read and edit it |
 
 **Watch for:** plans that rewrite `report.qmd`, or skip `type: website`. The core is: `_quarto.yml`, a home page, a navbar.
 
-#### Build the website (about 30 min)
+#### Build the website (about 25 min)
 
 | Slide | Do |
 |---|---|
 | Prompting to build from the plan | A second, separate prompt: build what's in the edited plan |
-| Exercise 2.3 | **Your turn** (20+ min). Circulate. Pair web-chat users with agent users to compare |
+| Demo: build the website | **Demo, they follow along** (20 min). Circulate. Pair web-chat users with agent users to compare |
+| Prompting for new features | Ask about built-in options before building |
 
 **Fallback** (broken folder): unzip a fresh `exercises/eurovision` and copy in `add-later/_quarto.yml`.
-**Finished early:** dashboard page, or Netlify Drop (drag `_site/` in; the link lasts 24 hours without an account).
+**Extension:** data-question page, dashboard page, or Netlify Drop (drag `_site/` in; the link lasts 24 hours without an account).
 
-#### Review and fix (about 18 min)
+#### Reviewing AI output (about 20 min)
 
 | Slide | Do |
 |---|---|
-| It renders. Is it right? | |
-| Known failure modes | Citation anecdote |
-| Built-in first | `toc-location: left`, not CSS |
-| See what changed | What to look for |
-| Go back | Copy the file back; git as stretch |
-| Exercise 2.4 | **Your turn** (10 min) |
+| Keep the original | No copies needed: download `exercises.zip` again as `exercises-original/` to compare or copy back |
+| Worth learning later: git | Not an exercise: "you might want git for version control" |
+| Aside: what is git? | One minute for anyone new to git: commit, diff, restore. GitHub not needed |
+| The loop | Ask, render, check what changed, keep or go back |
+| Exercise 2.4 | **Your turn** (10 min): `review-practice/` |
+| Build your own Quarto project | **Your turn**, if time: adapt the planning prompt to their own project |
 
 **`review-practice/` answers** (five planted problems; the site renders cleanly with no warnings):
 
@@ -227,18 +230,18 @@ Session 2 under plan B (about 90 minutes):
 |---|---|---|
 | 15 | `1c` Debugging | Nothing. Skip the crossref stretch if needed |
 | 5 | `2a` Working with AI: why | Skip the token table and the ladder |
-| 10 | `2a` Working with AI: safety | Skip the git stretch slide |
-| 7 | `2b` Projects: plan | Skip "A skill is a Markdown file". The plan template is enough |
+| 10 | `2a` Working with AI: safety and what goes wrong | Skip "Use built-in features first" |
+| 7 | `2b` Projects: plan | Skip the two skills slides. The plan template is enough |
 | 25 | `2b` Projects: build | Nothing: this is the core |
-| 13 | `2b` Projects: review | Drop step 4 of exercise 2.4 (going back); point early finishers to `review-practice/` |
+| 13 | `2b` Projects: review | Skip the git slides and "Build your own Quarto project" |
 | 5 | `2c` Wrap-up | Checklist and starter kit only |
 
-Exercise 1.4 isn't needed: everyone copies `add-later/_quarto.yml` at the start of exercise 2.3.
+Exercise 1.4 isn't needed: everyone copies `add-later/_quarto.yml` at the start of the build demo.
 
 ### Smaller cuts
 
-1. `1d` exercise 1.4 (keep the slides; everyone copies `add-later/_quarto.yml` in exercise 2.3 anyway)
+1. `1d` exercise 1.4 (keep the slides; everyone copies `add-later/_quarto.yml` in the build demo anyway)
 2. `1b` "Many Quarto formats & features", one "YAML validation", the two "More YAML?" slides
 3. `2a` skip the token table
-4. `2b` skip "A skill is a Markdown file" (it's in the starter kit)
-5. `2b` drop step 4 of exercise 2.4 (going back)
+4. `2b` skip the two skills slides (the preferences skill is in the starter kit)
+5. `2b` skip "Build your own Quarto project"

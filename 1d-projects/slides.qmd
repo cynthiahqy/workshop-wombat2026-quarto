@@ -74,7 +74,7 @@ format:
 ::: notes
 format: in _quarto.yml applies to every page. A page's own YAML overrides it.
 Adding a page = a new .qmd plus a line in the navbar. That's what to check when the AI does it in session 2.
-If short on time: show these slides, skip exercise 1.4. Everyone copies add-later/_quarto.yml at the start of exercise 2.3 anyway.
+If short on time: show these slides, skip exercise 1.4. Everyone copies add-later/_quarto.yml at the start of the build demo anyway.
 :::
 
 ## Exercise 1.4: make it a project {.task}

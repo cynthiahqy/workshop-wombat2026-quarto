@@ -10,13 +10,9 @@ title: "Working with AI"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise 2.1: save a copy
-
-1. Copy your project folder: `eurovision/` → `eurovision-v1/`.
-2. Using a coding agent? Start it **inside** `eurovision/`.
-
 ## Resources
 
 - Helveston (2026), [The Unreasonable Effectiveness of Quarto](https://www.jhelvy.com/blog/2026-05-12-quarto-optimal-claude-output/): token measurements
+- [Quarto extensions explainer](https://www.cynthiahqy.com/posts/quarto-extensions-explainer/): types of extensions
 - [Skills in Claude Code](https://code.claude.com/docs/en/skills) · [Posit Assistant skills](https://assistant.posit.co/docs/features/skills)
 - [Happy Git and GitHub for the useR](https://happygitwithr.com/)

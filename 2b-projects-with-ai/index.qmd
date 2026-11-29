@@ -10,21 +10,20 @@ title: "Quarto projects with AI"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise 2.2: plan with AI
+## Demo: plan with AI
 
-Before the AI changes any files, ask it to plan how to turn your existing report into a Quarto website project. Then read the plan and edit it yourself: it's your plan, not the AI's. Check that it makes a website project (`type: website` in `_quarto.yml`), keeps `report.qmd` as it is, adds a home page, and links the pages in a navbar.
+Follow along: before the AI changes any files, ask it to plan how to turn your existing report into a Quarto website project. Then read the plan and edit it yourself. Check that it makes a website project (`type: website` in `_quarto.yml`), keeps `report.qmd` as it is, adds a home page, and links the pages in a navbar.
 
 :::: {.columns}
 ::: {.column width="48%"}
 **Coding agent**
 
 1. Copy [`starter-kit/AGENTS.md`](../starter-kit/AGENTS.md) into your folder.
-2. Prompt:
+2. Prompt for a plan:
 
    > Read AGENTS.md and report.qmd. Don't change any files yet. Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Write the plan to plan.md, following add-later/plan.md.
 
 3. Read `plan.md` and change anything you don't like.
-4. Save a copy of your folder.
 :::
 
 ::: {.column width="4%"}
@@ -34,30 +33,28 @@ Before the AI changes any files, ask it to plan how to turn your existing report
 **Web chat**
 
 1. New chat: paste `report.qmd`, [`starter-kit/AGENTS.md`](../starter-kit/AGENTS.md) and [`add-later/plan.md`](../exercises/eurovision/add-later/plan.md).
-2. Prompt:
+2. Prompt for a plan:
 
    > Plan how to turn this report into a Quarto website project: the pages, the _quarto.yml settings and the navigation. Don't write any code yet.
 
-3. Save the answer as `plan.md`, and change anything you don't like.
-4. Save a copy of your folder.
+3. Save the answer as `plan.md`; change anything you don't like.
 :::
 ::::
 
-## Exercise 2.3: build the website
+## Demo: build the website
 
-A second, separate prompt: build what's in your edited plan.
+A second, separate prompt: build what's in your edited plan. Check the result like in session 1: `_quarto.yml`, one `.qmd` per page, a navbar.
 
 :::: {.columns}
 ::: {.column width="48%"}
 **Coding agent**
 
-1. Prompt:
+1. New prompt: build from your plan:
 
    > Read plan.md and AGENTS.md. Build the Quarto website project in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
 
 2. Approve commands one by one.
 3. `quarto preview`: does every page open from the navbar?
-4. Save a copy when it renders.
 :::
 
 ::: {.column width="4%"}
@@ -66,26 +63,34 @@ A second, separate prompt: build what's in your edited plan.
 ::: {.column width="48%"}
 **Web chat**
 
-1. Paste your edited plan, the instructions and the [preferences skill](../starter-kit/skills/my-quarto-preferences/SKILL.md). Prompt:
+1. Paste your plan, the instructions and the [preferences skill](../starter-kit/skills/my-quarto-preferences/SKILL.md), then prompt:
 
    > Write _quarto.yml and the new .qmd files for the Quarto website project in this plan. Return only the files.
 
 2. Save each file it gives you into your folder.
 3. `quarto preview`; paste any errors back.
-4. Save a copy when it renders.
 :::
 ::::
 
-*Finished early?* Ask for a new page that explores a question about the data, or a dashboard page with `format: dashboard`, or publish your `_site` folder with [Netlify Drop](https://app.netlify.com/drop).
+*Extension:* ask for a new page that explores a question about the data, or a dashboard page (`format: dashboard`), or publish your `_site` folder with [Netlify Drop](https://app.netlify.com/drop).
+
+## Keep the original
+
+You don't need to save copies: the original is always at [`exercises.zip`](../exercises.zip). Download and unzip it again as `exercises-original/` to compare files (in Positron, right-click two files → **Select for Compare** / **Compare with Selected**) or to copy an original file back.
 
 ## Exercise 2.4: review and fix
 
-1. Compare your site with your saved copy. What did the AI change?
-2. Check: are the numbers computed? Are the options real? Are the references right? Did it touch files the plan said not to?
+1. Open [`exercises/review-practice/`](../exercises/review-practice/README.md).
+2. Check yourself or with AI: numbers computed? Options real? References right? Files you said not to touch?
 3. Fix one problem yourself, or ask the AI to. Render.
-4. Go back to your saved copy for one change, and check the site still renders.
 
-*Nothing to fix, or no site yet?* Use [`exercises/review-practice/`](../exercises/review-practice/README.md). It has five problems.
+## Your turn: build your own Quarto project
+
+1. Pick a Quarto project you'd like to create. Look at the [Quarto Gallery](https://quarto.org/docs/gallery/) for ideas.
+2. Adapt the planning prompt to your project type and contents.
+3. Look up any new features or YAML options recommended in the plan.
+4. Create the recommended files manually or with a coding agent.
+5. Render, and debug issues as they come up.
 
 ## Resources
 
