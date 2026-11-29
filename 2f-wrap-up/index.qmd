@@ -2,8 +2,6 @@
 title: "Handout and questions"
 ---
 
-*Session 2 · 12:10–12:15.* The four layers, the take-home checklist and the starter kit.
-
 ## Slides
 
 [View slides in full screen](slides.html)

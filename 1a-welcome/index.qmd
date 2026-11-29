@@ -2,8 +2,6 @@
 title: "Welcome and setup check"
 ---
 
-*Session 1 · 09:00–09:10.* Introductions, a quick poll, and making sure everyone can render. The plan for the day.
-
 ## Slides
 
 [View slides in full screen](slides.html)

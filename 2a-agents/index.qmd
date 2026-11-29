@@ -2,8 +2,6 @@
 title: "Why use a coding agent?"
 ---
 
-*Session 2 · about 10 minutes.* Why structure matters when AI writes, the four layers, and a demo: one prompt to a small website.
-
 ## Slides
 
 [View slides in full screen](slides.html)

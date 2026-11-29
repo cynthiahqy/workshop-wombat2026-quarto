@@ -2,8 +2,6 @@
 title: "Working safely"
 ---
 
-*Session 2 · about 15 minutes.* What an agent can read, run and change; ground rules for permissions, data and secrets; and a way back: save a copy before you ask (or use git).
-
 ## Slides
 
 [View slides in full screen](slides.html)

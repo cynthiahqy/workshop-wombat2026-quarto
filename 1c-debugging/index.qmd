@@ -2,8 +2,6 @@
 title: "Debugging"
 ---
 
-*Session 1 · 09:55–10:10.* Read error messages, use `quarto check`, and fix the three most common breaks yourself.
-
 ## Slides
 
 [View slides in full screen](slides.html)

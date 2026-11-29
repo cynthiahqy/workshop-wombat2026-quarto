@@ -2,8 +2,6 @@
 title: "Review and fix"
 ---
 
-*Session 2 · about 18 minutes.* What agents get wrong, how to see what changed, and how to go back.
-
 ## Slides
 
 [View slides in full screen](slides.html)

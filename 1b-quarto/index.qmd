@@ -2,8 +2,6 @@
 title: "What is Quarto? Render your first document"
 ---
 
-*Session 1 · 09:10–09:55.* Things made with Quarto, how it works, and the parts of a `.qmd`: YAML, Markdown and code cells. Render it in Positron and the terminal, then practise changing YAML options and code cells.
-
 ## Slides
 
 [View slides in full screen](slides.html)

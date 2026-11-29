@@ -2,8 +2,6 @@
 title: "Build the website"
 ---
 
-*Session 2 · about 30 minutes.* The **structure layer**. Agents work on projects, not single documents. Build a small website from your plan with a coding agent or a web chat.
-
 ## Slides
 
 [View slides in full screen](slides.html)

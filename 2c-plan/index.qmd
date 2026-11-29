@@ -2,8 +2,6 @@
 title: "Plan and point to docs"
 ---
 
-*Session 2 · about 12 minutes.* The **instructions layer**. Plan the website, write a project instructions file, and point the agent at current Quarto docs and skills.
-
 ## Slides
 
 [View slides in full screen](slides.html)
