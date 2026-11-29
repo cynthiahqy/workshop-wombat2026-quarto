@@ -60,14 +60,14 @@ On the day: arrive 08:30 for drop-in setup help.
 
 | Slide | Do |
 |---|---|
-| Basic Components | YAML, Markdown, code. Example is the AEA anatomy file (R + Stata) |
+| Basic Components | YAML, Markdown, code: the top of `report.qmd` |
 | YAML Metadata · Markdown Content · Code Blocks | Quick |
 | Many Quarto formats & features | Point at the tables, don't read them |
-| Our Turn: Quarto Formats | **Our turn.** AEA wording: `my_first_doc.qmd`, RStudio, `latex`. Do it with `report.qmd` in Positron |
+| Our Turn: Quarto Formats | **Our turn:** `report.qmd` in Positron, add `typst` with `keep-typ: true`, render to PDF, look at the `.typ` file |
 | YAML options · Why YAML? | Indentation matters: sets up debugging |
 | YAML validation (×2) | Invalid vs valid: comes back in `1c` |
-| Quarto linting · Quarto YAML Intelligence | AEA screenshots are RStudio; in Positron, just start typing |
-| Your turn: Quarto YAML Intelligence | **Your turn** (5 min): add a TOC and numbered sections |
+| Quarto linting · Quarto YAML Intelligence | Screenshots are RStudio (captioned). In Positron, just start typing |
+| Your turn: Quarto YAML Intelligence | **Your turn** (5 min): `report.qmd`, add a TOC and numbered sections |
 | More YAML? More Features! (×2) | Point to the guides, don't browse |
 | One source, many formats | Picture of the report as HTML, PDF and Word |
 | Code cells and `#|` options | The four options in the table |

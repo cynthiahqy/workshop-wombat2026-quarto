@@ -144,25 +144,23 @@ Output: report.html (and report.docx) next to report.qmd, plus a report_files/ f
 ::: {layout-ncol="2"}
 ````markdown
 ---
-title: "Anatomy of a Quarto Document"
+title: "Douze Points?"
+author: "Your name"
+format: html
 ---
 
-## R
-
 ```{{r}}
-head(mtcars)
+#| label: setup
+#| include: false
+library(ggplot2)
+eurovision <- read.csv("data/eurovision.csv")
 ```
 
-## STATA
+## Introduction
 
-```stata
-version 13
-use censas
-tabulate region
-summarize marriage_rate divorce_rate median_age if state!="Nevada"
-```
-
-The script above is from the [Section 16.1](https://www.stata.com/manuals13/u16.pdf) of the *Stata 13 Manual*
+The Eurovision Song Contest has run
+almost every year since 1956.
+Australia has competed since 2015.
 ````
 
 -   **Metadata:** an (optional) YAML header
@@ -261,30 +259,31 @@ One important thing that YAML metadata controls are format options. YAML will al
 
 ::: notes
 ~10 mins
-show `my_first_doc.qmd`
+show `report.qmd`
 -   what format, where to, whole doc features
 -   render options (YAML)
-    -   html then pdf
+    -   html then pdf (Typst)
 -   YAML features
     -   title
-    -   keep tex
+    -   keep-typ
 -   render HTML again -- show multi-format
 :::
 
 ::: follow
--   Open `my_first_doc.qmd` again in RStudio.
+-   Open `report.qmd` again in Positron.
 -   What is the default rendering format?
--   Add PDF format options and keep the intermediate `.tex` file:
+-   Add PDF format options and keep the intermediate `.typ` file:
 
 ``` yaml
 ---
 format:
-  latex: default
+  typst:
+    keep-typ: true
   html: default
 ---
 ```
 
--   Render the document as a PDF.
+-   Render the document as a PDF: `quarto render report.qmd --to typst`
 -   **Extension**: Can you preview the HTML again?
 
 _[HINT: Use `quarto preview` in the Terminal]_
@@ -405,7 +404,7 @@ Lint, or a linter, is a static code analysis tool used to flag programming error
 
 <br>
 
-![](images/lint-rstudio.png){fig-alt="Linter showing message for badly formatted YAML."}
+![RStudio shown here. Positron underlines the same problems in the YAML header, and lists them in the Problems panel.](images/lint-rstudio.png){fig-alt="Linter showing message for badly formatted YAML."}
 
 ::: aside
 Source: <https://en.wikipedia.org/wiki/Lint_(software)>
@@ -414,22 +413,22 @@ Source: <https://en.wikipedia.org/wiki/Lint_(software)>
 
 ## Quarto YAML Intelligence
 
-RStudio + VSCode provide rich tab-completion - start a word and tab to complete, or <kbd>`Ctrl + space`</kbd> to see all available options.
+Positron (and RStudio, VS Code) suggest options as you type - start a word in the YAML header and pick from the list.
 
 <br>
 
-![](images/quarto-tab-complete.png){fig-align="center" width="600"}
+![RStudio shown here. Positron's suggestions look much the same.](images/quarto-tab-complete.png){fig-align="center" width="600"}
 
 ## Your turn: Quarto YAML Intelligence
 
 ::: task
--   Open `my_first_doc.qmd` again in RStudio.
--   Try <kbd>`Ctrl + space`</kbd> in the YAML header to see the available YAML options.
--   Try out the tab-completion to add:
+-   Open `report.qmd` again in Positron.
+-   Start typing in the YAML header to see the available YAML options.
+-   Use the suggestions to add:
     - a table of contents and,
-    - number the sections. 
+    - number the sections.
 
-See [PDF Format Guide](https://quarto.org/docs/reference/formats/pdf.html) if needed.
+See [HTML Format Guide](https://quarto.org/docs/reference/formats/html.html) if needed.
 :::
 
 
