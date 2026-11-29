@@ -10,7 +10,7 @@ bibliography: ../references.bib
 ## About me
 
 ::: {layout-ncol="2"}
-![](../images/Cynthia_Huang.jpg){style="border-radius:50%" height=300px fig-alt="Portrait of Cynthia Huang"}
+![](../images/Cynthia_Huang.jpg){style="border-radius:50%" height=200px fig-alt="Portrait of Cynthia Huang"}
 
 - Post-Doctoral Research Fellow, LMU Munich
 - Previously: PhD and Research Fellow at Monash EBS
@@ -31,29 +31,34 @@ Check the survey results beforehand: who uses which AI tools, who installed Code
 ## Setup check
 
 ::: task
-- Quarto and Positron installed?
-- In a terminal: `quarto check`
-- Is R found?
+1. Open Positron
+2. Open a terminal: **Terminal → New Terminal**
+3. Type `quarto check` and press Enter
+4. Look for a ✓ next to **Quarto** and **R**
 :::
 
 ::: notes
 Everyone runs this now. Help with installs (R, packages) here.
 `quarto check` lists Quarto, Pandoc, Typst, and whether it found R and knitr. Today is R only.
+We render the first document together in the next deck, so don't ask them to render anything yet.
 Anyone still stuck: pair up and keep fixing it during the first exercise.
 :::
 
-## Today: two sessions
+## Session overview
 
-| Session | You do | You leave able to |
-|---|---|---|
-| **1. Foundations** | Render, edit and debug Quarto yourself | Render a document, edit it and fix a basic error |
-| **2. AI assistance** | Build a small website with AI: web chat or a coding agent | Check its changes, and go back when needed |
+| Time | Session |
+|---|---|
+| 09:00–10:30 | **Session 1: Foundations.** Render, edit and debug Quarto documents yourself |
+| 10:30–10:45 | Break |
+| 10:45–12:15 | **Session 2: Quarto accelerated with AI.** Build a small website with AI, and check its changes |
 
 ::: {.small}
 Session 1 skills are what let you check the AI's work in session 2.
 :::
 
-## One document, four layers
+## Building documents in layers
+
+How do you make something you can keep changing? Write each part once, in its own file:
 
 | Layer | What you write | Session |
 |---|---|---|
@@ -63,7 +68,8 @@ Session 1 skills are what let you check the AI's work in session 2.
 | **Instructions** | skills, project instructions | 2 |
 
 ::: notes
-The only four-layer slide in session 1: a map for the day. We come back to it at the start of session 2.
+Segue from the overview: the subtitle is "make something you can keep changing". This is how: change one layer without touching the others.
+The only layers slide in session 1: a map for the day. We come back to it at the start of session 2.
 :::
 
 ## How we'll work
@@ -74,7 +80,10 @@ The only four-layer slide in session 1: a map for the day. We come back to it at
 
 Stuck at any point? Put your hand up.
 
-Slides, exercises and links: [🔗 the workshop website](../index.qmd) · [exercises.zip](../exercises.zip)
+Slides, exercises and links:
+
+- [🔗 Workshop website](../index.qmd)
+- [📦 exercises.zip](../exercises.zip)
 
 ::: notes
 Show how to open the slides full screen and use the sidebar.

@@ -14,7 +14,7 @@ title: "Welcome and setup check"
 
 ## Exercise
 
-Run `quarto check` and render `exercises/eurovision/report.qmd`. Stuck? Ask a helper or pair up.
+In Positron, open a terminal (**Terminal → New Terminal**) and run `quarto check`. Look for a ✓ next to Quarto and R. Stuck? Ask a helper or pair up.
 
 ## Resources
 

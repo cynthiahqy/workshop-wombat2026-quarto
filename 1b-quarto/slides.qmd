@@ -58,15 +58,36 @@ TODO: screenshot. Website and blog, branded with _brand.yml.
 
 ## My turn: a tour of Quarto in Positron
 
+Watch first, then we'll do it together:
+
+- A `.qmd` file: YAML header, text, code
+- Preview: render and see the output
+- Edit, save, and the preview updates
+- Visual and source mode
+
 ::: notes
 Open the folder exercises/eurovision in Positron (File > Open Folder).
 
 - Open report.qmd: YAML header, Markdown, code cells
 - Click Preview (or Cmd/Ctrl+Shift+K): renders and opens a preview pane
 - Change a word, save: the preview updates
-- Terminal: `quarto render report.qmd`, then `quarto preview report.qmd`
 - Show the rendered report.html next to report.qmd
 - Command palette: "Quarto: Edit in Visual Mode", then back to source
+:::
+
+## Our turn: render the Eurovision report
+
+::: follow
+1. Download and unzip [`exercises.zip`](../exercises.zip)
+2. In Positron: **File → Open Folder** → `exercises/eurovision`
+3. Open `report.qmd`
+4. Click **Preview** (top right of the editor). A preview pane opens
+5. Change a word in the Introduction and save. Does the preview update?
+:::
+
+::: notes
+Do each step on screen and wait until everyone has it. About 7 minutes.
+Common snags: opening the zip without unzipping it; opening the parent `exercises/` folder instead of `eurovision/`; R not found (back to `quarto check`).
 :::
 
 ## Rendering options
@@ -98,17 +119,18 @@ quarto preview report.qmd              # re-renders when you save
 - Everything you write is plain text
 :::
 
-## Exercise 1.1: render your first document
+## Exercise 1.1: render from the terminal
 
 ::: task
-1. In Positron, open the folder `exercises/eurovision`
-2. Open `report.qmd` and click **Preview**
-3. Change a sentence and save. Does the preview update?
-4. In the terminal, run `quarto render report.qmd`. Where did the output go?
+1. Open a terminal in Positron: **Terminal → New Terminal**
+2. Run `quarto render report.qmd`. Where did the output go?
+3. Run `quarto render report.qmd --to docx` and open the Word file
+4. Run `quarto preview report.qmd`, edit and save. What happens?
 :::
 
 ::: notes
-8 minutes.
+5 minutes. The terminal opens in the eurovision folder because that's the folder Positron has open.
+Output: report.html (and report.docx) next to report.qmd, plus a report_files/ folder. Stop preview with Ctrl+C.
 :::
 
 # Anatomy of a `.qmd`

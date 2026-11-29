@@ -26,10 +26,10 @@ On the day: arrive 08:30 for drop-in setup help.
 |---|---|
 | About me | 30 seconds |
 | About you | Go round: name, used R before?, one thing they'd like to make |
-| Setup check | **Your turn:** everyone runs `quarto check`. Note who has no R; help them during exercise 1.1 |
-| Today: two sessions | Session 1 skills are how you check the AI in session 2 |
-| One document, four layers | Map for the day. Don't dwell, it comes back in `2a` |
-| How we'll work | Show the site, full-screen slides, the sidebar |
+| Setup check | **Your turn:** Positron → Terminal → New Terminal → `quarto check`. Note who has no R; help them during the Our turn |
+| Session overview | Times for both sessions. Session 1 skills are how you check the AI in session 2 |
+| Building documents in layers | Segue: "how do you make something you can keep changing?" Map for the day; it comes back in `2a` |
+| How we'll work | My / Our / Your turn. Show the site, the zip link, full-screen slides |
 | Today's project | Everyone uses Eurovision |
 
 **If behind:** skip "How we'll work".
@@ -46,12 +46,15 @@ On the day: arrive 08:30 for drop-in setup help.
 
 | Slide | Do |
 |---|---|
-| My turn: a tour of Quarto in Positron | **My turn** (5 min): open `exercises/eurovision`, Preview, change a word and save, terminal `quarto render` / `quarto preview`, visual mode |
+| My turn: a tour of Quarto in Positron | **My turn** (3 min): open `exercises/eurovision`, Preview, change a word and save, visual mode. They watch |
+| Our turn: render the Eurovision report | **Our turn** (7 min): unzip, Open Folder, `report.qmd`, Preview, edit and save. Wait for everyone at each step |
 | Rendering options | Preview button, terminal, `quarto::quarto_render()` |
 | Under the hood | knitr/Jupyter → `.md` → Pandoc. "Everything you write is plain text" |
-| Exercise 1.1 | **Your turn** (8 min) |
+| Exercise 1.1: render from the terminal | **Your turn** (5 min): `quarto render`, `--to docx`, `quarto preview` |
 
-**Exercise 1.1 check:** the output is `report.html` next to `report.qmd`, plus a `report_files/` folder.
+**Our turn snags:** opening the zip without unzipping it; opening `exercises/` instead of `exercises/eurovision/`; R not found.
+
+**Exercise 1.1 check:** the output is `report.html` (and `report.docx`) next to `report.qmd`, plus a `report_files/` folder. Stop `quarto preview` with Ctrl+C.
 
 ### 09:35–09:55 · Practice: YAML and code cells · `1b-quarto` (anatomy)
 

@@ -12,12 +12,22 @@ title: "What is Quarto? Render your first document"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise 1.1: render your first document
+## Our turn: render the Eurovision report
 
-1. In Positron, open the folder `exercises/eurovision`.
-2. Open `report.qmd` and click **Preview**.
-3. Change a sentence and save. Does the preview update?
-4. In the terminal, run `quarto render report.qmd`. Where did the output go?
+Follow along on screen:
+
+1. Download and unzip [`exercises.zip`](../exercises.zip).
+2. In Positron: **File → Open Folder** → `exercises/eurovision`.
+3. Open `report.qmd`.
+4. Click **Preview** (top right of the editor). A preview pane opens.
+5. Change a word in the Introduction and save. Does the preview update?
+
+## Exercise 1.1: render from the terminal
+
+1. Open a terminal in Positron: **Terminal → New Terminal**.
+2. Run `quarto render report.qmd`. Where did the output go?
+3. Run `quarto render report.qmd --to docx` and open the Word file.
+4. Run `quarto preview report.qmd`, edit and save. What happens?
 
 ## Exercise 1.2: practice
 
