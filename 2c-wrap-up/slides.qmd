@@ -32,8 +32,9 @@ metadata-files:
 
 [`starter-kit/`](../starter-kit/README.md): preferences skill, `CLAUDE.md`, web chat prompt template, checklist
 
-Next steps:
+More:
 
+- [Quarto/LaTeX gotchas](https://github.com/slds-lmu/ai-scaffolding/blob/main/skills/quarto-latex-gotchas/SKILL.md): verified failure modes and fixes, as a skill you can give your AI
 - Brand your site with [`_brand.yml`](https://quarto.org/docs/authoring/brand.html)
 - Publish it: [quarto.org/docs/publishing](https://quarto.org/docs/publishing/)
 

@@ -12,7 +12,8 @@ title: "Wrap-up"
 
 ## Take home
 
-The [starter kit](../starter-kit/README.md): preferences skill, `CLAUDE.md`, prompt template and checklist.
+- The [starter kit](../starter-kit/README.md): preferences skill, `CLAUDE.md`, prompt template and checklist.
+- [Quarto/LaTeX gotchas](https://github.com/slds-lmu/ai-scaffolding/blob/main/skills/quarto-latex-gotchas/SKILL.md): verified failure modes and fixes for Quarto and LaTeX builds, written as a skill you can give your AI.
 
 ## Resources
 
