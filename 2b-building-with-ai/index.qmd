@@ -1,0 +1,49 @@
+---
+title: "Building a website with AI"
+---
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise 2.2: write the plan
+
+1. Copy [`add-later/plan.md`](../exercises/eurovision/add-later/plan.md) into your folder and fill it in.
+2. Add a project instructions file: copy [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) into your folder (for Codex, rename it to `AGENTS.md`).
+3. Save a copy of your folder (stretch: commit).
+
+*Using a web chat?* Keep the plan, the instructions and [your preferences skill](../starter-kit/skills/my-quarto-preferences/SKILL.md) ready to paste.
+
+## Exercise 2.3: build the website
+
+1. Ask the AI to build the site from your plan. Point it at `data/README.md` (the data dictionary). Eurovision example: *Which countries give Australia the most points?* using `eurovision-votes.csv`.
+2. With an agent: approve commands one by one. With a web chat: save the files it gives you, render them yourself, and paste errors back.
+3. Render with `quarto preview`. Does every page open from the navbar?
+4. Save a copy when it renders (stretch: commit).
+5. *Finished early?* Ask for a dashboard page with `format: dashboard`, or publish your `_site` folder with [Netlify Drop](https://app.netlify.com/drop).
+
+## Exercise 2.4: review and fix
+
+1. Compare your site with your saved copy. What did the AI change?
+2. Check: are the numbers computed? Are the options real? Are the references right? Did it touch files the plan said not to?
+3. Fix one problem yourself, or ask the AI to. Render.
+4. Go back to your saved copy for one change, and check the site still renders.
+5. *Stretch:* do the same with git: `git diff`, `git restore`.
+
+*Nothing to fix, or no site yet?* Use [`exercises/review-practice/`](../exercises/review-practice/README.md). It has five problems.
+
+## Resources
+
+- [quarto.org/llms.txt](https://quarto.org/llms.txt): current Quarto docs in Markdown for AI tools
+- [posit-dev/skills: Quarto skills](https://github.com/posit-dev/skills/tree/main/quarto)
+- [Agent Skills specification](https://agentskills.io)
+- [Skills in Claude Code](https://code.claude.com/docs/en/skills)
+- [Websites](https://quarto.org/docs/websites/) · [Navigation](https://quarto.org/docs/websites/website-navigation.html)
+- [Dashboards](https://quarto.org/docs/dashboards/)
+- [Publishing](https://quarto.org/docs/publishing/)
+- Rao & Callison-Burch (2026), [BibTeX Citation Errors in Scientific Publishing Agents](https://arxiv.org/abs/2604.03159)
+- [Managing extensions](https://quarto.org/docs/extensions/managing.html)

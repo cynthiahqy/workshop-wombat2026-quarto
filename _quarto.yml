@@ -54,18 +54,12 @@ website:
             text: "From document to project"
       - section: "Session 2: AI assistance"
         contents:
-          - href: 2a-agents/index.qmd
-            text: "Why Quarto with AI?"
-          - href: 2b-safety/index.qmd
-            text: "Working safely"
-          - href: 2c-plan/index.qmd
-            text: "Plan and point to docs"
-          - href: 2d-website/index.qmd
-            text: "Build the website"
-          - href: 2e-review/index.qmd
-            text: "Review and fix"
-          - href: 2f-wrap-up/index.qmd
-            text: "Handout and questions"
+          - href: 2a-working-with-ai/index.qmd
+            text: "Working with AI"
+          - href: 2b-building-with-ai/index.qmd
+            text: "Building a website with AI"
+          - href: 2c-wrap-up/index.qmd
+            text: "Wrap-up"
 
   page-footer:
     left: "&copy; 2026 Cynthia Huang · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"

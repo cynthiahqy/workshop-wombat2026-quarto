@@ -24,3 +24,6 @@ exercises.zip
 
 # Quarto caches in any subfolder
 .quarto/
+
+# Rendered output (goes to _site/; strays appear if two renders collide)
+*.html

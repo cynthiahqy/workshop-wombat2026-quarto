@@ -9,7 +9,7 @@ Not part of the website. Walk through it with the slides open (`quarto preview`,
 - [ ] Exercises download: zip `exercises/` and fix the link in `pre-work.qmd` (it's still a TODO)
 - [ ] Check survey answers: who uses which AI tools, who installed Codex or Claude Code
 - [ ] Test Positron on a clean machine: Preview button, "Select for Compare"
-- [ ] Look at the dense slides at projector size: `1c` "YAML validation", `2d` "Anatomy of a website", `2a` "The ladder"
+- [ ] Look at the dense slides at projector size: `1c` "YAML validation", `2b` "Anatomy of a website", `2a` "The ladder"
 
 On the day: arrive 08:30 for drop-in setup help.
 
@@ -129,7 +129,9 @@ Help anyone with agent installs.
 
 Times are approximate, with about 15 minutes of slack spread through. Everyone works at their own level: web chat, or Codex / Claude Code.
 
-### 10:45–10:55 · Why Quarto with AI? · `2a-agents`
+### 10:45–11:10 · Working with AI · `2a-working-with-ai`
+
+#### Why Quarto with AI? (about 8 min)
 
 | Slide | Do |
 |---|---|
@@ -140,7 +142,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | The ladder | Agent optional; same steps at every level |
 | What a coding agent adds | |
 
-### 10:55–11:10 · Working safely · `2b-safety`
+#### Working safely (about 15 min)
 
 | Slide | Do |
 |---|---|
@@ -152,7 +154,9 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | The loop | Same as the session 1 routine, plus a check and a way back |
 | Exercise 2.1 | **Your turn** (3 min): copy the folder, start the agent inside it |
 
-### 11:10–11:22 · Plan and point to docs · `2c-plan`
+### 11:10–12:10 · Building a website with AI · `2b-building-with-ai`
+
+#### Plan and point to docs (about 12 min)
 
 | Slide | Do |
 |---|---|
@@ -164,7 +168,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 
 **Watch for:** plans that are too big. One new page is enough.
 
-### 11:22–11:52 · Build the website · `2d-website`
+#### Build the website (about 30 min)
 
 | Slide | Do |
 |---|---|
@@ -177,7 +181,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 **Fallback** (broken folder): unzip a fresh `exercises/eurovision` and copy in `add-later/_quarto.yml`.
 **Finished early:** dashboard page, or Netlify Drop (drag `_site/` in; the link lasts 24 hours without an account).
 
-### 11:52–12:10 · Review and fix · `2e-review`
+#### Review and fix (about 18 min)
 
 | Slide | Do |
 |---|---|
@@ -198,7 +202,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | `votes.qmd` YAML | `output: html_document` is R Markdown syntax; ignored | Delete it (format comes from `_quarto.yml`) |
 | `votes.qmd` text | Typed and wrong: "most points from the United Kingdom, a total of 142". Actual finals 2015–2022: Sweden 75, Poland 60, UK 59 | Inline code: `` `r by_country$from_country[1]` `` and `` `r by_country$points[1]` `` (`slice_max()` puts the top country first) |
 
-### 12:10–12:15 · Handout and questions · `2f-wrap-up`
+### 12:10–12:15 · Wrap-up · `2c-wrap-up`
 
 | Slide | Do |
 |---|---|
@@ -223,12 +227,12 @@ Session 2 under plan B (about 90 minutes):
 | Min | Deck | Cut |
 |---|---|---|
 | 15 | `1c` Debugging | Nothing. Skip the crossref stretch if needed |
-| 5 | `2a` Why Quarto with AI? | Skip the token table and the ladder |
-| 10 | `2b` Working safely | Skip the git stretch slide |
-| 7 | `2c` Plan and point to docs | Skip "A skill is a Markdown file". The plan template is enough |
-| 25 | `2d` Build the website | Nothing: this is the core |
-| 13 | `2e` Review and fix | Drop step 4 of exercise 2.4 (going back); point early finishers to `review-practice/` |
-| 5 | `2f` Handout | Checklist and starter kit only |
+| 5 | `2a` Working with AI: why | Skip the token table and the ladder |
+| 10 | `2a` Working with AI: safety | Skip the git stretch slide |
+| 7 | `2b` Building: plan | Skip "A skill is a Markdown file". The plan template is enough |
+| 25 | `2b` Building: build | Nothing: this is the core |
+| 13 | `2b` Building: review | Drop step 4 of exercise 2.4 (going back); point early finishers to `review-practice/` |
+| 5 | `2c` Wrap-up | Checklist and starter kit only |
 
 Exercise 1.4 isn't needed: everyone copies `add-later/_quarto.yml` at the start of exercise 2.3.
 
@@ -237,5 +241,5 @@ Exercise 1.4 isn't needed: everyone copies `add-later/_quarto.yml` at the start 
 1. `1d` exercise 1.4 (everyone copies `add-later/_quarto.yml` in exercise 2.3 anyway)
 2. `1b` "Many Quarto formats & features", one "YAML validation", the two "More YAML?" slides
 3. `2a` skip the token table
-4. `2c` skip "A skill is a Markdown file" (it's in the starter kit)
-5. `2e` drop step 4 of exercise 2.4 (going back)
+4. `2b` skip "A skill is a Markdown file" (it's in the starter kit)
+5. `2b` drop step 4 of exercise 2.4 (going back)

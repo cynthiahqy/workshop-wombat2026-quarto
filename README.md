@@ -12,7 +12,7 @@ Instructor: Cynthia Huang (LMU Munich)
 |---|---|
 | `index.qmd`, `about.qmd`, `pre-work.qmd` | Landing page, abstract/bio, setup |
 | `1a-…` – `1d-…` | Session 1 blocks: `index.qmd` (page) + `slides.qmd` (revealjs outline) |
-| `2a-…` – `2f-…` | Session 2 blocks, same layout |
+| `2a-…` – `2c-…` | Session 2 blocks, same layout |
 | `exercises/eurovision/` | The project for both sessions: report, data, data dictionary, and files to add later |
 | `exercises/debugging/` | Broken files for session 1 (R) |
 | `exercises/review-practice/` | A small AI-written site with five planted problems (session 2) |

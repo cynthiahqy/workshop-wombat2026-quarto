@@ -1,5 +1,5 @@
 ---
-title: "Handout and questions"
+title: "Wrap-up"
 format: revealjs
 metadata-files:
   - ../_slides.yml

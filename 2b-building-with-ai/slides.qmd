@@ -1,0 +1,232 @@
+---
+title: "Building a website with AI"
+subtitle: "Plan, build, review"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+bibliography: ../references.bib
+---
+
+# Plan before you prompt
+
+## Plan the website
+
+```{.markdown filename="plan.md"}
+## Pages
+
+| File        | Title  | What it shows                          |
+|-------------|--------|----------------------------------------|
+| index.qmd   | Home   | What the site is about, links to pages |
+| report.qmd  | Report | My report from session 1               |
+| votes.qmd   | Votes  | Who gives Australia the most points?   |
+
+## Rules
+
+- Don't edit report.qmd or anything in data/
+- Compute every number in a code cell
+```
+
+::: notes
+Template: exercises/eurovision/add-later/plan.md. Five minutes of planning saves twenty minutes of undoing.
+:::
+
+## Project instructions file
+
+```{.markdown filename="AGENTS.md (Codex) / CLAUDE.md (Claude Code)"}
+This is a Quarto project.
+
+- Render with `quarto render`. Preview with `quarto preview`.
+- Content lives in `.qmd` files. Don't edit `_quarto.yml` styling unless asked.
+- Data: `data/`. Read-only.
+- References: `references.bib`. Only cite existing keys.
+```
+
+- The agent reads it every time it starts
+- Web chat: paste it at the top of your first message
+
+::: notes
+Copy from starter-kit/CLAUDE.md.
+:::
+
+## Point the AI to current Quarto docs
+
+Models learn Quarto from old examples: R Markdown `output:`, options that changed.
+
+- Current docs for AI: [quarto.org/llms.txt](https://quarto.org/llms.txt)
+- Posit's Quarto skills: [github.com/posit-dev/skills](https://github.com/posit-dev/skills/tree/main/quarto)
+
+## A skill is a Markdown file
+
+```markdown
+---
+name: my-quarto-preferences
+description: Use when writing or editing Quarto documents.
+---
+
+- Put chunk options in `#|` comments.
+- Every figure needs a label, caption and alt text.
+- Only cite keys that exist in references.bib.
+```
+
+::: notes
+YAML + Markdown: participants know this format now.
+Instructions file = always read. Skill = loaded when the task needs it.
+Install Posit's skills: `npx skills add posit-dev/skills` (any agent), or Claude Code `/plugin marketplace add posit-dev/skills`. Web chat: download SKILL.md and attach it.
+:::
+
+## Exercise 2.2: write the plan {.task}
+
+1. Copy `add-later/plan.md` into your folder and fill it in
+2. Add a project instructions file: copy `starter-kit/CLAUDE.md` (Codex: rename to `AGENTS.md`)
+3. Save a copy of your folder
+
+*Web chat:* keep the plan, instructions and `starter-kit/skills/my-quarto-preferences/SKILL.md` ready to paste.
+
+# Websites are projects
+
+## Why a project?
+
+- The AI adds **one page**, instead of rewriting a long document
+- Shared settings live in one place, `_quarto.yml`, so every page looks the same
+- `_quarto.yml` is a map of the project, for you and for the AI
+
+## Anatomy of a website
+
+::: {layout-ncol="2"}
+```
+eurovision/
+├── _quarto.yml
+├── index.qmd
+├── report.qmd
+├── votes.qmd
+├── references.bib
+├── data/
+└── _site/        # the rendered website
+```
+
+- `_quarto.yml`: project, website and shared options
+- One `.qmd` per page
+- `data/`, images, `.bib`: everything the pages need
+- `_site/`: output, ready to publish
+:::
+
+## `_quarto.yml`
+
+```{.yaml filename="_quarto.yml"}
+project:
+  type: website
+
+website:
+  title: "Douze Points"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: report.qmd
+        text: Report
+      - href: votes.qmd
+        text: Votes
+
+format:
+  html:
+    toc: true
+```
+
+::: notes
+The two things the AI must change when it adds a page: a new .qmd, and the navbar. Check both.
+:::
+
+## Prompting for a website
+
+**Coding agent:**
+
+> Read plan.md and AGENTS.md. Build the website in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
+
+**Web chat:** paste the plan, instructions and preferences skill, then:
+
+> Write index.qmd, votes.qmd and the changes to _quarto.yml for the website in this plan. Return only the files.
+
+Then: save the files, `quarto preview`, paste errors back.
+
+# Your turn {background-color="#CCDA51"}
+
+## Exercise 2.3: build the website {.task}
+
+1. Ask the AI to build the site from your plan
+2. Agent: approve commands one by one. Web chat: save its files, render, paste errors back
+3. Render with `quarto preview`. Does every page open from the navbar?
+4. Save a copy when it renders
+
+*Finished early?* Ask for a dashboard page (`format: dashboard`), or publish with [Netlify Drop](https://app.netlify.com/drop).
+
+::: notes
+25 minutes. Point it at data/README.md (data dictionary).
+Eurovision example: "Which countries give Australia the most points?" using eurovision-votes.csv.
+No _quarto.yml yet (skipped 1.4)? Copy add-later/_quarto.yml first.
+Netlify Drop: drag the _site folder in; link lasts 24 hours without an account.
+:::
+
+# What goes wrong
+
+## It renders. Is it right?
+
+A clean render means Quarto understood the file. It doesn't mean the content is correct.
+
+## Known failure modes
+
+- **Outdated syntax:** R Markdown `output: html_document` instead of `format: html`
+- **Invented options:** YAML keys that don't exist. Quarto often ignores them silently
+- **Typed numbers:** values written into the text instead of computed
+- **Wrong references:** only about half of AI-written BibTeX entries were fully correct [@rao2026bibtex]
+- **Workarounds:** custom CSS or JavaScript where a YAML option exists
+
+::: notes
+Anecdote: while preparing this workshop, the AI I worked with guessed a paper title for a .bib entry. Checking against arXiv caught it.
+:::
+
+## Built-in first
+
+1. A built-in YAML option
+2. A vetted extension
+3. Custom code, as a last resort
+
+```yaml
+format:
+  html:
+    toc-location: left     # not 15 lines of CSS
+```
+
+## See what changed
+
+- **Agent:** read its list of edits before you approve
+- **Any tool:** compare a file with your saved copy (Positron: **Select for Compare**)
+- **Stretch:** `git diff`
+
+Look for: new files you didn't ask for, `<style>` or `<script>`, numbers in the text, new `.bib` entries, edits to files the plan said not to touch.
+
+## Go back
+
+- Copy the file back from your saved folder
+- Or ask the AI to undo **one** change, and check it did
+
+Stretch, with git:
+
+```bash
+git restore votes.qmd   # throw away changes to one file
+git revert HEAD         # undo the last commit
+```
+
+# Your turn {background-color="#CCDA51"}
+
+## Exercise 2.4: review and fix {.task}
+
+1. Compare your site with your saved copy. What did the AI change?
+2. Check: numbers computed? Options real? References right? Files you said not to touch?
+3. Fix one problem yourself, or ask the AI to. Render.
+4. Go back to your saved copy for one change, and check the site still renders
+
+*Nothing to fix, or no site yet?* Use `exercises/review-practice/`: it has five problems.
+
+::: notes
+15 minutes. review-practice answers are in the running sheet.
+:::
