@@ -1,5 +1,5 @@
 ---
-title: "Why use a coding agent?"
+title: "Why Quarto with AI?"
 ---
 
 ## Slides

@@ -1,6 +1,6 @@
 ---
 title: "Quarto accelerated with AI"
-subtitle: "Why, and a demo"
+subtitle: "Why structure matters when AI writes"
 format: revealjs
 metadata-files:
   - ../_slides.yml
@@ -43,7 +43,7 @@ Be honest: one prompt, one model. The point is the mechanism, not the exact numb
 - **Reusable:** templates and branding written once
 - **Portable:** change one line of YAML to switch format
 
-## One project, four layers
+## Why layers matter when AI writes {.smaller}
 
 | Layer | What you write | Why it matters when AI writes |
 |---|---|---|
@@ -58,7 +58,7 @@ This table is the map for session 2. Session 1 was content and a little style. N
 
 # Three levels of AI help
 
-## The ladder
+## The ladder {.smaller}
 
 | Level | Tool | Who renders and fixes errors | What the AI sees |
 |---|---|---|---|
@@ -78,14 +78,3 @@ Same steps at every level, just more automation. A coding agent is optional toda
 - Asks before it runs a command or changes a file
 
 You review the result and the changes, not every keystroke.
-
-## Demo: one prompt to a small website
-
-::: notes
-In a separate copy of exercises/eurovision (not the participants' folder), with _quarto.yml copied in and a saved copy next to it.
-Prompt: "Add a page winners.qmd that answers: which countries have won Eurovision most often since 1990? Use data/eurovision.csv and data/README.md. Compute every number in code. Add it to the navbar. Render to check it works."
-Use a different question from the participants' plan ideas, so the demo doesn't give away their exercise.
-Point out: it reads _quarto.yml, writes one new file, edits the navbar, renders, fixes an error.
-Then show what changed (the agent's list of edits; git diff for the stretch crowd).
-Record it beforehand as a backup.
-:::

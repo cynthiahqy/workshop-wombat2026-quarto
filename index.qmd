@@ -51,7 +51,7 @@ In this workshop, participants will:
 | 10:10–10:30 | [From document to project](1d-projects/index.qmd)                        |
 | 10:30–10:45 | Break                                                                    |
 | | **Session 2: Quarto accelerated with AI** (times approximate) |
-| 10:45–10:55 | [Why, and a demo](2a-agents/index.qmd)                                   |
+| 10:45–10:55 | [Why Quarto with AI?](2a-agents/index.qmd)                               |
 | 10:55–11:10 | [Working safely](2b-safety/index.qmd)                                    |
 | 11:10–11:22 | [Plan and point to docs](2c-plan/index.qmd)                              |
 | 11:22–11:52 | [Build the website](2d-website/index.qmd)                                |

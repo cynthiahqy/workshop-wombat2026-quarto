@@ -55,7 +55,7 @@ website:
       - section: "Session 2: AI assistance"
         contents:
           - href: 2a-agents/index.qmd
-            text: "Why, and a demo"
+            text: "Why Quarto with AI?"
           - href: 2b-safety/index.qmd
             text: "Working safely"
           - href: 2c-plan/index.qmd
