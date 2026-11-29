@@ -197,6 +197,28 @@ When adding new things to a Quarto project, it's worth chatting with AI about im
 
 This helps keep your projects simple, since it's always better to use built in features, than let your coding agent reinvent the wheel.
 
+## A prompt template for web chat {.smaller}
+
+Attach the Quarto skills and the files the AI needs, then fill in the blanks:
+
+```{.markdown filename="starter-kit/prompt-template.md"}
+Follow the attached skill files.
+
+Write a Quarto document (`.qmd`) that [TASK].
+It will be rendered to [html / typst / docx / revealjs].
+
+- Data: [file name and columns]. Compute all numbers in code cells.
+- References: only use these keys from my `.bib`: [keys].
+  Don't add new references.
+- Return only the `.qmd` source.
+```
+
+**When rendering fails:** paste the error and the lines it points to, and ask for a fix to only those lines.
+
+::: notes
+In the starter kit, inside exercises.zip. Attach: Posit's quarto-authoring SKILL.md, my-quarto-preferences SKILL.md, the .qmd, _quarto.yml, first rows of the data.
+:::
+
 # Reviewing AI output
 
 ## Keep the original

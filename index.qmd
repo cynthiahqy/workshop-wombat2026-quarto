@@ -30,7 +30,7 @@ In this workshop, participants will:
 - learn how Quarto turns plain text and code into HTML, PDF and Word documents
 - render and edit a Quarto document in Positron
 - read error messages and fix common render errors
-- *(optional)* turn a document into a Quarto website project
+- turn a document into a Quarto website project
 
 **Session 2: Quarto accelerated with AI**
 

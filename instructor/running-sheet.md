@@ -184,6 +184,7 @@ Times are approximate. There's no buffer after the wrap-up any more (the break i
 | Prompting to build from the plan | A second, separate prompt: build what's in the edited plan |
 | Demo: build the website | **Demo, they follow along** (20 min). Circulate. Pair web-chat users with agent users to compare |
 | Prompting for new features | Ask about built-in options before building |
+| A prompt template for web chat | `starter-kit/prompt-template.md`: attach skills and files, fill in the blanks |
 
 **Fallback** (broken folder): unzip a fresh `exercises/eurovision`, move in `add-later/_quarto.yml` and `add-later/index.qmd`, and continue from there.
 **Extension:** data-question page, dashboard page, or Netlify Drop (drag `_site/` in; the link lasts 24 hours without an account).
