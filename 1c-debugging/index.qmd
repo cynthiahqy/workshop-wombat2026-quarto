@@ -1,0 +1,28 @@
+---
+title: "Debugging"
+---
+
+*Session 1 · 09:55–10:10.* Read error messages, use `quarto check`, and fix the three most common breaks yourself.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise 1.2: fix the broken files
+
+In `exercises/debugging/`, make each file render:
+
+1. `broken-yaml.qmd`: YAML indentation
+2. `missing-package.qmd`: a package that isn't installed
+3. `bad-path.qmd`: a data file that can't be found
+
+<!-- TODO: create exercises/debugging/ (R and Python versions) -->
+
+## Resources
+
+- [Troubleshooting](https://quarto.org/docs/troubleshooting/)
+- [YAML options reference](https://quarto.org/docs/reference/)

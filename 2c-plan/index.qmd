@@ -1,0 +1,28 @@
+---
+title: "Plan and point to docs"
+---
+
+*Session 2 · about 12 minutes.* The **instructions layer**. Plan the website, write a project instructions file, and point the agent at current Quarto docs and skills.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise
+
+1. Write `plan.md`: audience, pages, navigation.
+2. Add a project instructions file (start from [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md)) and [your preferences](../starter-kit/skills/my-quarto-preferences/SKILL.md).
+3. Save a copy of your folder (stretch: commit).
+
+*Using a web chat?* Paste the plan, your preferences and Posit's `quarto-authoring` skill into the chat instead.
+
+## Resources
+
+- [quarto.org/llms.txt](https://quarto.org/llms.txt): current Quarto docs in Markdown for AI tools
+- [posit-dev/skills: Quarto skills](https://github.com/posit-dev/skills/tree/main/quarto)
+- [Agent Skills specification](https://agentskills.io)
+- [Skills in Claude Code](https://code.claude.com/docs/en/skills)

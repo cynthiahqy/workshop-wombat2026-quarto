@@ -1,0 +1,47 @@
+---
+title: "From document to project"
+subtitle: "If time · Recap"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+---
+
+# If time: from document to project
+
+## `_quarto.yml`
+
+```yaml
+project:
+  type: website
+
+website:
+  title: "Douze Points"
+  navbar:
+    left:
+      - report.qmd
+```
+
+::: notes
+Shared settings for every file in the project. Adapt from AEA 2023 02c-websites-pt1.
+Optional: skip if debugging ran long. Session 2 starts from a project either way (fallback: exercises/demo-eurovision).
+:::
+
+## Your turn: make it a project {.task}
+
+1. Copy `add-later/_quarto.yml` into your report folder
+2. Run `quarto render` (no file name) and open `_site/index.html`
+3. Add the report to the navbar
+
+# Recap
+
+## What you can do now
+
+- Write and render a `.qmd` with code and figures
+- Change options in YAML and code cells
+- Read an error and fix it yourself
+
+## Next: the agent writes, you check
+
+::: notes
+Bridge to session 2: an agent can write all of this for you. Everything from this session is how you check what it wrote.
+:::

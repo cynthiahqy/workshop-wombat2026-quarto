@@ -5,7 +5,7 @@ project:
     - "index.qmd"
     - "about.qmd"
     - "pre-work.qmd"
-    - "0[0-5]-*/*.qmd"
+    - "[12][a-f]-*/*.qmd"
     - "!exercises/"
     - "!starter-kit/"
     - "!promo/"
@@ -19,7 +19,7 @@ execute:
 website:
   title: "Introduction to Publishing with Quarto"
   site-url: https://teaching.cynthiahqy.com/quarto-ai/
-  description: "WOMBAT 2026 tutorial: structure your documents so AI writes less and you check more, with Quarto as the worked example."
+  description: "WOMBAT 2026 tutorial: learn to render and fix Quarto yourself, then build a small website with AI and check its work."
   page-navigation: true
   open-graph: true
 
@@ -41,20 +41,30 @@ website:
       - href: pre-work.qmd
         text: Pre-work
       - text: "---"
-      - section: "Workshop"
+      - section: "Session 1: foundations"
         contents:
-          - href: 00-opening/index.qmd
-            text: "Opening: why structure matters"
-          - href: 01-content/index.qmd
-            text: "1. Content: Quarto documents"
-          - href: 02-style/index.qmd
-            text: "2. Style: one source, many formats"
-          - href: 03-structure/index.qmd
-            text: "3. Structure: projects & websites"
-          - href: 04-ai/index.qmd
-            text: "4. Instructions: AI writes, Quarto formats"
-          - href: 05-wrap-up/index.qmd
-            text: "Wrap-up & starter kit"
+          - href: 1a-welcome/index.qmd
+            text: "Welcome and setup check"
+          - href: 1b-quarto/index.qmd
+            text: "What is Quarto?"
+          - href: 1c-debugging/index.qmd
+            text: "Debugging"
+          - href: 1d-projects/index.qmd
+            text: "If time: projects · Recap"
+      - section: "Session 2: AI assistance"
+        contents:
+          - href: 2a-agents/index.qmd
+            text: "Why, and a demo"
+          - href: 2b-safety/index.qmd
+            text: "Working safely"
+          - href: 2c-plan/index.qmd
+            text: "Plan and point to docs"
+          - href: 2d-website/index.qmd
+            text: "Build the website"
+          - href: 2e-review/index.qmd
+            text: "Review and fix"
+          - href: 2f-wrap-up/index.qmd
+            text: "Handout and questions"
 
   page-footer:
     left: "&copy; 2026 Cynthia Huang · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"

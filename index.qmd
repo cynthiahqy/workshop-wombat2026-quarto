@@ -1,44 +1,49 @@
 ---
 title: "Introduction to Publishing with Quarto"
-subtitle: "Structure your documents so AI writes less and you check more · WOMBAT 2026 Tutorial · Monday 30 November 2026, 09:00–12:30 · Room 8.53, Monash University"
+subtitle: "Make something you can keep changing · WOMBAT 2026 Tutorial · Monday 30 November 2026, 09:00–12:30 · Room 8.53, Monash University"
 ---
 
-Using ChatGPT, Claude or Copilot to write reports, papers or slides? This half-day workshop shows you how to **structure documents so AI writes less and you check more**, using [Quarto](https://quarto.org) as the worked example.
+Two 90-minute sessions. First you learn to render, edit and fix [Quarto](https://quarto.org) documents yourself. Then you use AI to go further: a web chat is enough, and you can try a coding agent if you like. The skills from session 1 are what let you check the agent's work in session 2.
 
-You'll pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset and build one report on it, then turn it into a PDF, a slide deck and a small website. Then you'll get an AI to extend it, following rules you write. Bring a document you actually write, and you can leave with it in Quarto.
+You'll pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset and build a report on it. In session 2, AI helps you turn it into a small website, and you check its changes and go back when needed.
 
 - **Register:** <https://events.humanitix.com/wombat-2026-day-1-tutorials>
 - **Official listing:** [WOMBAT 2026 program page](https://wombat2026.numbat.space/program/tutorials/GH98C8.html)
-- **Before you come:** complete the [pre-work](pre-work.qmd) (about 20 minutes)
+- **Before you come:** complete the [pre-work](pre-work.qmd): a 2-minute survey and two installs
 
-## The big idea: one document, four layers
+## Two sessions
 
-| Layer | What you write | Why it matters when AI writes |
+| Session | Focus | You leave able to |
 |---|---|---|
-| **Content** | `.qmd`: text and code | It's the only thing the AI needs to write: short, readable, easy to check |
-| **Style** | `format:`, `_brand.yml`, templates | Formatting lives in files the AI never touches |
-| **Structure** | `_quarto.yml`, includes, websites | The AI edits one part instead of rewriting everything |
-| **Instructions** | skills, preferences file | You tell the AI your rules once |
+| **1. Foundations** | What is Quarto, practice, debugging | Render a document, edit it and fix a basic error |
+| **2. AI assistance** | Quarto accelerated with AI: web chat or coding agents | Build a small website with AI, check its changes and go back when needed |
 
 ## Schedule
 
 | Time        | Session                                                                  |
 |-------------|--------------------------------------------------------------------------|
 | 08:30–09:00 | Setup help (optional, drop in)                                            |
-| 09:00–09:15 | [Opening: why structure matters when AI writes](00-opening/index.qmd)    |
-| 09:15–09:55 | [1. Content: Quarto documents](01-content/index.qmd)                     |
-| 09:55–10:30 | [2. Style: one source, many formats](02-style/index.qmd)                 |
+| | **Session 1: foundations** |
+| 09:00–09:10 | [Welcome and setup check](1a-welcome/index.qmd)                          |
+| 09:10–09:55 | [What is Quarto? Render your first document](1b-quarto/index.qmd)        |
+| 09:55–10:10 | [Debugging](1c-debugging/index.qmd)                                      |
+| 10:10–10:30 | [If time: from document to project · Recap](1d-projects/index.qmd)       |
 | 10:30–10:45 | Break                                                                    |
-| 10:45–11:25 | [3. Structure: projects and websites](03-structure/index.qmd)            |
-| 11:25–12:20 | [4. Instructions: AI writes, Quarto formats](04-ai/index.qmd)            |
-| 12:20–12:30 | [Wrap-up and starter kit](05-wrap-up/index.qmd)                          |
+| | **Session 2: Quarto accelerated with AI** (times approximate) |
+| 10:45–10:55 | [Why, and a demo](2a-agents/index.qmd)                                   |
+| 10:55–11:10 | [Working safely](2b-safety/index.qmd)                                    |
+| 11:10–11:22 | [Plan and point to docs](2c-plan/index.qmd)                              |
+| 11:22–11:52 | [Build the website](2d-website/index.qmd)                                |
+| 11:52–12:10 | [Review and fix](2e-review/index.qmd)                                    |
+| 12:10–12:15 | [Handout and questions](2f-wrap-up/index.qmd)                            |
+| 12:15–12:30 | Buffer                                                                   |
 
 ## By the end of the workshop you will
 
-- understand the basics of the Quarto publishing framework and related tools, including pandoc, knitr, jupyter, typst, LaTeX and markdown
-- render pdf and html outputs using Quarto with format templates (e.g. Typst, LaTeX and revealjs)
-- set up and render a Quarto website with multiple webpages, navigation bar and search
-- understand how to access, install and personalise AI skills for Quarto
+- understand the basics of the Quarto publishing framework and related tools, including pandoc, knitr, jupyter, typst and markdown
+- render and edit a Quarto document, and fix common render errors yourself
+- turn a document into a Quarto project and website
+- use AI (a web chat or a coding agent) to build a small website, check its changes, and go back to a saved version
 
 ------------------------------------------------------------------------
 

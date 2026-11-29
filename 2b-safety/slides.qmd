@@ -1,0 +1,52 @@
+---
+title: "Working safely"
+subtitle: "Permissions, data, and a way back"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+---
+
+# What an agent can do
+
+## What an agent can read, run and change
+
+::: notes
+TODO: files in the project folder (and possibly beyond), shell commands (`quarto render`, installs), edits to any file. Show the permission prompt in the chosen agent.
+:::
+
+## Ground rules: permissions, data, secrets
+
+::: notes
+TODO:
+- Start in a project folder, not your home directory
+- Approve commands; don't auto-approve installs or deletes
+- No sensitive data: an agent or a web chat sends what it sees to a model provider
+- Keep secrets (API keys, `.env`) out of the project
+:::
+
+# A way back
+
+## Save a copy before you ask
+
+::: notes
+Copy the project folder (`my-report/` → `my-report-v1/`) before each big ask. If it goes wrong, go back to the copy.
+Seeing what changed: agents show each edit before applying it; Positron's explorer can compare two files ("Select for Compare").
+:::
+
+## Stretch: git as your undo button
+
+::: notes
+For people who have git: `git init`, commit before you ask, `git diff` after, `git restore` to undo. No GitHub needed.
+:::
+
+## The loop
+
+1. Save a copy (or commit)
+2. Ask
+3. Render
+4. Check what changed
+5. Keep it, or go back
+
+::: notes
+Same as the session 1 routine, plus a check and a way back. You review the changes, not the conversation.
+:::

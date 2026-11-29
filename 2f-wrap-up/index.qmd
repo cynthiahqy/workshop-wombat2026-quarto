@@ -1,8 +1,8 @@
 ---
-title: "Wrap-up and starter kit"
+title: "Handout and questions"
 ---
 
-*12:20–12:30.*
+*Session 2 · 12:10–12:15.* The four layers, the take-home checklist and the starter kit.
 
 ## Slides
 
@@ -12,13 +12,14 @@ title: "Wrap-up and starter kit"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise
+## Take home
 
-Take the [starter kit](../starter-kit/README.md) home.
+The [starter kit](../starter-kit/README.md): preferences skill, `CLAUDE.md`, prompt template and checklist.
 
 ## Resources
 
 - [Quarto gallery](https://quarto.org/docs/gallery/)
+- [brand.yml](https://quarto.org/docs/authoring/brand.html)
 - [NUMBAT Hacky Hour](https://numbat.space/hacky-hour/)
 - [Quarto Monash templates](https://github.com/quarto-monash)
 <!-- TODO: feedback form link -->

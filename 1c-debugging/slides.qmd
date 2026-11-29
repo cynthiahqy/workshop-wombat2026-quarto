@@ -1,0 +1,59 @@
+---
+title: "Debugging"
+subtitle: "Fix broken files yourself"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+---
+
+# When it doesn't render
+
+## Read the error message
+
+::: notes
+TODO: screenshot of a real render error. Point out: which file, which line, which stage failed (YAML parse, code execution, Pandoc).
+Key message: the stage tells you where to look.
+:::
+
+## Three common breaks
+
+| Break | What you see | Where to look |
+|---|---|---|
+| YAML indentation | YAML parse error, line number | The header, the line above the one reported |
+| Missing package | `there is no package called ...` / `ModuleNotFoundError` | The setup cell; install it |
+| Bad path | `cannot open file` / `No such file or directory` | Paths are relative to the `.qmd` |
+
+## `quarto check`
+
+```bash
+quarto check
+```
+
+::: notes
+Checks Quarto, Pandoc, Typst, R/knitr, Python/Jupyter. Use it when nothing renders, not when one file breaks.
+:::
+
+## A routine
+
+1. Render
+2. Read the error: which stage, which line?
+3. Change **one** thing
+4. Render again
+
+::: notes
+The same loop the agent should follow in session 2, and the one you use to check it.
+:::
+
+# Your turn {background-color="#CCDA51"}
+
+## Exercise 1.2: fix the broken files {.task}
+
+In `exercises/debugging/`, make each file render:
+
+1. `broken-yaml.qmd`
+2. `missing-package.qmd`
+3. `bad-path.qmd`
+
+::: notes
+TODO: create exercises/debugging/ with the three broken files, R and Python versions.
+:::

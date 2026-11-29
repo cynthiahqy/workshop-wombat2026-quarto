@@ -1,0 +1,74 @@
+---
+title: "Introduction to Publishing with Quarto"
+subtitle: "Make something you can keep changing"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+bibliography: ../references.bib
+---
+
+## About me
+
+::: {layout-ncol="2"}
+![](../images/Cynthia_Huang.jpg){style="border-radius:50%" height=300px fig-alt="Portrait of Cynthia Huang"}
+
+- Post-Doctoral Research Fellow, LMU Munich
+- Previously: PhD and Research Fellow at Monash EBS
+- Research: generative AI and LLMs for data preparation and visualisation
+:::
+
+## Quick poll
+
+::: notes
+Hands up: R? Python? Neither?
+Check survey results beforehand. Who installed Codex or Claude Code?
+:::
+
+## Setup check
+
+- Quarto and Positron installed?
+- R or Python working?
+
+```bash
+quarto check
+quarto render exercises/demo-eurovision/report.qmd
+```
+
+::: notes
+Everyone runs this now. Help with installs (R/Python, packages) here. Anyone still stuck: pair up or use the demo project.
+:::
+
+## Today: two sessions
+
+| Session | You do | You leave with |
+|---|---|---|
+| **1. Foundations** | Render, edit and debug Quarto yourself | A document you can edit and fix |
+| **2. AI assistance** | Build a small website with AI: web chat or a coding agent | Changes you have checked, and a way to undo them |
+
+::: {.small}
+Session 1 skills are what let you check the agent's work in session 2.
+:::
+
+## One document, four layers
+
+| Layer | What you write | Session |
+|---|---|---|
+| **Content** | `.qmd`: text and code | 1 |
+| **Style** | `format:`, `_brand.yml` | 1 |
+| **Structure** | `_quarto.yml`, projects | 1 (if time) and 2 |
+| **Instructions** | skills, project instructions | 2 |
+
+::: notes
+The only four-layer slide in session 1: a map for the day. We come back to it properly at the start of session 2.
+:::
+
+## Today's project: TidyTuesday + Quarto
+
+- Pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset
+- Session 1: a report you can render, edit and fix yourself
+- Session 2: AI helps you turn it into a small website
+
+::: notes
+Demo throughout: Eurovision. Australia has competed since 2015 (2nd in 2016); Germany is in the Big Five and often finishes near last.
+No dataset yet? Use the Eurovision demo.
+:::

@@ -1,0 +1,22 @@
+---
+title: "Welcome and setup check"
+---
+
+*Session 1 · 09:00–09:10.* Introductions, a quick poll, and making sure everyone can render. The plan for the day.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise
+
+Run `quarto check` and render `exercises/demo-eurovision/report.qmd` (or `report-py.qmd`). Stuck? Ask a helper or pair up.
+
+## Resources
+
+- [Pre-work](../pre-work.qmd)
+- [Quarto: get started](https://quarto.org/docs/get-started/)

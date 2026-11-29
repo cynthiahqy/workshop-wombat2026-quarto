@@ -1,0 +1,82 @@
+---
+title: "Quarto with coding agents"
+subtitle: "Structure your projects so AI writes less and you check more"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+bibliography: ../references.bib
+---
+
+# Why structure matters when AI writes
+
+## "Make me a Word report"
+
+::: notes
+Contrast two prompts:
+- "Write a Word report on X": the AI writes all the formatting XML.
+- "Write a Quarto document on X that renders to Word": the AI writes Markdown, and Quarto does the formatting.
+:::
+
+## Output tokens for the same report
+
+| Output | AI writes final format | AI writes Quarto | Ratio |
+|---|---:|---:|---:|
+| Word | 8,097 | 1,121 | 7.2× |
+| HTML | 4,046 | 1,022 | 4× |
+| PDF (LaTeX) | 1,992 | 1,123 | 1.8× |
+
+::: {.small}
+One prompt, claude-haiku-4-5 [@helveston2026]. The gap grows with every editing turn, because the whole document is sent again each time.
+:::
+
+::: notes
+Be honest: one prompt, one model. The point is the mechanism, not the exact number.
+:::
+
+## It's not just tokens
+
+- **Checkable:** numbers come from code, references are keys to a `.bib` you checked
+- **Reviewable:** plain text, so you can see exactly what changed
+- **Reusable:** templates and branding written once
+- **Portable:** change one line of YAML to switch format
+
+## One project, four layers
+
+| Layer | What you write | Why it matters when AI writes |
+|---|---|---|
+| **Content** | `.qmd`: text and code | It's the only thing the AI needs to write |
+| **Style** | `format:`, `_brand.yml` | Formatting lives in files the AI never touches |
+| **Structure** | `_quarto.yml`, includes, websites | The AI edits one part, not everything |
+| **Instructions** | skills, project instructions | You tell the AI your rules once |
+
+::: notes
+This table is the map for session 2. Session 1 was content and a little style. Now: structure and instructions, because agents work on projects, not single documents.
+:::
+
+# Why use a coding agent?
+
+## The ladder
+
+| Level | Tool | Who renders and fixes errors | What the AI sees |
+|---|---|---|---|
+| 1. Web chat | ChatGPT, Claude, Gemini, Copilot | **You** | What you paste |
+| 2. Editor assistant | Posit Assistant, Copilot | Shared | Your open project |
+| 3. Agent | Claude Code, Codex | **The agent**, you review | Whole project |
+
+::: notes
+Same layers at every level, just more automation. A coding agent is optional today: work at level 1 (web chat) or level 3 (Codex, Claude Code). The steps are the same; at level 1 you render and paste errors back yourself.
+:::
+
+## What it makes possible
+
+::: notes
+TODO: an agent reads the whole project, runs `quarto render`, reads the error and fixes it. You review the result, not every keystroke.
+:::
+
+## Demo: one prompt to a small website
+
+::: notes
+TODO: Claude Code on the Eurovision demo project with skills installed.
+One prompt → a second page and navbar. It renders, hits an error, fixes it. Then review the diff in git.
+Record it beforehand as a backup.
+:::

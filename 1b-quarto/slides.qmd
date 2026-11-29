@@ -1,0 +1,100 @@
+---
+title: "What is Quarto?"
+subtitle: "Render your first document"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+bibliography: ../references.bib
+---
+
+# Things I've made with Quarto
+
+## One person, one tool, many outputs
+
+::: notes
+TODO: screenshots, 1 slide each, about 5 minutes total. Candidates:
+
+- cynthiahqy.com: website and blog with _brand.yml
+- CV as HTML and PDF + typst-academicv extension
+- LMU StatProg course sites: slides, practicals, quizzes
+- posit::conf 2026 slides
+- Extensions: quarto-acmart, quarto-callouts-teachr, quarto-password
+- Templates: quarto-wiki-template, quarto-conf-scrapbook, quarto-replication-template
+- ggplot2-refactor-skill: an AI skill. Bridge to session 2.
+:::
+
+# How Quarto works
+
+## The pipeline
+
+::: notes
+TODO: diagram. .qmd → knitr (R) / Jupyter (Python) runs code → .md → Pandoc → HTML / Typst / LaTeX / docx / revealjs.
+Adapt from BEX5482 01a-hello-quarto/slides.qmd.
+Key message: everything you write is plain text.
+:::
+
+# Render your first document
+
+## Anatomy of a `.qmd`
+
+::: notes
+YAML header, Markdown, code cells. Show the top of report.qmd, then render it live.
+:::
+
+````markdown
+---
+title: "Douze Points?"
+format: html
+bibliography: references.bib
+---
+
+## Australia vs Germany
+
+```{{r}}
+#| label: fig-ranks
+#| fig-cap: "Final placing since 2015."
+ggplot(two, aes(year, rank, colour = artist_country)) + ...
+```
+
+As @fig-ranks shows, ... [@tidytuesday2022eurovision]
+````
+
+## Code cells and `#|` options
+
+::: notes
+label, echo, include, fig-cap, fig-alt, tbl-cap. Same syntax for R and Python.
+:::
+
+## Cross-references, citations, inline code
+
+::: notes
+`@fig-`, `@tbl-`, `[@key]`; inline `` `r ...` `` / `` `{python} ...` ``.
+:::
+
+## Change one line of YAML
+
+```yaml
+format:
+  html: default
+  typst: default
+  docx: default
+```
+
+::: notes
+Live demo: render report.qmd to all three formats. Show them side by side.
+Typst is bundled, fast, and easy to customise. Use LaTeX when a journal template needs it.
+Adapt from BEX5482 01b-formats and AEA 2023 01c-articles.
+:::
+
+# Your turn {background-color="#CCDA51"}
+
+## Exercise 1.1: practice {.task}
+
+In `exercises/my-report/`, with your TidyTuesday data:
+
+1. Render it
+2. Change YAML options: add `toc: true`, try `code-fold: true`
+3. Change code cells: fill in the figure, add `#| fig-cap` and `#| fig-alt`, try `#| echo: false`
+4. Refer to the figure in the text with `@fig-main`
+
+*Stretch:* render to Typst (`--to typst`); cite your dataset; use inline code for one number.

@@ -1,0 +1,50 @@
+---
+title: "Review and fix"
+subtitle: "Check the AI's changes, and go back"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+bibliography: ../references.bib
+---
+
+# What goes wrong
+
+## Known failure modes
+
+- **Outdated syntax:** R Markdown `output:` instead of `format:`, deprecated options like `highlight-style`
+- **Invented options:** YAML keys that don't exist
+- **Typed numbers:** values written into the text instead of computed
+- **Fake references:** only about half of AI-written BibTeX entries fully correct [@rao2026bibtex]
+- **Workarounds:** custom JavaScript or CSS where a YAML option exists
+
+::: notes
+Anecdote: while preparing this workshop, the AI I worked with guessed a paper title for a .bib entry. Checking against arXiv caught it.
+Preference order: built-in YAML option, then a vetted extension, then custom code.
+:::
+
+## See what changed
+
+::: notes
+TODO: the agent's list of edits, or compare a file with your saved copy (Positron: "Select for Compare"). Stretch: `git diff`. What to look for: new files, `<script>`, `include-in-header`, raw HTML, typed numbers, new `.bib` entries.
+Rule: use a fixed tool where one exists (Pandoc, a DOI lookup, Zotero). Save the AI for judgement calls.
+:::
+
+## Go back
+
+- Copy the file back from your saved folder
+
+Stretch, with git:
+
+```bash
+git restore .          # throw away uncommitted changes
+git revert HEAD        # undo the last commit
+```
+
+# Your turn {background-color="#CCDA51"}
+
+## Exercise 2.2: review and fix {.task}
+
+1. See what the AI changed
+2. Find one thing to fix: a typed number, an invented option, a workaround
+3. Fix it yourself, or ask the AI to; render
+4. Go back to your saved copy for one change, and check the site still renders (stretch: with git)

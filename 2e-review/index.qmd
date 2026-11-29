@@ -1,0 +1,26 @@
+---
+title: "Review and fix"
+---
+
+*Session 2 · about 18 minutes.* What agents get wrong, how to see what changed, and how to go back.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise 2.2: review and fix
+
+1. See what the AI changed: the agent's list of edits, or compare a file with your saved copy.
+2. Find one thing to fix: a typed number, an invented option, a workaround.
+3. Fix it yourself, or ask the AI to. Render.
+4. Go back to your saved copy for one change, and check the site still renders.
+5. *Stretch:* do the same with git: `git diff`, `git restore`.
+
+## Resources
+
+- Rao & Callison-Burch (2026), [BibTeX Citation Errors in Scientific Publishing Agents](https://arxiv.org/abs/2604.03159)
+- [Managing extensions](https://quarto.org/docs/extensions/managing.html)

@@ -16,7 +16,7 @@ More and more documents are drafted with AI. Asking an AI for a finished Word or
 
 A modular, plain-text publishing framework splits a document into layers: content, style, structure and instructions. The AI only writes the content, and everything else is set up once and reused. In one measurement, asking for a Quarto document instead of a Word document cut output tokens by about 7× [@helveston2026]. These ideas apply whatever tools you use. Quarto is the worked example.
 
-About two-thirds of the workshop is hands-on Quarto, and one-third applies it to AI workflows that work at every level, from web chat to coding agents.
+Session 1 is hands-on Quarto: render, practise and debug. Session 2 applies it with AI, from web chat to coding agents, building a small website whose changes you check yourself.
 
 ## Instructor: Cynthia Huang
 

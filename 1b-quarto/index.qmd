@@ -1,0 +1,32 @@
+---
+title: "What is Quarto? Render your first document"
+---
+
+*Session 1 · 09:10–09:55.* Things made with Quarto, how it works, and the parts of a `.qmd`: YAML, Markdown and code cells. Then practice: change YAML options and code cells.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise 1.1: practice
+
+Work in `exercises/my-report/` with your TidyTuesday dataset (see its README), or copy `exercises/demo-eurovision/`.
+
+1. Render it.
+2. Change YAML options: add `toc: true`, try `code-fold: true`.
+3. Change code cells: fill in the figure, add `#| fig-cap` and `#| fig-alt`, try `#| echo: false`.
+4. Refer to the figure in the text with `@fig-main`.
+5. *Stretch:* render to Typst with `--to typst`; add a `.bib` entry for your dataset and cite it; use inline code for at least one number.
+
+## Resources
+
+- [Quarto gallery](https://quarto.org/docs/gallery/)
+- [Markdown basics](https://quarto.org/docs/authoring/markdown-basics.html)
+- [Code cells and execution options](https://quarto.org/docs/computations/execution-options.html)
+- [Cross-references](https://quarto.org/docs/authoring/cross-references.html) · [Citations](https://quarto.org/docs/authoring/citations.html)
+- [Inline code](https://quarto.org/docs/computations/inline-code.html)
+- [All formats](https://quarto.org/docs/output-formats/all-formats.html) · [Typst](https://quarto.org/docs/output-formats/typst.html)

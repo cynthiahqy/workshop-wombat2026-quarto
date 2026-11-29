@@ -1,5 +1,5 @@
 ---
-title: "Wrap-up"
+title: "Handout and questions"
 format: revealjs
 metadata-files:
   - ../_slides.yml
@@ -7,23 +7,23 @@ metadata-files:
 
 ## What we built
 
-One source → report, PDF, Word, slides and a website, and an AI extended it.
+Session 1: a report you can render, edit and fix yourself. Session 2: an agent turned it into a small website, and you checked its changes and know how to go back.
 
 ## Four layers to take home
 
 | Layer | You set up once | The AI... |
 |---|---|---|
 | Content | `.qmd` | writes only this |
-| Style | `_brand.yml`, templates | never touches it |
+| Style | `format:`, `_brand.yml` | never touches it |
 | Structure | `_quarto.yml`, includes | edits one file at a time |
-| Instructions | skills, preferences | follows your rules |
+| Instructions | skills, project instructions | follows your rules |
 
 ## Checklist
 
 - Ask for Quarto source, not finished files
 - Numbers from code, references from a checked `.bib`
-- Use fixed tools first (Pandoc, DOI lookup), AI for judgement
-- Render, read, repeat; review changes in git
+- Built-in YAML first, then a vetted extension, then custom code
+- Save a copy (or commit) before you ask; render, read, repeat; check what changed
 - Write your rules once as a skill
 
 ## Starter kit
@@ -32,7 +32,7 @@ One source → report, PDF, Word, slides and a website, and an AI extended it.
 Point to starter-kit/ in the repo. TODO: QR code to workshop site.
 :::
 
-## Feedback · Thank you!
+## Questions · Feedback · Thank you!
 
 ::: notes
 TODO: feedback form + QR code; contact details

@@ -1,0 +1,23 @@
+---
+title: "Working safely"
+---
+
+*Session 2 · about 15 minutes.* What an agent can read, run and change; ground rules for permissions, data and secrets; and a way back: save a copy before you ask (or use git).
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise
+
+Make a copy of your report folder before you ask the AI for anything.
+
+*Stretch:* run `git init` in your report folder and make a first commit, so every change shows up as a diff.
+
+## Resources
+
+- [Happy Git and GitHub for the useR](https://happygitwithr.com/)

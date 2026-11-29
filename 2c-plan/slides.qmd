@@ -1,0 +1,40 @@
+---
+title: "Plan and point to docs"
+subtitle: "Before you prompt"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+---
+
+# Plan before you prompt
+
+## Plan the website
+
+::: notes
+TODO: audience, pages (home, report, one new page answering a question about the data), navigation. Write it down as a short plan file the agent reads.
+:::
+
+## Project instructions file
+
+::: notes
+TODO: CLAUDE.md / AGENTS.md at the project root: your rules for this project. Show starter-kit/CLAUDE.md.
+:::
+
+## Point the agent to current Quarto docs
+
+- Current docs for AI: [quarto.org/llms.txt](https://quarto.org/llms.txt)
+- Posit's Quarto skills: [github.com/posit-dev/skills](https://github.com/posit-dev/skills/tree/main/quarto)
+
+::: notes
+Models learn Quarto from old examples. Point it at current docs instead of trusting what it remembers.
+A skill is a Markdown file the agent loads when the task needs it; the instructions file is always read.
+Install: Claude Code `/plugin marketplace add posit-dev/skills`; any agent `npx skills add posit-dev/skills`.
+:::
+
+## Your turn: write the plan {.task}
+
+1. Write `plan.md`: audience, pages, navigation
+2. Add a project instructions file (start from `starter-kit/CLAUDE.md`)
+3. Save a copy of your folder (stretch: commit)
+
+*Web chat:* paste the plan, your preferences and the `quarto-authoring` skill into the chat instead.

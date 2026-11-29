@@ -1,0 +1,27 @@
+---
+title: "Build the website"
+---
+
+*Session 2 · about 30 minutes.* The **structure layer**. Agents work on projects, not single documents. Build a small website from your plan with a coding agent or a web chat.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise 2.1: build the website
+
+1. Save a copy of your folder (stretch: commit).
+2. Ask the agent to build the site from your plan: a home page, the report, and one new page answering a question about your data. Give it the week's README (data dictionary) as context. Eurovision example: *Which countries give Australia the most points?* using `eurovision-votes.csv`.
+3. With an agent: watch it render and fix errors, and approve commands one by one. With a web chat: save the `.qmd` files it gives you, render them yourself, and paste errors back.
+4. Save another copy when it renders (stretch: commit).
+5. *Finished early?* Ask for a dashboard page with `format: dashboard`.
+
+## Resources
+
+- [Websites](https://quarto.org/docs/websites/) · [Navigation](https://quarto.org/docs/websites/website-navigation.html)
+- [Dashboards](https://quarto.org/docs/dashboards/)
+- [Publishing](https://quarto.org/docs/publishing/)

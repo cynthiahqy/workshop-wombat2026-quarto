@@ -2,20 +2,33 @@
 title: "Pre-work"
 ---
 
-Please do this **before** the workshop (about 20 minutes). Conference Wi-Fi can be slow. If you get stuck, come to the drop-in setup help from 08:30.
+Two small asks before we meet. If you get stuck installing anything, there will be hands-on help on Monday, including drop-in setup help from 08:30.
 
-## 1. Install Quarto
+## 1. Quick survey (2 minutes)
 
-- Quarto **1.9** or newer: <https://quarto.org/docs/get-started/>
-- Quarto includes Typst, so **you don't need LaTeX** to make PDFs.
+Which AI tools do you use, if any (Claude, ChatGPT, Gemini, Copilot, coding agents, ...), and roughly how? No experience is totally fine. It helps me pitch things at the right level.
 
-## 2. Install an editor
+<https://docs.google.com/forms/d/1iRnLj_2eTjeT37pvNtfIoFz7gb8Yl3gZtjF-EANY8IQ/viewform>
 
-Pick one: [Positron](https://positron.posit.co/), [RStudio](https://posit.co/download/rstudio-desktop/) or [VS Code](https://code.visualstudio.com/) with the [Quarto extension](https://marketplace.visualstudio.com/items?itemName=quarto.quarto).
+## 2. Install Quarto and Positron
 
-## 3. Set up R *or* Python
+- [Quarto](https://quarto.org/docs/get-started/) **1.9** or newer. Quarto includes Typst, so **you don't need LaTeX** to make PDFs.
+- [Positron](https://positron.posit.co/download)
 
-You only need one.
+To run code in your documents you also need R *or* Python. If you already use one, you're set. If not, we'll sort it out together on Monday.
+
+## 3. Optional: a coding agent
+
+The AI parts of the session **do not need a coding agent**: you can follow along in a web chat (ChatGPT, Claude, Gemini, Copilot). Since we're a small group, there will be a chance to try one hands-on if you're curious. If you'd like to, install one of these:
+
+- [Codex](https://developers.openai.com/codex/quickstart): works with a ChatGPT account
+- [Claude Code](https://code.claude.com/docs/en/setup): needs a paid Claude plan
+
+## Optional: get a head start
+
+Nothing below is required. We'll do it together in session 1.
+
+### Packages
 
 **R:**
 
@@ -29,13 +42,13 @@ install.packages(c("rmarkdown", "knitr", "ggplot2"))
 python3 -m pip install jupyter pandas matplotlib tabulate
 ```
 
-## 4. Download the exercises
+### Download the exercises
 
 <!-- TODO: link to zip / GitHub repo once ready -->
 
 Download and unzip the [exercises folder](). It contains a worked demo (`demo-eurovision/`) and the template for your own report (`my-report/`).
 
-## 5. Check it works
+### Check it works
 
 In a terminal, inside `exercises/demo-eurovision/`:
 
@@ -47,20 +60,6 @@ quarto render report-py.qmd     # Python users
 
 If an HTML file opens with a chart of Eurovision results, you're ready. 🎤
 
-## 6. Pick a TidyTuesday dataset
+### Pick a TidyTuesday dataset
 
-All morning you'll build a report on a [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset of your choice. Pick one and download it **before** the workshop: see [`exercises/my-report/README.md`](exercises/my-report/README.md) for suggestions and download code.
-
-Can't decide? You can use the Eurovision demo.
-
-## 7. AI tools: nothing to install
-
-You can do every AI exercise in a **web chat** (ChatGPT, Claude, Gemini, Copilot, ...). If you already use an assistant in your editor (e.g. Posit Assistant, GitHub Copilot) or a coding agent (e.g. Claude Code, Codex), bring it along.
-
-## 8. (Optional) Bring your own document
-
-In the last session you can convert a document you actually write into Quarto: a report, paper section, slides, CV or course notes.
-
-- Bring something **non-confidential**, since you may paste it into an AI chat.
-- Bring the **source file** if you can (`.docx`, `.tex`, `.Rmd`, `.ipynb`, `.md`) rather than a PDF.
-- No document? No problem: you'll keep working on your TidyTuesday report.
+You'll build a report on a [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset of your choice. See [`exercises/my-report/README.md`](exercises/my-report/README.md) for suggestions and download code. Can't decide? Use the Eurovision demo.

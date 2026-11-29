@@ -1,0 +1,23 @@
+---
+title: "If time: from document to project · Recap"
+---
+
+*Session 1 · 10:10–10:30.* Optional: turn your report into a project with `_quarto.yml`. Then a recap and the bridge to session 2.
+
+## Slides
+
+[View slides in full screen](slides.html)
+
+```{=html}
+<iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+## Exercise (if time)
+
+1. Copy `add-later/_quarto.yml` into your report folder.
+2. Run `quarto render` (no file name) and open `_site/index.html`.
+3. Add the report to the navbar.
+
+## Resources
+
+- [Projects](https://quarto.org/docs/projects/quarto-projects.html) · [Websites](https://quarto.org/docs/websites/)

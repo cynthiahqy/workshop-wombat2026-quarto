@@ -1,0 +1,50 @@
+---
+title: "Build the website"
+subtitle: "Agents work on projects, not documents"
+format: revealjs
+metadata-files:
+  - ../_slides.yml
+---
+
+# Agents work on projects
+
+## Why a project?
+
+- The agent edits **one file**, not the whole document
+- It **extends** the project rather than regenerating it
+- `_quarto.yml` is a map of the project, for you and for the agent
+
+## `_quarto.yml`
+
+```yaml
+project:
+  type: website
+
+website:
+  title: "Douze Points"
+  navbar:
+    left:
+      - index.qmd
+      - report.qmd
+  search: true
+```
+
+::: notes
+Recap from session 1 (or first look, if we skipped it). Adapt from AEA 2023 02c-websites-pt1.
+:::
+
+# Your turn {background-color="#CCDA51"}
+
+## Exercise 2.1: build the website {.task}
+
+1. Save a copy of your folder (stretch: commit)
+2. Ask the agent to build the site from your plan: a home page, the report, and one new page answering a question about your data
+3. Agent: watch it render and fix errors; approve commands one by one. Web chat: save the `.qmd` files it gives you, render, paste errors back
+4. Save another copy when it renders (stretch: commit)
+
+*Finished early?* Ask for a dashboard page (`format: dashboard`).
+
+::: notes
+Give it the week's README (data dictionary) as context. Eurovision example: "Which countries give Australia the most points?" using eurovision-votes.csv.
+Fallback: exercises/demo-eurovision.
+:::

@@ -4,17 +4,18 @@ Workshop materials for the **Introduction to Publishing with Quarto** tutorial a
 
 Instructor: Cynthia Huang (LMU Munich)
 
-**Angle:** structure your documents so AI writes less and you check more. About 2/3 Quarto, 1/3 AI workflows, built around four layers: content, style, structure and instructions.
+**Angle:** make something you can keep changing. Two 90-minute sessions: session 1 teaches you to render, edit and fix Quarto yourself; session 2 uses AI (a web chat, or optionally a coding agent) to build a small website, and you check its changes and go back when needed (git is a stretch task). The four layers (content, style, structure, instructions) frame session 2.
 
 ## Structure
 
 | Path | Contents |
 |---|---|
 | `index.qmd`, `about.qmd`, `pre-work.qmd` | Landing page, abstract/bio, setup |
-| `00-opening/` … `05-wrap-up/` | One folder per block: `index.qmd` (page) + `slides.qmd` (revealjs outline) |
+| `1a-…` – `1d-…` | Session 1 blocks: `index.qmd` (page) + `slides.qmd` (revealjs outline) |
+| `2a-…` – `2f-…` | Session 2 blocks, same layout |
 | `exercises/demo-eurovision/` | Instructor's worked example (R and Python) and fallback project |
 | `exercises/my-report/` | Participant template for any TidyTuesday dataset, plus files to add later |
-| `exercises/byod/` | Bring-your-own-document track (block 4) |
+| `exercises/debugging/` | Broken files for session 1 (TODO) |
 | `starter-kit/` | Take-home: preferences skill, CLAUDE.md, web chat prompt, checklist |
 
 ## Build

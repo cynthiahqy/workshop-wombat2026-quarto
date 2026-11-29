@@ -39,7 +39,7 @@ import pandas as pd
 pd.read_csv("PASTE-CSV-URL").to_csv("data/my-data.csv", index=False)
 ```
 
-Also save the week's README as `data/README.md`. It's the perfect context to give an AI in block 4.
+Also save the week's README as `data/README.md`. It's the perfect context to give a coding agent in session 2.
 
 ## 3. Set up the template
 
