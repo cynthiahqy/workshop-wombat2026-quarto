@@ -12,11 +12,11 @@ title: "Working safely"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise
+## Exercise 2.1: save a copy
 
-Make a copy of your report folder before you ask the AI for anything.
-
-*Stretch:* run `git init` in your report folder and make a first commit, so every change shows up as a diff.
+1. Copy your report folder: `my-report/` → `my-report-v1/`.
+2. Using a coding agent? Start it **inside** `my-report/`.
+3. *Stretch:* run `git init` in your report folder and make a first commit, so every change shows up as a diff.
 
 ## Resources
 

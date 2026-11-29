@@ -12,13 +12,13 @@ title: "Build the website"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise 2.1: build the website
+## Exercise 2.3: build the website
 
-1. Save a copy of your folder (stretch: commit).
-2. Ask the agent to build the site from your plan: a home page, the report, and one new page answering a question about your data. Give it the week's README (data dictionary) as context. Eurovision example: *Which countries give Australia the most points?* using `eurovision-votes.csv`.
-3. With an agent: watch it render and fix errors, and approve commands one by one. With a web chat: save the `.qmd` files it gives you, render them yourself, and paste errors back.
-4. Save another copy when it renders (stretch: commit).
-5. *Finished early?* Ask for a dashboard page with `format: dashboard`.
+1. Ask the AI to build the site from your plan. Give it the week's README (data dictionary) as context. Eurovision example: *Which countries give Australia the most points?* using `eurovision-votes.csv`.
+2. With an agent: approve commands one by one. With a web chat: save the files it gives you, render them yourself, and paste errors back.
+3. Render with `quarto preview`. Does every page open from the navbar?
+4. Save a copy when it renders (stretch: commit).
+5. *Finished early?* Ask for a dashboard page with `format: dashboard`, or publish your `_site` folder with [Netlify Drop](https://app.netlify.com/drop).
 
 ## Resources
 

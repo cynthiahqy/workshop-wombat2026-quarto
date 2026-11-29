@@ -12,11 +12,11 @@ title: "If time: from document to project · Recap"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise (if time)
+## Exercise 1.4: make it a project (if time)
 
 1. Copy `add-later/_quarto.yml` into your report folder.
-2. Run `quarto render` (no file name) and open `_site/index.html`.
-3. Add the report to the navbar.
+2. Run `quarto preview` (no file name).
+3. Change the title in `_quarto.yml` and watch the site update.
 
 ## Resources
 

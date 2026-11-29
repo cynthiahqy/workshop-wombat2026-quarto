@@ -15,7 +15,8 @@ Instructor: Cynthia Huang (LMU Munich)
 | `2a-…` – `2f-…` | Session 2 blocks, same layout |
 | `exercises/demo-eurovision/` | Instructor's worked example (R and Python) and fallback project |
 | `exercises/my-report/` | Participant template for any TidyTuesday dataset, plus files to add later |
-| `exercises/debugging/` | Broken files for session 1 (TODO) |
+| `exercises/debugging/` | Broken files for session 1 (R and Python) |
+| `exercises/review-practice/` | A small AI-written site with five planted problems (session 2) |
 | `starter-kit/` | Take-home: preferences skill, CLAUDE.md, web chat prompt, checklist |
 
 ## Build

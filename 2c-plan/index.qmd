@@ -12,13 +12,13 @@ title: "Plan and point to docs"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise
+## Exercise 2.2: write the plan
 
-1. Write `plan.md`: audience, pages, navigation.
-2. Add a project instructions file (start from [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md)) and [your preferences](../starter-kit/skills/my-quarto-preferences/SKILL.md).
+1. Copy [`add-later/plan.md`](../exercises/my-report/add-later/plan.md) into your folder and fill it in.
+2. Add a project instructions file: copy [`starter-kit/CLAUDE.md`](../starter-kit/CLAUDE.md) into your folder (for Codex, rename it to `AGENTS.md`).
 3. Save a copy of your folder (stretch: commit).
 
-*Using a web chat?* Paste the plan, your preferences and Posit's `quarto-authoring` skill into the chat instead.
+*Using a web chat?* Keep the plan, the instructions and [your preferences skill](../starter-kit/skills/my-quarto-preferences/SKILL.md) ready to paste.
 
 ## Resources
 
