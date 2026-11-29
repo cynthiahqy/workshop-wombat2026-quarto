@@ -2,8 +2,6 @@
 title: "About"
 ---
 
-## Abstract (official listing)
-
 This course provides an introduction to scientific and technical publishing using Quarto. We will cover the basic syntax of Quarto documents, including R/Python code chunks, selected formats (PDF, presentations and websites), and customisation options. We will also discuss ways to use agentic assistance (e.g. Claude Code) to create and edit Quarto documents.
 
 ## Workshop Abstract
@@ -36,11 +34,13 @@ Cynthia Huang is a Post-Doctoral Research Fellow at LMU Munich. Her research foc
 
 She has previously taught Quarto at Monash University, including *Meeting AEA Replication Standards using Quarto* (Department of Economics, 2023) and *Reproducibility in Economics Research* (BEX5482, 2025). She also teaches statistical programming with Quarto at LMU Munich.
 
-<!-- TODO: add website / LinkedIn / GitHub links -->
+You can find more of her work on her website (built with Quarto): <https://www.cynthiahqy.com>, and on [GitHub](https://github.com/cynthiahqy) and [LinkedIn](https://www.linkedin.com/in/cynthiahqy/).
 
+<!-- Uncomment once the blog post is published (link currently 404s):
 ::: {.aside}
-Curious how these materials were made? I built them with Quarto and Claude Code, and wrote about the process [on my blog](https://www.cynthiahqy.com/posts/quarto-workshop-in-public/). <!-- TODO: check link once the post is published -->
+Curious how these materials were made? I built them with Quarto and Claude Code, and wrote about the process [on my blog](https://www.cynthiahqy.com/posts/quarto-workshop-in-public/).
 :::
+-->
 
 ## Acknowledgements
 
