@@ -16,7 +16,7 @@ title: "Wrap-up"
 - [Quarto/LaTeX gotchas](https://github.com/slds-lmu/ai-scaffolding/blob/main/skills/quarto-latex-gotchas/SKILL.md): verified failure modes and fixes for Quarto and LaTeX builds, written as a skill you can give your AI.
 - [skill-brand-yml](https://github.com/stephenturner/skill-brand-yml): a skill that generates `_brand.yml` files for Quarto projects.
 - [Introduction to Quarto](https://academy.posit.co/introduction-to-quarto) (Posit Academy): more hands-on Quarto practice.
-- [Claude skills for R users](https://rworks.dev/posts/claude-skills-for-r-users/) (R Works): skills worth installing if you use R with AI.
+- [Claude skills for R users](https://rworks.dev/posts/claude-skills-for-r-users/) (R Works): a guide to AI skills for R users.
 
 ## Resources
 
