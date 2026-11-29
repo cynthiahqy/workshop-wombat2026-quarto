@@ -11,7 +11,7 @@ project:
     - "!starter-kit/"
     - "!promo/"
   resources:
-    - "exercises.zip"
+    - "resources.zip"
     - "exercises/**/*"
     - "starter-kit/**/*"
 

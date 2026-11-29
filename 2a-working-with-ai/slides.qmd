@@ -143,14 +143,14 @@ See <https://www.cynthiahqy.com/posts/quarto-extensions-explainer/> for differen
 ## See what changed
 
 - **Agent:** read its list of edits before you approve
-- **Any tool:** compare a file with the original from `exercises.zip` (Positron: **Select for Compare**)
+- **Any tool:** compare a file with the original from `resources.zip` (Positron: **Select for Compare**)
 - **If you use git:** `git diff`
 
 Look for: new files you didn't ask for, `<style>` or `<script>`, numbers in the text, new `.bib` entries, edits to files the plan said not to touch.
 
 ## Go back
 
-- Copy the original file back from a fresh download of `exercises.zip`
+- Copy the original file back from a fresh download of `resources.zip`
 - Or ask the AI to undo **one** change, and check it did
 
 If you use git:

@@ -216,25 +216,41 @@ It will be rendered to [html / typst / docx / revealjs].
 **When rendering fails:** paste the error and the lines it points to, and ask for a fix to only those lines.
 
 ::: notes
-In the starter kit, inside exercises.zip. Attach: Posit's quarto-authoring SKILL.md, my-quarto-preferences SKILL.md, the .qmd, _quarto.yml, first rows of the data.
+In the starter kit, inside resources.zip. Attach: Posit's quarto-authoring SKILL.md, my-quarto-preferences SKILL.md, the .qmd, _quarto.yml, first rows of the data.
+:::
+
+## What's in the starter kit {.smaller}
+
+The `starter-kit/` folder in `resources.zip`: take it home and adapt it.
+
+| File | What it's for | Use with |
+|---|---|---|
+| `AGENTS.md` | Project instructions | Coding agents |
+| `skills/.../SKILL.md` | Your rules for writing Quarto | Any tool |
+| `prompt-template.md` | The prompt from the last slide | Web chat |
+| `checklist.md` | Check before you trust it | Everyone |
+| `README.md` | Install Posit's Quarto skills | Everyone |
+
+::: notes
+We've already used AGENTS.md and the preferences skill (skills/my-quarto-preferences/SKILL.md) in the demos. README also says where skills live for each tool. The checklist comes back in the wrap-up.
 :::
 
 # Reviewing AI output
 
 ## Keep the original
 
-Your original is always online: download [exercises.zip](https://wombat2026-quarto.netlify.app/exercises.zip) again.
+Your original is always online: download [resources.zip](https://wombat2026-quarto.netlify.app/resources.zip) again.
 
 ```
-exercises/            # the AI works here
-exercises-original/   # fresh download: don't touch
+resources/            # the AI works here
+resources-original/   # fresh download: don't touch
 ```
 
 - **Compare:** in Positron, right-click two files → **Select for Compare** / **Compare with Selected**
 - **Go back:** copy the original file over the edited one
 
 ::: notes
-No need to save copies today: the zip on the website is the "before" version. Unzip it a second time, rename the folder exercises-original.
+No need to save copies today: the zip on the website is the "before" version. Unzip it a second time, rename the folder resources-original.
 :::
 
 ## Worth learning later: git

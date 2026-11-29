@@ -7,10 +7,10 @@ Not part of the website. Walk through it with the slides open (`quarto preview`,
 ## Morning of the workshop
 
 - [ ] Live site loads: <https://wombat2026-quarto.netlify.app/>
-- [ ] `exercises.zip` downloads from the site; unzip it and render `report.qmd`
+- [ ] `resources.zip` downloads from the site; unzip it and render `report.qmd`
 - [ ] Open the session decks full screen; `s` opens speaker notes
 - [ ] At the projector: check the dense slides: `1b` "YAML validation", `1d` "Anatomy of a website", `2a` "The ladder", the `2b` two-column slides
-- [ ] Positron: Preview button works; "Select for Compare" between `exercises/` and a fresh `exercises-original/`
+- [ ] Positron: Preview button works; "Select for Compare" between `resources/` and a fresh `resources-original/`
 - [ ] Coding agent starts in `exercises/eurovision/` (for the `2b` demos)
 - [ ] Check survey answers: who uses which AI tools, who installed Codex or Claude Code
 
@@ -157,7 +157,7 @@ Times are approximate. There's no buffer after the wrap-up any more (the break i
 | It renders. Is it right? | |
 | Known failure modes | Citation anecdote |
 | Use built-in features first | `toc-location: left`, not CSS. Link to the extensions explainer |
-| See what changed | Compare with the original from `exercises.zip` (Positron "Select for Compare") |
+| See what changed | Compare with the original from `resources.zip` (Positron "Select for Compare") |
 | Go back | Copy the original file back from a fresh download; or `git restore` |
 
 ### 11:25–12:25 · Quarto projects with AI · `2b-projects-with-ai`
@@ -185,6 +185,7 @@ Times are approximate. There's no buffer after the wrap-up any more (the break i
 | Demo: build the website | **Demo, they follow along** (20 min). Circulate. Pair web-chat users with agent users to compare |
 | Prompting for new features | Ask about built-in options before building |
 | A prompt template for web chat | `starter-kit/prompt-template.md`: attach skills and files, fill in the blanks |
+| What's in the starter kit | The five files; all in `resources.zip`. Already used: `AGENTS.md`, the preferences skill |
 
 **Fallback** (broken folder): unzip a fresh `exercises/eurovision`, move in `add-later/_quarto.yml` and `add-later/index.qmd`, and continue from there.
 **Extension:** data-question page, dashboard page, or Netlify Drop (drag `_site/` in; the link lasts 24 hours without an account).
@@ -193,7 +194,7 @@ Times are approximate. There's no buffer after the wrap-up any more (the break i
 
 | Slide | Do |
 |---|---|
-| Keep the original | No copies needed: download `exercises.zip` again as `exercises-original/` to compare or copy back |
+| Keep the original | No copies needed: download `resources.zip` again as `resources-original/` to compare or copy back |
 | Worth learning later: git | Not an exercise: "you might want git for version control" |
 | Aside: what is git? | One minute for anyone new to git: commit, diff, restore. GitHub not needed |
 | The loop | Ask, render, check what changed, keep or go back |

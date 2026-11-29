@@ -76,7 +76,7 @@ A second, separate prompt: build what's in your edited plan. Check the result li
 
 ## Keep the original
 
-You don't need to save copies: the original is always at [`exercises.zip`](../exercises.zip). Download and unzip it again as `exercises-original/` to compare files (in Positron, right-click two files → **Select for Compare** / **Compare with Selected**) or to copy an original file back.
+You don't need to save copies: the original is always at [`resources.zip`](../resources.zip). Download and unzip it again as `resources-original/` to compare files (in Positron, right-click two files → **Select for Compare** / **Compare with Selected**) or to copy an original file back.
 
 ## Exercise: review and fix
 

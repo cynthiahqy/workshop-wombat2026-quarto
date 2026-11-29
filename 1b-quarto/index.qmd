@@ -14,8 +14,8 @@ title: "What is Quarto? Render your first document"
 
 Follow along on screen:
 
-1. Download and unzip [`exercises.zip`](../exercises.zip).
-2. In Positron: **File → Open Folder** → `exercises/eurovision`.
+1. Download and unzip [`resources.zip`](../resources.zip).
+2. In Positron: **File → Open Folder** → `resources/exercises/eurovision`.
 3. Open `report.qmd`.
 4. Click **Preview** (top right of the editor). A preview pane opens.
 5. Change a word in the Introduction and save. Does the preview update?

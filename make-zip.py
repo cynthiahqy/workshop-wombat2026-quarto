@@ -1,7 +1,7 @@
-# Build exercises.zip (exercises/ + starter-kit/) before every project render.
+# Build resources.zip (exercises/ + starter-kit/) before every project render.
 # Runs locally and on Netlify via `pre-render` in _quarto.yml. Standard library only.
 #
-# Only rewrites exercises.zip when its contents change. `quarto preview` watches
+# Only rewrites resources.zip when its contents change. `quarto preview` watches
 # the project folder, so rewriting an identical zip on every render would trigger
 # another render, in an endless reload loop.
 import fnmatch
@@ -33,7 +33,7 @@ with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zf:
                 count += 1
 
 new = buf.getvalue()
-out = os.path.join(ROOT, "exercises.zip")
+out = os.path.join(ROOT, "resources.zip")
 try:
     with open(out, "rb") as f:
         old = f.read()
@@ -41,8 +41,8 @@ except FileNotFoundError:
     old = None
 
 if new == old:
-    print(f"exercises.zip: {count} files (unchanged)")
+    print(f"resources.zip: {count} files (unchanged)")
 else:
     with open(out, "wb") as f:
         f.write(new)
-    print(f"exercises.zip: {count} files (updated)")
+    print(f"resources.zip: {count} files (updated)")

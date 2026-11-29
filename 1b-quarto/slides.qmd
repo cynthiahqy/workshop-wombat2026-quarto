@@ -82,8 +82,8 @@ Open the folder exercises/eurovision in Positron (File > Open Folder).
 ## Our turn: render the Eurovision report
 
 ::: follow
-1. Download and unzip [`exercises.zip`](../exercises.zip)
-2. In Positron: **File → Open Folder** → `exercises/eurovision`
+1. Download and unzip [`resources.zip`](../resources.zip)
+2. In Positron: **File → Open Folder** → `resources/exercises/eurovision`
 3. Open `report.qmd`
 4. Click **Preview** (top right of the editor). A preview pane opens
 5. Change a word in the Introduction and save. Does the preview update?
@@ -91,7 +91,7 @@ Open the folder exercises/eurovision in Positron (File > Open Folder).
 
 ::: notes
 Do each step on screen and wait until everyone has it. About 7 minutes.
-Common snags: opening the zip without unzipping it; opening the parent `exercises/` folder instead of `eurovision/`; R not found (back to `quarto check`).
+Common snags: opening the zip without unzipping it; opening the parent `resources/` or `exercises/` folder instead of `eurovision/`; R not found (back to `quarto check`).
 :::
 
 ## Rendering options
@@ -125,7 +125,7 @@ quarto preview report.qmd              # re-renders when you save
 
 ## Exercise 1.1: render from the terminal
 
-In Positron: **File → Open Folder** → `exercises/eurovision`
+In Positron: **File → Open Folder** → `resources/exercises/eurovision`
 
 ::: task
 1. Open a terminal in Positron: **Terminal → New Terminal**
@@ -527,7 +527,7 @@ Numbers come from code, so they stay right when the data changes.
 
 ## Exercise 1.2: practice {.task}
 
-In Positron: **File → Open Folder** → `exercises/eurovision`
+In Positron: **File → Open Folder** → `resources/exercises/eurovision`
 
 1. Change YAML options: add `toc: true`, try `code-fold: true`
 2. Change code cells: edit the figure's `#| fig-cap` and `#| fig-alt`, try `#| echo: false`

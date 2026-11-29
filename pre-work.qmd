@@ -36,7 +36,7 @@ install.packages(c("rmarkdown", "knitr", "tidyverse"))
 
 ### Download the exercises
 
-Download and unzip [`exercises.zip`](exercises.zip). It contains the exercises (the Eurovision project, debugging and review files) and the starter kit.
+Download and unzip [`resources.zip`](resources.zip). It contains the exercises (the Eurovision project, debugging and review files) and the starter kit.
 
 ### Check it works
 
