@@ -51,7 +51,7 @@ website:
           - href: 1c-debugging/index.qmd
             text: "Debugging"
           - href: 1d-projects/index.qmd
-            text: "If time: projects · Recap"
+            text: "From document to project"
       - section: "Session 2: AI assistance"
         contents:
           - href: 2a-agents/index.qmd

@@ -48,7 +48,7 @@ In this workshop, participants will:
 | 09:00–09:10 | [Welcome and setup check](1a-welcome/index.qmd)                          |
 | 09:10–09:55 | [What is Quarto? Render your first document](1b-quarto/index.qmd)        |
 | 09:55–10:10 | [Debugging](1c-debugging/index.qmd)                                      |
-| 10:10–10:30 | [If time: from document to project · Recap](1d-projects/index.qmd)       |
+| 10:10–10:30 | [From document to project](1d-projects/index.qmd)                        |
 | 10:30–10:45 | Break                                                                    |
 | | **Session 2: Quarto accelerated with AI** (times approximate) |
 | 10:45–10:55 | [Why, and a demo](2a-agents/index.qmd)                                   |

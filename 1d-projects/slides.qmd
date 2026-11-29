@@ -1,12 +1,11 @@
 ---
 title: "From document to project"
-subtitle: "If time · Recap"
 format: revealjs
 metadata-files:
   - ../_slides.yml
 ---
 
-# If time: from document to project
+# From document to project
 
 ## Quarto projects ...
 

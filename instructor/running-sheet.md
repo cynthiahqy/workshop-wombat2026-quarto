@@ -101,7 +101,7 @@ On the day: arrive 08:30 for drop-in setup help.
 | `bad-path.qmd` | `'eurovision/data/eurovision.csv' does not exist in current working directory: '.../exercises/debugging'` | `../eurovision/data/eurovision.csv`. The message shows the folder it looked in |
 | *Stretch:* `crossref.qmd` | Renders, with `WARNING ... Unable to resolve crossref @fig-entries`; the text shows `?@fig-entries` | `#| label: fig-entries` |
 
-### 10:10–10:20 · If time: from document to project · `1d-projects`
+### 10:10–10:20 · From document to project (optional) · `1d-projects`
 
 Skip to the recap if debugging ran over. Session 2 works either way.
 

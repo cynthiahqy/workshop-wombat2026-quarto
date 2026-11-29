@@ -21,3 +21,6 @@ exercises.zip
 
 # Claude Code local state and worktrees
 .claude/
+
+# Quarto caches in any subfolder
+.quarto/

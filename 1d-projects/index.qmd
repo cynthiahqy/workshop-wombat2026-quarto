@@ -1,5 +1,5 @@
 ---
-title: "If time: from document to project · Recap"
+title: "From document to project"
 ---
 
 ## Slides
@@ -10,7 +10,7 @@ title: "If time: from document to project · Recap"
 <iframe class="slide-deck" src="slides.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
 ```
 
-## Exercise 1.4: make it a project (if time)
+## Exercise 1.4: make it a project
 
 1. Copy `add-later/_quarto.yml` into `exercises/eurovision/`.
 2. Run `quarto preview` (no file name).

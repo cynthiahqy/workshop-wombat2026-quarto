@@ -64,7 +64,7 @@ How do you make something you can keep changing? Write each part once, in its ow
 |---|---|---|
 | **Content** | `.qmd`: text and code | 1 |
 | **Style** | `format:`, `_brand.yml` | 1 |
-| **Structure** | `_quarto.yml`, projects | 1 (if time) and 2 |
+| **Structure** | `_quarto.yml`, projects | 1 and 2 |
 | **Instructions** | skills, project instructions | 2 |
 
 ::: notes
