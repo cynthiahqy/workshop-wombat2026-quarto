@@ -218,7 +218,27 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 
 ## Where to cut if behind
 
-1. `1d` exercise 1.4 (session 2 works from the demo folder)
+### Plan B: session 1 runs long → debugging opens session 2
+
+If `1b` runs past about 10:05, stop after exercise 1.2. Do the `1d` recap (skip exercise 1.4), then break. Open session 2 with `1c` debugging. It works as a bridge: "this is how you'll check the AI's work".
+
+Session 2 under plan B (about 90 minutes):
+
+| Min | Deck | Cut |
+|---|---|---|
+| 15 | `1c` Debugging | Nothing. Skip the crossref stretch if needed |
+| 5 | `2a` Why, and a demo | Skip the token table and the ladder. Demo only: show the result, not the whole run |
+| 10 | `2b` Working safely | Skip the git stretch slide |
+| 7 | `2c` Plan and point to docs | Skip "A skill is a Markdown file". The plan template is enough |
+| 25 | `2d` Build the website | Nothing: this is the core |
+| 13 | `2e` Review and fix | Drop step 4 of exercise 2.4 (going back); point early finishers to `review-practice/` |
+| 5 | `2f` Handout | Checklist and starter kit only |
+
+Exercise 1.4 isn't needed: everyone copies `add-later/_quarto.yml` at the start of exercise 2.3.
+
+### Smaller cuts
+
+1. `1d` exercise 1.4 (everyone copies `add-later/_quarto.yml` in exercise 2.3 anyway)
 2. `1b` "Many Quarto formats & features", one "YAML validation", the two "More YAML?" slides
 3. `2a` shorten the demo to show only the result
 4. `2c` skip "A skill is a Markdown file" (it's in the starter kit)
