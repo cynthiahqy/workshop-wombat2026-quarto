@@ -4,12 +4,17 @@ WOMBAT 2026 · Monday 30 November · 09:00–12:30 · Room 8.53 · 5 participant
 
 Not part of the website. Walk through it with the slides open (`quarto preview`, then each block's `slides.html`). Press `s` in a deck for speaker notes.
 
-## Before Monday
+## Morning of the workshop
 
-- [ ] Exercises download: zip `exercises/` and fix the link in `pre-work.qmd` (it's still a TODO)
+- [ ] Live site loads: <https://wombat2026-quarto.netlify.app/>
+- [ ] `exercises.zip` downloads from the site; unzip it and render `report.qmd`
+- [ ] Open the session decks full screen; `s` opens speaker notes
+- [ ] At the projector: check the dense slides: `1b` "YAML validation", `1d` "Anatomy of a website", `2a` "The ladder", the `2b` two-column slides
+- [ ] Positron: Preview button works; "Select for Compare" between `exercises/` and a fresh `exercises-original/`
+- [ ] Coding agent starts in `exercises/eurovision/` (for the `2b` demos)
 - [ ] Check survey answers: who uses which AI tools, who installed Codex or Claude Code
-- [ ] Test Positron on a clean machine: Preview button, "Select for Compare" between `exercises/` and a fresh `exercises-original/`
-- [ ] Look at the dense slides at projector size: `1c` "YAML validation", `1d` "Anatomy of a website", `2a` "The ladder"
+
+**Still open (optional):** QR code for the site on the `2c` Starter kit slide (TODO in its notes); keep or cut the Rao citation in `2a` "Known failure modes"; Positron screenshots for the RStudio lint/completion images in `1b`.
 
 On the day: arrive 08:30 for drop-in setup help.
 
@@ -58,7 +63,7 @@ On the day: arrive 08:30 for drop-in setup help.
 
 | Slide | Do |
 |---|---|
-| Basic Components | YAML, Markdown, code: the top of `report.qmd` |
+| Basic Components | YAML, Markdown, code: the top of `report.qmd` (side by side with "Introduction") |
 | YAML Metadata · Markdown Content · Code Blocks | Quick |
 | Many Quarto formats & features | Point at the tables, don't read them |
 | Our Turn: Quarto Formats | **Our turn:** `report.qmd` in Positron, add `typst` with `keep-typ: true`, render to PDF, look at the `.typ` file |
@@ -118,8 +123,7 @@ Always show the slides (about 5 min): session 2 relies on them. Skip exercise 1.
 
 | Slide | Do |
 |---|---|
-| What you can do now | |
-| Next: the AI writes, you check | Bridge. Agent users: check it starts during the break |
+| What you can do now | Ends with "Next: the AI writes, you check": bridge to session 2. Agent users: check it starts during the break |
 
 ### 10:30–10:45 · Break
 
@@ -211,8 +215,8 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 |---|---|
 | What we built | |
 | Four layers to take home | |
-| Checklist | |
-| Starter kit | Plus next steps: `_brand.yml`, publishing |
+| Checklist | Its "Save a copy (or commit)" is for their own projects; today we compared with a fresh download |
+| Starter kit | `AGENTS.md`, preferences skill, prompt template, checklist. More: Quarto/LaTeX gotchas skill, `_brand.yml` (and the brand.yml skill), publishing. Show the site URL so they can find it later |
 
 ### 12:15–12:30 · Buffer
 
