@@ -41,9 +41,3 @@ More:
 ::: notes
 TODO: QR code to workshop site.
 :::
-
-## Questions · Thank you!
-
-::: notes
-TODO: contact details
-:::

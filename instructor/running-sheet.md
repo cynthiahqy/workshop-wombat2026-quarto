@@ -211,7 +211,6 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Four layers to take home | |
 | Checklist | |
 | Starter kit | Plus next steps: `_brand.yml`, publishing |
-| Questions · Thank you! | |
 
 ### 12:15–12:30 · Buffer
 
