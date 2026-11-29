@@ -10,13 +10,13 @@ metadata-files:
 
 ## Which stage failed?
 
-| Stage | Who does it | Typical error |
-|---|---|---|
-| Read the YAML | Quarto | `YAMLException: bad indentation` |
-| Run the code | `knitr` or Jupyter | `there is no package called ...`, `No such file or directory` |
-| Make the output | Pandoc, Typst | `Unable to resolve crossref` (a warning) |
+Rendering happens in three stages. The error tells you which one broke:
 
-The message tells you the stage, the file and usually the line.
+1. **Reading the YAML** (Quarto): `YAMLException`
+2. **Running the code** (R): `Error in ...`
+3. **Making the output** (Pandoc): usually a `WARNING`
+
+Then look for the file name and line number.
 
 ## Reading a YAML error
 
@@ -122,15 +122,16 @@ quarto check
 - **Windows paths:** use `/`, not `\`
 - **Warnings, not errors:** `?@fig-...` in the output means a label is missing its `fig-` prefix
 
-## A routine
+## Debugging steps
 
-1. Render
-2. Read the error: which stage, which line?
-3. Change **one** thing
-4. Render again
+1. **Render** and read the message from the top, not the stack trace
+2. **Find the stage:** YAML, code or output?
+3. **Find the line:** the message gives a line number or a cell label
+4. **Change one thing** and render again
+5. **Still stuck?** Run `quarto check`, or paste the error into a search engine (or an AI)
 
 ::: notes
-The same loop the AI should follow in session 2, and the one you use to check it.
+The same loop the AI should follow in session 2, and the one you use to check its work.
 :::
 
 # Your turn {background-color="#CCDA51"}

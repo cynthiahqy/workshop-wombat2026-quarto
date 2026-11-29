@@ -82,14 +82,14 @@ On the day: arrive 08:30 for drop-in setup help.
 
 | Slide | Do |
 |---|---|
-| Which stage failed? | YAML → code → output |
+| Which stage failed? | Three stages, one line each: YAML, code, output |
 | Reading a YAML error | Line:column, ignore the stack trace |
 | YAML validation | Invalid vs valid |
 | Reading a code error | Cell label and lines |
 | Paths are relative to the `.qmd` | |
 | `quarto check` | When nothing renders |
 | Other gotchas | Cloud drives (Dropbox!), Windows paths, warnings |
-| A routine | Render, read, change one thing, render |
+| Debugging steps | Render, find the stage, find the line, change one thing, still stuck? |
 | Exercise 1.3 | **Your turn** (8 min) |
 
 **Exercise 1.3 answers** (all tested with Quarto 1.10 and R):
