@@ -20,7 +20,7 @@ Who is this site for? What do they want to know?
 | `report.qmd` | Report | My report from session 1 |
 | `TODO.qmd` | TODO | One question about the data, answered with a figure |
 
-Question ideas: Which countries give Australia the most points? Do juries and televoters agree? Does running order matter? Do host countries do better?
+Question ideas: Which countries give Australia the most points? Do juries and televoters agree? How have points totals changed over time? Do host countries do better?
 
 ## Navigation
 

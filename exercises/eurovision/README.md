@@ -1,6 +1,6 @@
 # Eurovision: your project for both sessions
 
-- `report.qmd`: Australia vs Germany at Eurovision. You edit this in session 1.
+- `report.qmd`: exploring Eurovision finals. You edit this in session 1.
 - `data/eurovision.csv`: contest entries and results, 1956–2022
 - `data/eurovision-votes.csv`: country-to-country votes, 1975–2022
 - `data/README.md`: data dictionary. Give it to the AI in session 2.

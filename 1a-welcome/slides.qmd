@@ -126,6 +126,6 @@ Show how to open the slides full screen and use the sidebar.
 - Session 2: AI helps you turn it into a small website
 
 ::: notes
-Australia has competed since 2015 (2nd in 2016); Germany is in the Big Five and often finishes near last.
+The report explores every Eurovision final since 1956: winners, and whether running order matters. Plots are for exploring, not final answers.
 Everyone uses the same data, so we can compare outputs.
 :::

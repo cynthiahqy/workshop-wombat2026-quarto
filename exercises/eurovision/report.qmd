@@ -1,5 +1,5 @@
 ---
-title: "Douze Points? Australia and Germany at Eurovision"
+title: "Douze Points? Exploring Eurovision finals"
 author: "Your name"
 date: today
 format: html
@@ -17,7 +17,7 @@ finals <- eurovision |>
 
 ## Introduction
 
-The Eurovision Song Contest has run almost every year since 1956. Australia has competed since 2015. Germany is one of the "Big Five" countries that qualify for the final automatically.
+The Eurovision Song Contest has run almost every year since 1956. In the final, countries perform one after another, then everyone votes.
 
 This report uses data on `r n_distinct(finals$year)` finals from TidyTuesday.
 
@@ -35,19 +35,21 @@ finals |>
   knitr::kable(col.names = c("Year", "Country", "Artist", "Song", "Points"))
 ```
 
-## Australia vs Germany
+## Running order and final rank
+
+Does it matter when you perform?
 
 ```{r}
 #| label: fig-ranks
-#| fig-cap: "Final placing of Australia and Germany since 2015 (1 = winner)."
-#| fig-alt: "Line chart of final rank by year for Australia and Germany from 2015 to 2022. Australia mostly places in the top 10, while Germany often finishes near last."
+#| fig-cap: "Final rank by running order, Eurovision finals 1956–2022."
+#| fig-alt: "Scatterplot of final rank against running order for every entry in a Eurovision final from 1956 to 2022, coloured by year. Points cover the whole range. Later contests have more entries, so their points reach higher running orders and lower ranks."
 finals |>
-  filter(artist_country %in% c("Australia", "Germany"), year >= 2015) |>
-  ggplot(aes(year, rank, colour = artist_country)) +
-  geom_line() +
-  geom_point(size = 3) +
+  ggplot(aes(running_order, rank, colour = year)) +
+  geom_jitter(width = 0.25, height = 0.25, alpha = 0.6) +
   scale_y_reverse() +
-  labs(x = NULL, y = "Final rank", colour = NULL) +
+  scale_colour_viridis_c() +
+  labs(x = "Running order (1 = performed first)",
+       y = "Final rank (1 = winner)", colour = "Year") +
   theme_minimal()
 ```
 
@@ -55,4 +57,4 @@ finals |>
 
 ## Conclusion
 
-<!-- Exercise 1.2: write two sentences. Who does better, and why might that be? -->
+<!-- Exercise 1.2: write two sentences. What do you notice in the figure? What would you look at next? -->

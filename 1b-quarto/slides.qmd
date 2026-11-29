@@ -159,8 +159,8 @@ eurovision <- read_csv("data/eurovision.csv")
 ## Introduction
 
 The Eurovision Song Contest has run
-almost every year since 1956.
-Australia has competed since 2015.
+almost every year since 1956. In the final,
+countries perform one after another.
 ````
 
 -   **Metadata:** an (optional) YAML header
@@ -497,8 +497,8 @@ Typst is bundled, fast, and easy to customise. Use LaTeX when a journal template
 
 ```{{r}}
 #| label: fig-ranks
-#| fig-cap: "Final placing since 2015."
-#| fig-alt: "Line chart of final rank by year ..."
+#| fig-cap: "Final rank by running order."
+#| fig-alt: "Scatterplot of final rank against running order ..."
 #| echo: false
 ```
 
