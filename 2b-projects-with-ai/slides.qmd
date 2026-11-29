@@ -16,7 +16,30 @@ Models learn Quarto from old examples: R Markdown `output:`, options that change
 - Current docs for AI: [quarto.org/llms.txt](https://quarto.org/llms.txt)
 - Posit's Quarto skills: [github.com/posit-dev/skills](https://github.com/posit-dev/skills/tree/main/quarto)
 
+## AGENTS.md gives instructions
+
+Put an `AGENTS.md` file inside your project folder to tell AI agents what the folder is for.
+
+```{.markdown filename="AGENTS.md"}
+This is a Quarto project.
+
+- Render with `quarto render`. Preview with `quarto preview`.
+- Content lives in `.qmd` files. Don't edit `_quarto.yml` styling unless asked.
+- Data: `data/`. Read-only.
+- References: `references.bib`. Only cite existing keys.
+```
+
+- The agent reads it every time it starts
+- Web chat: paste it at the top of your first message
+
+::: notes
+Copy from starter-kit/AGENTS.md. Works with any coding agent: the prompts say "Read AGENTS.md". Claude Code users who want it loaded automatically can add a CLAUDE.md with the line @AGENTS.md.
+:::
+
 ## Skills contain reusable instructions
+
+* `AGENTS.md` Instructions file is always read.
+* Skills are loaded (based on description) when the task needs it.
 
 ```markdown
 ---
@@ -29,11 +52,14 @@ description: Use when writing or editing Quarto documents.
 - Only cite keys that exist in references.bib.
 ```
 
-::: notes
-YAML + Markdown: participants know this format now.
-Instructions file = always read. Skill = loaded when the task needs it.
-Install Posit's skills: `npx skills add posit-dev/skills` (any agent), or Claude Code `/plugin marketplace add posit-dev/skills`. Web chat: download SKILL.md and attach it.
-:::
+## Accessing and installing skills
+
+To use skills, you need to make them available to your coding agent:
+
+* Install Posit's skills: `npx skills add posit-dev/skills` (any agent), or Claude Code `/plugin marketplace add posit-dev/skills`. 
+* Web chat: include a link to <https://github.com/posit-dev/skills/tree/main/quarto/quarto-authoring> in your chat.
+
+Try asking in chat for answers to Quarto questions without linking to docs or skills, and you'll notice they won't do very well.
 
 ## Projects need plans
 
@@ -67,28 +93,7 @@ Here's a sample plan for a website around the eurovision report.
 Template: exercises/eurovision/add-later/plan.md. Five minutes of planning saves twenty minutes of undoing.
 :::
 
-
-## AGENTS.md
-
-Put an `AGENTS.md` file inside your project folder to tell AI agents what the folder is for.
-
-```{.markdown filename="AGENTS.md"}
-This is a Quarto project.
-
-- Render with `quarto render`. Preview with `quarto preview`.
-- Content lives in `.qmd` files. Don't edit `_quarto.yml` styling unless asked.
-- Data: `data/`. Read-only.
-- References: `references.bib`. Only cite existing keys.
-```
-
-- The agent reads it every time it starts
-- Web chat: paste it at the top of your first message
-
-::: notes
-Copy from starter-kit/AGENTS.md. Works with any coding agent: the prompts say "Read AGENTS.md". Claude Code users who want it loaded automatically can add a CLAUDE.md with the line @AGENTS.md.
-:::
-
-## Prompting for a plan {.smaller}
+## Prompts for a plan {.smaller}
 
 Your results will different depending on the model you use, and how much information you provide. It can be useful to provide templates
 

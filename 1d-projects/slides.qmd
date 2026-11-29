@@ -79,7 +79,9 @@ If short on time: show these slides, skip exercise 1.4. Everyone copies add-late
 
 ## Exercise 1.4: make it a project {.task}
 
-1. Copy `add-later/_quarto.yml` into `exercises/eurovision/`
+In Positron: **File → Open Folder** → `exercises/eurovision`
+
+1. Move `add-later/_quarto.yml` into `/_quarto.yml`
 2. Run `quarto preview` (no file name)
 3. Change the title in `_quarto.yml` and watch the site update
 
@@ -91,7 +93,7 @@ If short on time: show these slides, skip exercise 1.4. Everyone copies add-late
 - Change options in YAML and in code cells
 - Read an error, find the line, and fix it yourself
 
-## Next: the AI writes, you check
+**Next: the AI writes, you check**
 
 ::: notes
 Bridge to session 2: AI can write all of this for you. Everything from this session is how you check what it wrote.
