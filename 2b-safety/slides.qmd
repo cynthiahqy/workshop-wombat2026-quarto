@@ -45,6 +45,26 @@ exercises/
 - Something went wrong? Copy the file back
 - See what changed: the agent lists its edits; in Positron, right-click two files → **Select for Compare** / **Compare with Selected**
 
+## Aside: what is git?
+
+**Git** is version control: "save a copy", but built in and tidy.
+
+::: incremental
+- A **commit** is a snapshot of your whole project folder, with a message saying what changed
+- **Diff**: see exactly which lines changed since the last snapshot
+- **Restore**: go back to any snapshot
+- Time travel with messages, not just timestamps
+:::
+
+. . .
+
+**GitHub** is a website for storing and sharing git projects. You don't need it today.
+
+::: notes
+For anyone who hasn't used git. Positron's Source Control panel (left sidebar) shows the same changes without the terminal.
+Adapted from the AEA "Git and GitHub" aside.
+:::
+
 ## Stretch: git as your undo button
 
 ```bash

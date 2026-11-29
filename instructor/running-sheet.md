@@ -152,6 +152,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Web chat vs coding agent | Sees / runs / changes |
 | Ground rules | Project folder, read approvals, no sensitive data, no secrets |
 | Save a copy before you ask | Show "Select for Compare" in Positron |
+| Aside: what is git? | One minute for anyone new to git: commit, diff, restore. GitHub not needed |
 | Stretch: git | Only for those who have it |
 | The loop | Same as the session 1 routine, plus a check and a way back |
 | Exercise 2.1 | **Your turn** (3 min): copy the folder, start the agent inside it |
