@@ -6,38 +6,56 @@ metadata-files:
   - ../_slides.yml
 ---
 
-# What an agent can do
+# What the AI can see and do
 
-## What an agent can read, run and change
+## Web chat vs coding agent
+
+| | Web chat | Coding agent |
+|---|---|---|
+| **Sees** | What you paste or upload | Every file in the folder you start it in |
+| **Runs** | Nothing on your computer | Commands: `quarto render`, installs, deletes |
+| **Changes** | Nothing; you copy its answer in | Files in your project |
 
 ::: notes
-TODO: files in the project folder (and possibly beyond), shell commands (`quarto render`, installs), edits to any file. Show the permission prompt in the chosen agent.
+Both send what they see to a model provider. That's the data question, not just the permissions question.
 :::
 
-## Ground rules: permissions, data, secrets
+## Ground rules
+
+- **Start in the project folder**, never your home folder
+- **Read before you approve:** keep approvals on; say no to installs and deletes you didn't ask for
+- **No sensitive data:** no personal, confidential or unpublished data in anything the AI can see
+- **No secrets:** API keys and passwords stay out of the project
 
 ::: notes
-TODO:
-- Start in a project folder, not your home directory
-- Approve commands; don't auto-approve installs or deletes
-- No sensitive data: an agent or a web chat sends what it sees to a model provider
-- Keep secrets (API keys, `.env`) out of the project
+Codex and Claude Code both ask before editing files or running commands by default. Leave it that way today.
 :::
 
 # A way back
 
 ## Save a copy before you ask
 
-::: notes
-Copy the project folder (`my-report/` → `my-report-v1/`) before each big ask. If it goes wrong, go back to the copy.
-Seeing what changed: agents show each edit before applying it; Positron's explorer can compare two files ("Select for Compare").
-:::
+```
+exercises/
+├── my-report/        # the AI works here
+└── my-report-v1/     # your copy: don't touch
+```
+
+- Copy the folder before each big ask
+- Something went wrong? Copy the file back
+- See what changed: the agent lists its edits; in Positron, right-click two files → **Select for Compare** / **Compare with Selected**
 
 ## Stretch: git as your undo button
 
-::: notes
-For people who have git: `git init`, commit before you ask, `git diff` after, `git restore` to undo. No GitHub needed.
-:::
+```bash
+git init                 # once, in the project folder
+git add -A && git commit -m "before the AI"
+# ... ask the AI ...
+git diff                 # what changed?
+git restore .            # throw it all away
+```
+
+No GitHub needed. Coding agents work best in a git folder.
 
 ## The loop
 
@@ -50,3 +68,9 @@ For people who have git: `git init`, commit before you ask, `git diff` after, `g
 ::: notes
 Same as the session 1 routine, plus a check and a way back. You review the changes, not the conversation.
 :::
+
+## Exercise 2.1: save a copy {.task}
+
+1. Copy your report folder: `my-report/` → `my-report-v1/`
+2. Agent users: start the agent **inside** `my-report/`
+3. *Stretch:* `git init` and a first commit

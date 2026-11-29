@@ -7,7 +7,8 @@ metadata-files:
 
 ## What we built
 
-Session 1: a report you can render, edit and fix yourself. Session 2: an agent turned it into a small website, and you checked its changes and know how to go back.
+- **Session 1:** a report you can render, edit and fix yourself
+- **Session 2:** AI turned it into a small website, and you checked its changes and know how to go back
 
 ## Four layers to take home
 
@@ -15,21 +16,29 @@ Session 1: a report you can render, edit and fix yourself. Session 2: an agent t
 |---|---|---|
 | Content | `.qmd` | writes only this |
 | Style | `format:`, `_brand.yml` | never touches it |
-| Structure | `_quarto.yml`, includes | edits one file at a time |
-| Instructions | skills, project instructions | follows your rules |
+| Structure | `_quarto.yml` | adds one page at a time |
+| Instructions | plan, project instructions, skills | follows your rules |
 
 ## Checklist
 
 - Ask for Quarto source, not finished files
-- Numbers from code, references from a checked `.bib`
+- Plan first; write your rules once
+- Save a copy (or commit) before you ask
+- Render, read, repeat
+- Check what changed: numbers from code, real options, real references
 - Built-in YAML first, then a vetted extension, then custom code
-- Save a copy (or commit) before you ask; render, read, repeat; check what changed
-- Write your rules once as a skill
 
 ## Starter kit
 
+[`starter-kit/`](https://teaching.cynthiahqy.com/quarto-ai/starter-kit/README.md): preferences skill, `CLAUDE.md`, web chat prompt template, checklist
+
+Next steps:
+
+- Brand your site with [`_brand.yml`](https://quarto.org/docs/authoring/brand.html)
+- Publish it: [quarto.org/docs/publishing](https://quarto.org/docs/publishing/)
+
 ::: notes
-Point to starter-kit/ in the repo. TODO: QR code to workshop site.
+TODO: QR code to workshop site.
 :::
 
 ## Questions · Feedback · Thank you!

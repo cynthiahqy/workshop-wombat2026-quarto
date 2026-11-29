@@ -1,22 +1,42 @@
 ---
 title: "Build the website"
-subtitle: "Agents work on projects, not documents"
+subtitle: "AI works best on projects, not single documents"
 format: revealjs
 metadata-files:
   - ../_slides.yml
 ---
 
-# Agents work on projects
+# Websites are projects
 
 ## Why a project?
 
-- The agent edits **one file**, not the whole document
-- It **extends** the project rather than regenerating it
-- `_quarto.yml` is a map of the project, for you and for the agent
+- The AI adds **one page**, instead of rewriting a long document
+- Shared settings live in one place, `_quarto.yml`, so every page looks the same
+- `_quarto.yml` is a map of the project, for you and for the AI
+
+## Anatomy of a website
+
+::: {layout-ncol="2"}
+```
+my-report/
+├── _quarto.yml
+├── index.qmd
+├── report.qmd
+├── votes.qmd
+├── references.bib
+├── data/
+└── _site/        # the rendered website
+```
+
+- `_quarto.yml`: project, website and shared options
+- One `.qmd` per page
+- `data/`, images, `.bib`: everything the pages need
+- `_site/`: output, ready to publish
+:::
 
 ## `_quarto.yml`
 
-```yaml
+```{.yaml filename="_quarto.yml"}
 project:
   type: website
 
@@ -24,27 +44,48 @@ website:
   title: "Douze Points"
   navbar:
     left:
-      - index.qmd
-      - report.qmd
-  search: true
+      - href: index.qmd
+        text: Home
+      - href: report.qmd
+        text: Report
+      - href: votes.qmd
+        text: Votes
+
+format:
+  html:
+    toc: true
 ```
 
 ::: notes
-Recap from session 1 (or first look, if we skipped it). Adapt from AEA 2023 02c-websites-pt1.
+The two things the AI must change when it adds a page: a new .qmd, and the navbar. Check both.
 :::
+
+## Prompting for a website
+
+**Coding agent:**
+
+> Read plan.md and AGENTS.md. Build the website in the plan. Render with `quarto render` and fix any errors. Don't change report.qmd.
+
+**Web chat:** paste the plan, instructions and preferences skill, then:
+
+> Write index.qmd, votes.qmd and the changes to _quarto.yml for the website in this plan. Return only the files.
+
+Then: save the files, `quarto preview`, paste errors back.
 
 # Your turn {background-color="#CCDA51"}
 
-## Exercise 2.1: build the website {.task}
+## Exercise 2.3: build the website {.task}
 
-1. Save a copy of your folder (stretch: commit)
-2. Ask the agent to build the site from your plan: a home page, the report, and one new page answering a question about your data
-3. Agent: watch it render and fix errors; approve commands one by one. Web chat: save the `.qmd` files it gives you, render, paste errors back
-4. Save another copy when it renders (stretch: commit)
+1. Ask the AI to build the site from your plan
+2. Agent: approve commands one by one. Web chat: save its files, render, paste errors back
+3. Render with `quarto preview`. Does every page open from the navbar?
+4. Save a copy when it renders
 
-*Finished early?* Ask for a dashboard page (`format: dashboard`).
+*Finished early?* Ask for a dashboard page (`format: dashboard`), or publish with [Netlify Drop](https://app.netlify.com/drop).
 
 ::: notes
-Give it the week's README (data dictionary) as context. Eurovision example: "Which countries give Australia the most points?" using eurovision-votes.csv.
-Fallback: exercises/demo-eurovision.
+25 minutes. Give it the week's README (data dictionary) as context.
+Eurovision example: "Which countries give Australia the most points?" using eurovision-votes.csv.
+Fallback: exercises/demo-eurovision + add-later/_quarto.yml.
+Netlify Drop: drag the _site folder in; link lasts 24 hours without an account.
 :::

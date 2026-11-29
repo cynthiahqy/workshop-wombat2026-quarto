@@ -9,42 +9,65 @@ bibliography: ../references.bib
 
 # What goes wrong
 
+## It renders. Is it right?
+
+A clean render means Quarto understood the file. It doesn't mean the content is correct.
+
 ## Known failure modes
 
-- **Outdated syntax:** R Markdown `output:` instead of `format:`, deprecated options like `highlight-style`
-- **Invented options:** YAML keys that don't exist
+- **Outdated syntax:** R Markdown `output: html_document` instead of `format: html`
+- **Invented options:** YAML keys that don't exist. Quarto often ignores them silently
 - **Typed numbers:** values written into the text instead of computed
-- **Fake references:** only about half of AI-written BibTeX entries fully correct [@rao2026bibtex]
-- **Workarounds:** custom JavaScript or CSS where a YAML option exists
+- **Wrong references:** only about half of AI-written BibTeX entries were fully correct [@rao2026bibtex]
+- **Workarounds:** custom CSS or JavaScript where a YAML option exists
 
 ::: notes
 Anecdote: while preparing this workshop, the AI I worked with guessed a paper title for a .bib entry. Checking against arXiv caught it.
-Preference order: built-in YAML option, then a vetted extension, then custom code.
 :::
+
+## Built-in first
+
+1. A built-in YAML option
+2. A vetted extension
+3. Custom code, as a last resort
+
+```yaml
+format:
+  html:
+    toc-location: left     # not 15 lines of CSS
+```
 
 ## See what changed
 
-::: notes
-TODO: the agent's list of edits, or compare a file with your saved copy (Positron: "Select for Compare"). Stretch: `git diff`. What to look for: new files, `<script>`, `include-in-header`, raw HTML, typed numbers, new `.bib` entries.
-Rule: use a fixed tool where one exists (Pandoc, a DOI lookup, Zotero). Save the AI for judgement calls.
-:::
+- **Agent:** read its list of edits before you approve
+- **Any tool:** compare a file with your saved copy (Positron: **Select for Compare**)
+- **Stretch:** `git diff`
+
+Look for: new files you didn't ask for, `<style>` or `<script>`, numbers in the text, new `.bib` entries, edits to files the plan said not to touch.
 
 ## Go back
 
 - Copy the file back from your saved folder
+- Or ask the AI to undo **one** change, and check it did
 
 Stretch, with git:
 
 ```bash
-git restore .          # throw away uncommitted changes
-git revert HEAD        # undo the last commit
+git restore votes.qmd   # throw away changes to one file
+git revert HEAD         # undo the last commit
 ```
 
 # Your turn {background-color="#CCDA51"}
 
-## Exercise 2.2: review and fix {.task}
+## Exercise 2.4: review and fix {.task}
 
-1. See what the AI changed
-2. Find one thing to fix: a typed number, an invented option, a workaround
-3. Fix it yourself, or ask the AI to; render
-4. Go back to your saved copy for one change, and check the site still renders (stretch: with git)
+1. Compare your site with your saved copy. What did the AI change?
+2. Check: numbers computed? Options real? References right? Files you said not to touch?
+3. Fix one problem yourself, or ask the AI to. Render.
+4. Go back to your saved copy for one change, and check the site still renders
+
+*Nothing to fix, or no site yet?* Use `exercises/review-practice/`: it has five problems.
+
+::: notes
+15 minutes. review-practice answers are in the running sheet.
+:::

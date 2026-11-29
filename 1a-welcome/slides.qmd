@@ -17,36 +17,40 @@ bibliography: ../references.bib
 - Research: generative AI and LLMs for data preparation and visualisation
 :::
 
-## Quick poll
+## About you
+
+- Name, and what you work on
+- R, Python, or neither?
+- One thing you'd like to make with Quarto
 
 ::: notes
-Hands up: R? Python? Neither?
-Check survey results beforehand. Who installed Codex or Claude Code?
+Small group: go round the room, 30 seconds each.
+Check the survey results beforehand: who uses which AI tools, who installed Codex or Claude Code.
 :::
 
 ## Setup check
 
+::: task
 - Quarto and Positron installed?
-- R or Python working?
-
-```bash
-quarto check
-quarto render exercises/demo-eurovision/report.qmd
-```
+- In a terminal: `quarto check`
+- Is R or Python found?
+:::
 
 ::: notes
-Everyone runs this now. Help with installs (R/Python, packages) here. Anyone still stuck: pair up or use the demo project.
+Everyone runs this now. Help with installs (R/Python, packages) here.
+`quarto check` lists Quarto, Pandoc, Typst, and whether it found R/knitr and Python/Jupyter.
+Anyone still stuck: pair up and keep fixing it during the first exercise.
 :::
 
 ## Today: two sessions
 
-| Session | You do | You leave with |
+| Session | You do | You leave able to |
 |---|---|---|
-| **1. Foundations** | Render, edit and debug Quarto yourself | A document you can edit and fix |
-| **2. AI assistance** | Build a small website with AI: web chat or a coding agent | Changes you have checked, and a way to undo them |
+| **1. Foundations** | Render, edit and debug Quarto yourself | Render a document, edit it and fix a basic error |
+| **2. AI assistance** | Build a small website with AI: web chat or a coding agent | Check its changes, and go back when needed |
 
 ::: {.small}
-Session 1 skills are what let you check the agent's work in session 2.
+Session 1 skills are what let you check the AI's work in session 2.
 :::
 
 ## One document, four layers
@@ -59,12 +63,26 @@ Session 1 skills are what let you check the agent's work in session 2.
 | **Instructions** | skills, project instructions | 2 |
 
 ::: notes
-The only four-layer slide in session 1: a map for the day. We come back to it properly at the start of session 2.
+The only four-layer slide in session 1: a map for the day. We come back to it at the start of session 2.
+:::
+
+## How we'll work
+
+- **My turn:** I show, you watch
+- **Our turn:** follow along on your laptop
+- **Your turn:** exercises
+
+Stuck at any point? Put your hand up.
+
+Slides, exercises and links: [🔗 teaching.cynthiahqy.com/quarto-ai](https://teaching.cynthiahqy.com/quarto-ai/)
+
+::: notes
+Show how to open the slides full screen and use the sidebar.
 :::
 
 ## Today's project: TidyTuesday + Quarto
 
-- Pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset
+- Pick any [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset, or use the Eurovision demo
 - Session 1: a report you can render, edit and fix yourself
 - Session 2: AI helps you turn it into a small website
 

@@ -8,20 +8,105 @@ metadata-files:
 
 # When it doesn't render
 
-## Read the error message
+## Which stage failed?
 
-::: notes
-TODO: screenshot of a real render error. Point out: which file, which line, which stage failed (YAML parse, code execution, Pandoc).
-Key message: the stage tells you where to look.
+| Stage | Who does it | Typical error |
+|---|---|---|
+| Read the YAML | Quarto | `YAMLException: bad indentation` |
+| Run the code | `knitr` or Jupyter | `there is no package called ...`, `No such file or directory` |
+| Make the output | Pandoc, Typst | `Unable to resolve crossref` (a warning) |
+
+The message tells you the stage, the file and usually the line.
+
+## Reading a YAML error
+
+```{.bash}
+ERROR: YAMLException: bad indentation of a mapping entry (7:4)
+
+ 4 | format:
+ 5 |   html:
+ 6 |     toc: true
+ 7 |    code-fold: true
+--------^
+```
+
+`(7:4)` = line 7, column 4. Ignore the stack trace below it.
+
+## YAML validation {.smaller}
+
+::: columns
+::: {.column width="50%"}
+**Invalid**
+
+```yaml
+format:html
+```
+
+No space after `:`
+
+```yaml
+format:
+html
+```
+
+Not indented
+
+```yaml
+format:
+  html:
+    toc: true
+   code-fold: true
+```
+
+Indented by 3, not 4
 :::
 
-## Three common breaks
+::: {.column width="50%"}
+**Valid**
 
-| Break | What you see | Where to look |
-|---|---|---|
-| YAML indentation | YAML parse error, line number | The header, the line above the one reported |
-| Missing package | `there is no package called ...` / `ModuleNotFoundError` | The setup cell; install it |
-| Bad path | `cannot open file` / `No such file or directory` | Paths are relative to the `.qmd` |
+```yaml
+format: html
+```
+
+```yaml
+format:
+  html: default
+```
+
+```yaml
+format:
+  html:
+    toc: true
+    code-fold: true
+```
+
+Two spaces per level
+:::
+:::
+
+## Reading a code error
+
+```{.bash}
+processing file: missing-package.qmd
+2/5 [setup]
+Error in `library()`:
+! there is no package called 'ggplot'
+
+Quitting from missing-package.qmd:6-11 [setup]
+```
+
+- `[setup]`: the label of the cell that failed
+- `6-11`: the lines of that cell
+- Python: look for the last line, e.g. `ModuleNotFoundError: No module named ...`
+
+## Paths are relative to the `.qmd`
+
+```r
+read.csv("data/eurovision.csv")   # looks next to the .qmd file
+```
+
+- Rendering runs from the folder the `.qmd` is in, not where your terminal is
+- `../` goes up one folder
 
 ## `quarto check`
 
@@ -29,9 +114,14 @@ Key message: the stage tells you where to look.
 quarto check
 ```
 
-::: notes
-Checks Quarto, Pandoc, Typst, R/knitr, Python/Jupyter. Use it when nothing renders, not when one file breaks.
-:::
+- Checks Quarto, Pandoc, Typst, and whether it can find R/knitr and Python/Jupyter
+- Use it when **nothing** renders, not when one file breaks
+
+## Other gotchas
+
+- **Cloud drives:** Dropbox, OneDrive or iCloud can lock files mid-render. Move the project to a local folder and try again
+- **Windows paths:** use `/`, not `\`
+- **Warnings, not errors:** `?@fig-...` in the output means a label is missing its `fig-` prefix
 
 ## A routine
 
@@ -41,19 +131,21 @@ Checks Quarto, Pandoc, Typst, R/knitr, Python/Jupyter. Use it when nothing rende
 4. Render again
 
 ::: notes
-The same loop the agent should follow in session 2, and the one you use to check it.
+The same loop the AI should follow in session 2, and the one you use to check it.
 :::
 
 # Your turn {background-color="#CCDA51"}
 
-## Exercise 1.2: fix the broken files {.task}
+## Exercise 1.3: fix the broken files {.task}
 
 In `exercises/debugging/`, make each file render:
 
 1. `broken-yaml.qmd`
-2. `missing-package.qmd`
-3. `bad-path.qmd`
+2. `missing-package.qmd` (Python: `missing-package-py.qmd`)
+3. `bad-path.qmd` (Python: `bad-path-py.qmd`)
+
+*Stretch:* `crossref.qmd` renders. What's wrong with it?
 
 ::: notes
-TODO: create exercises/debugging/ with the three broken files, R and Python versions.
+12 minutes. Answers are in the running sheet.
 :::

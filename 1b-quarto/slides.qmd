@@ -7,45 +7,118 @@ metadata-files:
 bibliography: ../references.bib
 ---
 
-# Things I've made with Quarto
+# What is Quarto?
 
-## One person, one tool, many outputs
+## Quarto ...
 
-::: notes
-TODO: screenshots, 1 slide each, about 5 minutes total. Candidates:
+is an open-source scientific and technical publishing system built on [Pandoc](https://pandoc.org/)
 
-- cynthiahqy.com: website and blog with _brand.yml
-- CV as HTML and PDF + typst-academicv extension
-- LMU StatProg course sites: slides, practicals, quizzes
-- posit::conf 2026 slides
-- Extensions: quarto-acmart, quarto-callouts-teachr, quarto-password
-- Templates: quarto-wiki-template, quarto-conf-scrapbook, quarto-replication-template
-- ggplot2-refactor-skill: an AI skill. Bridge to session 2.
+![Artwork from "Hello, Quarto" keynote by Julia Lowndes and Mine Çetinkaya-Rundel, presented at RStudio Conference 2022. Illustrated by Allison Horst.](images/horst_quarto_schematic.png){fig-alt="A schematic representing the multi-language input (e.g. Python, R, Observable, Julia) and multi-format output (e.g. PDF, html, Word documents, and more) versatility of Quarto." fig-align="center"}
+
+## Quarto ...
+
+is an open-source scientific and technical publishing system built on [Pandoc](https://pandoc.org/)
+
+::: incremental
+- is a command line tool that renders plain text (`.qmd`, `.md`, `.ipynb`) into HTML, PDF, Word, slides, websites, books and more
+- works in Positron, RStudio, VS Code, Jupyter, or any text editor
+- includes a [visual editor](https://quarto.org/docs/visual-editor/) if you prefer not to see the Markdown
 :::
 
-# How Quarto works
-
-## The pipeline
+## Things I've made: course sites
 
 ::: notes
-TODO: diagram. .qmd → knitr (R) / Jupyter (Python) runs code → .md → Pandoc → HTML / Typst / LaTeX / docx / revealjs.
-Adapt from BEX5482 01a-hello-quarto/slides.qmd.
-Key message: everything you write is plain text.
+TODO: screenshot + link. LMU StatProg course sites: slides, practicals, quizzes. Reused and updated every term.
+About 3 minutes for all three examples.
 :::
+
+## Things I've made: my CV
+
+::: notes
+TODO: screenshot + link. One source → HTML and PDF (typst-academicv extension). Update it without reformatting.
+:::
+
+## Things I've made: my website
+
+[cynthiahqy.com](https://www.cynthiahqy.com)
+
+::: notes
+TODO: screenshot. Website and blog, branded with _brand.yml.
+:::
+
+## More: the Quarto gallery
+
+[quarto.org/docs/gallery](https://quarto.org/docs/gallery/)
+
+```{=html}
+<iframe src="https://quarto.org/docs/gallery/" width="100%" height="500" style="border: 1px solid #123233;" title="Quarto gallery"></iframe>
+```
 
 # Render your first document
 
-## Anatomy of a `.qmd`
+## My turn: a tour of Quarto in Positron
 
 ::: notes
-YAML header, Markdown, code cells. Show the top of report.qmd, then render it live.
+Open the folder exercises/demo-eurovision in Positron (File > Open Folder).
+
+- Open report.qmd: YAML header, Markdown, code cells
+- Click Preview (or Cmd/Ctrl+Shift+K): renders and opens a preview pane
+- Change a word, save: the preview updates
+- Terminal: `quarto render report.qmd`, then `quarto preview report.qmd`
+- Show the rendered report.html next to report.qmd
+- Command palette: "Quarto: Edit in Visual Mode", then back to source
 :::
+
+## Rendering options
+
+1. Positron: the **Preview** button, or <kbd>Cmd/Ctrl + Shift + K</kbd>
+
+. . .
+
+2. In the terminal:
+
+```bash
+quarto render report.qmd               # defaults to html
+quarto render report.qmd --to typst    # PDF, no LaTeX needed
+quarto render report.qmd --to docx
+quarto preview report.qmd              # re-renders when you save
+```
+
+. . .
+
+3. In R: `quarto::quarto_render("report.qmd")`
+
+## Under the hood
+
+![Artwork from "Hello, Quarto" keynote by Julia Lowndes and Mine Çetinkaya-Rundel, presented at RStudio Conference 2022. Illustrated by Allison Horst.](images/horst_qmd_render_schema.png){fig-alt="A schematic representing rendering of Quarto documents from .qmd, to knitr or jupyter, to plain text markdown, then converted by pandoc into any number of output types including html, PDF, or Word document."}
+
+::: incremental
+- `knitr` (R) or Jupyter (Python) runs the code and writes a `.md` file
+- Pandoc turns the `.md` into HTML, Typst (PDF), Word, slides ...
+- Everything you write is plain text
+:::
+
+## Exercise 1.1: render your first document
+
+::: task
+1. In Positron, open the folder `exercises/demo-eurovision` (or `my-report`)
+2. Open `report.qmd` (R) or `report-py.qmd` (Python) and click **Preview**
+3. Change a sentence and save. Does the preview update?
+4. In the terminal, run `quarto render report.qmd`. Where did the output go?
+:::
+
+::: notes
+10 minutes. my-report users: set the file name in the setup cell first (see the README).
+:::
+
+# Anatomy of a `.qmd`
+
+## Basic components
 
 ````markdown
 ---
 title: "Douze Points?"
 format: html
-bibliography: references.bib
 ---
 
 ## Australia vs Germany
@@ -56,20 +129,50 @@ bibliography: references.bib
 ggplot(two, aes(year, rank, colour = artist_country)) + ...
 ```
 
-As @fig-ranks shows, ... [@tidytuesday2022eurovision]
+As @fig-ranks shows, ...
 ````
 
-## Code cells and `#|` options
+- **Metadata:** a YAML header between `---` lines
+- **Content:** Markdown text
+- **Code:** run by `knitr` (R) or Jupyter (Python)
 
-::: notes
-label, echo, include, fig-cap, fig-alt, tbl-cap. Same syntax for R and Python.
+## YAML metadata
+
+```yaml
+key: value
+```
+
+::: incremental
+- Controls options for the whole document: title, format, table of contents ...
+- No YAML header? Quarto uses the defaults
+- Options differ by format: HTML, PDF, Word
+- **Indentation matters!**
 :::
 
-## Cross-references, citations, inline code
+```yaml
+format:
+  html:
+    toc: true
+    code-fold: true
+```
 
-::: notes
-`@fig-`, `@tbl-`, `[@key]`; inline `` `r ...` `` / `` `{python} ...` ``.
-:::
+## Why YAML?
+
+So you don't have to type every option on the command line:
+
+```bash
+quarto render report.qmd --to html
+```
+
+. . .
+
+```bash
+quarto render report.qmd --to html -M toc:true -M code-fold:true
+```
+
+. . .
+
+Write it once in the YAML header instead.
 
 ## Change one line of YAML
 
@@ -83,18 +186,58 @@ format:
 ::: notes
 Live demo: render report.qmd to all three formats. Show them side by side.
 Typst is bundled, fast, and easy to customise. Use LaTeX when a journal template needs it.
-Adapt from BEX5482 01b-formats and AEA 2023 01c-articles.
 :::
+
+## YAML completion
+
+In Positron, start typing an option in the YAML header and press <kbd>Ctrl + Space</kbd> to see what's available.
+
+More options:
+
+- [HTML reference](https://quarto.org/docs/reference/formats/html.html)
+- [Typst reference](https://quarto.org/docs/reference/formats/typst.html)
+
+## Code cells and `#|` options
+
+```{{r}}
+#| label: fig-ranks
+#| fig-cap: "Final placing since 2015."
+#| fig-alt: "Line chart of final rank by year ..."
+#| echo: false
+```
+
+| Option | What it does |
+|---|---|
+| `label` | Names the cell. Start with `fig-` or `tbl-` to cross-reference it |
+| `fig-cap`, `fig-alt` | Caption and alt text |
+| `echo: false` | Hide the code, show the output |
+| `include: false` | Run the code, show nothing |
+
+Same syntax for R and Python.
+
+## Cross-references, citations, inline code
+
+| You write | You get |
+|---|---|
+| `@fig-ranks` | Figure 1 |
+| `[@tidytuesday2022eurovision]` | (Data Science Learning Community 2022) |
+| `` `r nrow(dat)` `` / `` `{python} len(dat)` `` | 1,500 |
+
+Numbers come from code, so they stay right when the data changes.
 
 # Your turn {background-color="#CCDA51"}
 
-## Exercise 1.1: practice {.task}
+## Exercise 1.2: practice {.task}
 
-In `exercises/my-report/`, with your TidyTuesday data:
+In `exercises/my-report/` (or `demo-eurovision/`):
 
-1. Render it
-2. Change YAML options: add `toc: true`, try `code-fold: true`
-3. Change code cells: fill in the figure, add `#| fig-cap` and `#| fig-alt`, try `#| echo: false`
-4. Refer to the figure in the text with `@fig-main`
+1. Change YAML options: add `toc: true`, try `code-fold: true`
+2. Change code cells: fill in the figure, add `#| fig-cap` and `#| fig-alt`, try `#| echo: false`
+3. Refer to the figure in the text with `@fig-main`
+4. Write two sentences under Conclusion. Render.
 
 *Stretch:* render to Typst (`--to typst`); cite your dataset; use inline code for one number.
+
+::: notes
+20 minutes. Walk round. Common slips: label without fig- prefix, YAML indentation (good lead-in to debugging).
+:::

@@ -10,31 +10,73 @@ metadata-files:
 
 ## Plan the website
 
+```{.markdown filename="plan.md"}
+## Pages
+
+| File        | Title  | What it shows                          |
+|-------------|--------|----------------------------------------|
+| index.qmd   | Home   | What the site is about, links to pages |
+| report.qmd  | Report | My report from session 1               |
+| votes.qmd   | Votes  | Who gives Australia the most points?   |
+
+## Rules
+
+- Don't edit report.qmd or anything in data/
+- Compute every number in a code cell
+```
+
 ::: notes
-TODO: audience, pages (home, report, one new page answering a question about the data), navigation. Write it down as a short plan file the agent reads.
+Template: exercises/my-report/add-later/plan.md. Five minutes of planning saves twenty minutes of undoing.
 :::
 
 ## Project instructions file
 
+```{.markdown filename="AGENTS.md (Codex) / CLAUDE.md (Claude Code)"}
+This is a Quarto project.
+
+- Render with `quarto render`. Preview with `quarto preview`.
+- Content lives in `.qmd` files. Don't edit `_quarto.yml` styling unless asked.
+- Data: `data/`. Read-only.
+- References: `references.bib`. Only cite existing keys.
+```
+
+- The agent reads it every time it starts
+- Web chat: paste it at the top of your first message
+
 ::: notes
-TODO: CLAUDE.md / AGENTS.md at the project root: your rules for this project. Show starter-kit/CLAUDE.md.
+Copy from starter-kit/CLAUDE.md.
 :::
 
-## Point the agent to current Quarto docs
+## Point the AI to current Quarto docs
+
+Models learn Quarto from old examples: R Markdown `output:`, options that changed.
 
 - Current docs for AI: [quarto.org/llms.txt](https://quarto.org/llms.txt)
 - Posit's Quarto skills: [github.com/posit-dev/skills](https://github.com/posit-dev/skills/tree/main/quarto)
 
+## A skill is a Markdown file
+
+```markdown
+---
+name: my-quarto-preferences
+description: Use when writing or editing Quarto documents.
+---
+
+- Put chunk options in `#|` comments.
+- Every figure needs a label, caption and alt text.
+- Only cite keys that exist in references.bib.
+```
+
 ::: notes
-Models learn Quarto from old examples. Point it at current docs instead of trusting what it remembers.
-A skill is a Markdown file the agent loads when the task needs it; the instructions file is always read.
-Install: Claude Code `/plugin marketplace add posit-dev/skills`; any agent `npx skills add posit-dev/skills`.
+YAML + Markdown: participants know this format now.
+Instructions file = always read. Skill = loaded when the task needs it.
+Install Posit's skills: `npx skills add posit-dev/skills` (any agent), or Claude Code `/plugin marketplace add posit-dev/skills`. Web chat: download SKILL.md and attach it.
 :::
 
-## Your turn: write the plan {.task}
+## Exercise 2.2: write the plan {.task}
 
-1. Write `plan.md`: audience, pages, navigation
-2. Add a project instructions file (start from `starter-kit/CLAUDE.md`)
-3. Save a copy of your folder (stretch: commit)
+1. Copy `add-later/plan.md` into your folder and fill it in
+2. Add a project instructions file: copy `starter-kit/CLAUDE.md` (Codex: rename to `AGENTS.md`)
+3. Save a copy of your folder
 
-*Web chat:* paste the plan, your preferences and the `quarto-authoring` skill into the chat instead.
+*Web chat:* keep the plan, instructions and `starter-kit/skills/my-quarto-preferences/SKILL.md` ready to paste.
