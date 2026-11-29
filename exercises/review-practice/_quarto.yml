@@ -1,0 +1,21 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - votes.qmd        # Python users: votes-py.qmd
+
+website:
+  title: "Douze Points"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: votes.qmd   # Python users: votes-py.qmd
+        text: Votes
+
+format:
+  html:
+    toc: true
+    toc-style: floating
+
+bibliography: references.bib

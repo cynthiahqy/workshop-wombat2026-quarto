@@ -20,7 +20,7 @@ The Eurovision Song Contest has run almost every year since 1956. Australia has 
 
 This report uses data on `r length(unique(finals$year))` finals from TidyTuesday.
 
-<!-- Exercise 1: cite the data source here using @tidytuesday2022eurovision -->
+<!-- Exercise 1.2: cite the data source here using @tidytuesday2022eurovision -->
 
 ## Recent winners
 
@@ -50,8 +50,8 @@ ggplot(two, aes(year, rank, colour = artist_country)) +
   theme_minimal()
 ```
 
-<!-- Exercise 1: refer to the figure and table in the text using @fig-ranks and @tbl-winners -->
+<!-- Exercise 1.2: refer to the figure and table in the text using @fig-ranks and @tbl-winners -->
 
 ## Conclusion
 
-<!-- Exercise 1: write two sentences. Who does better, and why might that be? -->
+<!-- Exercise 1.2: write two sentences. Who does better, and why might that be? -->

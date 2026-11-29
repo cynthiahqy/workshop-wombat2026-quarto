@@ -1,0 +1,12 @@
+---
+title: "Bad path"
+format: html
+---
+
+```{r}
+#| label: setup
+#| include: false
+eurovision <- read.csv("demo-eurovision/data/eurovision.csv")
+```
+
+The data has `r nrow(eurovision)` rows.

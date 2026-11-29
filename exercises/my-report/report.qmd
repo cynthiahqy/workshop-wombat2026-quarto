@@ -22,9 +22,9 @@ dat <- read.csv("data/YOUR-FILE.csv")
 
 ## Introduction
 
-<!-- Exercise 1:
-  - Say what the data is about in 2–3 sentences, and cite it (add an entry to references.bib first).
-  - Use inline code for at least one number, e.g. `r nrow(dat)` rows.
+<!-- Exercise 1.2:
+  - Say what the data is about in 2–3 sentences.
+  - Stretch: cite it (add an entry to references.bib first), and use inline code for one number.
 -->
 
 ## A table
@@ -44,8 +44,8 @@ knitr::kable(head(dat))
 # TODO: make a plot of your data
 ```
 
-<!-- Exercise 1: refer to the table and figure in the text using @tbl-summary and @fig-main -->
+<!-- Exercise 1.2: fill in the figure, add fig-cap and fig-alt, try echo: false, then refer to it here with @fig-main -->
 
 ## Conclusion
 
-<!-- Exercise 1: two sentences. What did you find? -->
+<!-- Exercise 1.2: two sentences. What did you find? -->

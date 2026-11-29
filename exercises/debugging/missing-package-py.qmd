@@ -1,0 +1,24 @@
+---
+title: "Missing package"
+format: html
+jupyter: python3
+---
+
+```{python}
+#| label: setup
+#| include: false
+import pandas as pd
+import matplotlib.pyplt as plt
+eurovision = pd.read_csv("../demo-eurovision/data/eurovision.csv")
+```
+
+## Entries per year
+
+```{python}
+#| label: fig-entries
+#| fig-cap: "Number of entries per year."
+#| fig-alt: "Bar chart of the number of Eurovision entries per year."
+counts = eurovision["year"].value_counts().sort_index()
+plt.bar(counts.index, counts.values)
+plt.show()
+```

@@ -24,7 +24,7 @@ The Eurovision Song Contest has run almost every year since 1956. Australia has 
 
 This report uses data on `{python} finals["year"].nunique()` finals from TidyTuesday.
 
-<!-- Exercise 1: cite the data source here using @tidytuesday2022eurovision -->
+<!-- Exercise 1.2: cite the data source here using @tidytuesday2022eurovision -->
 
 ## Recent winners
 
@@ -55,8 +55,8 @@ ax.legend(frameon=False)
 plt.show()
 ```
 
-<!-- Exercise 1: refer to the figure and table in the text using @fig-ranks and @tbl-winners -->
+<!-- Exercise 1.2: refer to the figure and table in the text using @fig-ranks and @tbl-winners -->
 
 ## Conclusion
 
-<!-- Exercise 1: write two sentences. Who does better, and why might that be? -->
+<!-- Exercise 1.2: write two sentences. Who does better, and why might that be? -->

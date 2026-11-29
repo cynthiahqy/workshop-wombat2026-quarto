@@ -1,0 +1,16 @@
+---
+title: "Douze Points?"
+author: "Your name"
+format:
+  html:
+    toc: true
+   code-fold: true
+---
+
+## Introduction
+
+This file has no code. If it doesn't render, the problem is in the YAML header at the top.
+
+## Something to put in the table of contents
+
+Once it renders, check that the table of contents appears.

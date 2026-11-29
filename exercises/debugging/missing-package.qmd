@@ -1,0 +1,22 @@
+---
+title: "Missing package"
+format: html
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(ggplot)
+eurovision <- read.csv("../demo-eurovision/data/eurovision.csv")
+```
+
+## Entries per year
+
+```{r}
+#| label: fig-entries
+#| fig-cap: "Number of entries per year."
+#| fig-alt: "Bar chart of the number of Eurovision entries per year."
+ggplot(eurovision, aes(year)) +
+  geom_bar() +
+  theme_minimal()
+```

@@ -1,0 +1,17 @@
+---
+title: "Douze Points"
+---
+
+<style>
+#TOC { position: fixed; left: 1rem; top: 6rem; width: 14rem; }
+</style>
+
+Who gives Australia points at Eurovision? This site uses data from TidyTuesday [@tidytuesday2022eurovision].
+
+## About the data
+
+Votes from every final since 1975, by country, jury and televote.
+
+## Pages
+
+- [Votes](votes.qmd): which countries give Australia the most points

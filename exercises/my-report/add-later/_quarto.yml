@@ -1,4 +1,4 @@
-# Exercise 3: copy this file into your project folder to make it a website.
+# Exercise 1.4 (or session 2): copy this file into your report folder to make it a website.
 # Keep only the report file for your language (report.qmd OR report-py.qmd),
 # otherwise Quarto will try to render both.
 project:
@@ -10,7 +10,7 @@ website:
     left:
       - href: report.qmd            # Python users: report-py.qmd
         text: Report
-      # TODO (exercise): add your slides and any new pages
+      # Session 2: add any new pages here
   search: true
 
 format:

@@ -1,6 +1,6 @@
 # Your TidyTuesday report
 
-All morning you'll build a report on a [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset of your choice: first a document, then PDF, Word and slides, then a small website, and finally you'll extend it with AI.
+You'll build a report on a [TidyTuesday](https://github.com/rfordatascience/tidytuesday) dataset of your choice. In session 1 you render it, edit it and fix it yourself. In session 2, AI helps you turn it into a small website.
 
 ## 1. Pick a dataset
 
@@ -39,7 +39,7 @@ import pandas as pd
 pd.read_csv("PASTE-CSV-URL").to_csv("data/my-data.csv", index=False)
 ```
 
-Also save the week's README as `data/README.md`. It's the perfect context to give a coding agent in session 2.
+Also save the week's README as `data/README.md`. It's the perfect context to give the AI in session 2.
 
 ## 3. Set up the template
 
@@ -48,7 +48,8 @@ Also save the week's README as `data/README.md`. It's the perfect context to giv
 
 ## Files
 
-- `report.qmd` / `report-py.qmd`: your report (exercise 1)
-- `references.bib`: add your dataset's entry (exercise 1)
-- `add-later/_brand.yml`: copy in for exercise 2
-- `add-later/_quarto.yml`: copy in for exercise 3
+- `report.qmd` / `report-py.qmd`: your report (exercises 1.1 and 1.2)
+- `references.bib`: add your dataset's entry (stretch, exercise 1.2)
+- `add-later/_quarto.yml`: copy in to make a website project (exercise 1.4, or session 2)
+- `add-later/plan.md`: plan for your website (exercise 2.2)
+- `add-later/_brand.yml`: optional, if you want to brand your site
