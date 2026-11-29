@@ -16,5 +16,5 @@ node_modules/
 *-set-up-a-workshop-repo-*
 *.jsonl
 
-# Built by make-zip.sh
+# Built by make-zip.py (pre-render)
 exercises.zip

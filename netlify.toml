@@ -1,2 +1,9 @@
+# Netlify builds the site from git: the plugin installs Quarto and runs `quarto render`.
+# _quarto.yml's pre-render step builds exercises.zip first.
+[build]
+  publish = "_site"
+
 [[plugins]]
-package = "@quarto/netlify-plugin-quarto"
+  package = "@quarto/netlify-plugin-quarto"
+  [plugins.inputs]
+    version = "1.10.18"
