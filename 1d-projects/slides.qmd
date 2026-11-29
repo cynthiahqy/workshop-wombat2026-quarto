@@ -98,5 +98,5 @@ In Positron: **File → Open Folder** → `exercises/eurovision`
 
 ::: notes
 Bridge to session 2: AI can write all of this for you. Everything from this session is how you check what it wrote.
-Break: 15 minutes. Anyone with a coding agent installed: check it starts.
+Break: 30 minutes, back at 11:00. Anyone with a coding agent installed: check it starts.
 :::

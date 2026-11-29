@@ -125,17 +125,17 @@ Always show the slides (about 5 min): session 2 relies on them. Skip exercise 1.
 |---|---|
 | What you can do now | Ends with "Next: the AI writes, you check": bridge to session 2. Agent users: check it starts during the break |
 
-### 10:30–10:45 · Break
+### 10:30–11:00 · Break
 
 Help anyone with agent installs.
 
 ---
 
-## Session 2: Quarto accelerated with AI (10:45–12:15)
+## Session 2: Quarto accelerated with AI (11:00–12:30)
 
-Times are approximate, with about 15 minutes of slack spread through. Everyone works at their own level: web chat, or Codex / Claude Code.
+Times are approximate. There's no buffer after the wrap-up any more (the break is 30 minutes), so the slack is inside `2b`: cut "Build your own Quarto project" first. Everyone works at their own level: web chat, or Codex / Claude Code.
 
-### 10:45–11:10 · Working with AI · `2a-working-with-ai`
+### 11:00–11:25 · Working with AI · `2a-working-with-ai`
 
 #### Why Quarto with AI? (about 8 min)
 
@@ -160,7 +160,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | See what changed | Compare with the original from `exercises.zip` (Positron "Select for Compare") |
 | Go back | Copy the original file back from a fresh download; or `git restore` |
 
-### 11:10–12:10 · Quarto projects with AI · `2b-projects-with-ai`
+### 11:25–12:25 · Quarto projects with AI · `2b-projects-with-ai`
 
 #### Context and plans (about 12 min)
 
@@ -209,7 +209,7 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | `votes.qmd` YAML | `output: html_document` is R Markdown syntax; ignored | Delete it (format comes from `_quarto.yml`) |
 | `votes.qmd` text | Typed and wrong: "most points from the United Kingdom, a total of 142". Actual finals 2015–2022: Sweden 75, Poland 60, UK 59 | Inline code: `` `r by_country$from_country[1]` `` and `` `r by_country$points[1]` `` (`slice_max()` puts the top country first) |
 
-### 12:10–12:15 · Wrap-up · `2c-wrap-up`
+### 12:25–12:30 · Wrap-up · `2c-wrap-up`
 
 | Slide | Do |
 |---|---|
@@ -217,8 +217,6 @@ Times are approximate, with about 15 minutes of slack spread through. Everyone w
 | Four layers to take home | |
 | Checklist | Its "Save a copy (or commit)" is for their own projects; today we compared with a fresh download |
 | Starter kit | `AGENTS.md`, preferences skill, prompt template, checklist. More: Quarto/LaTeX gotchas skill, `_brand.yml` (and the brand.yml skill), publishing. Show the site URL so they can find it later |
-
-### 12:15–12:30 · Buffer
 
 ---
 

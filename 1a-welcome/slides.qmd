@@ -49,8 +49,8 @@ Anyone still stuck: pair up and keep fixing it during the first exercise.
 | Time | Session |
 |---|---|
 | 09:00–10:30 | **Session 1: Foundations.** Render, edit and debug Quarto documents yourself |
-| 10:30–10:45 | Break |
-| 10:45–12:15 | **Session 2: Quarto accelerated with AI.** Build a small website with AI, and check its changes |
+| 10:30–11:00 | Break |
+| 11:00–12:30 | **Session 2: Quarto accelerated with AI.** Build a small website with AI, and check its changes |
 
 ::: {.small}
 Session 1 skills are what let you check the AI's work in session 2.
