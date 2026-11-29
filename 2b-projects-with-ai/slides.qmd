@@ -197,6 +197,91 @@ When adding new things to a Quarto project, it's worth chatting with AI about im
 
 This helps keep your projects simple, since it's always better to use built in features, than let your coding agent reinvent the wheel.
 
+## Stay organised with modular includes
+
+As a project grows, the same content gets copied into many pages: setup code, a data note, an acknowledgement.
+
+::: incremental
+- `{{</* include _setup.qmd */>}}` is the same as pasting the text of `_setup.qmd` into the page
+- Edit the content once, in one file, and every page that includes it updates
+- Files that start with `_` aren't rendered as pages of their own
+- Works with any text file: `.qmd`, `.md`, `.txt`, even output from other software
+:::
+
+See [quarto.org: Includes](https://quarto.org/docs/authoring/includes.html)
+
+## Include in a page
+
+Add the shortcode where you want the content to appear:
+
+```{.markdown filename="report.qmd" code-line-numbers="5,11"}
+---
+title: "Douze Points? Exploring Eurovision finals"
+---
+
+{{</* include _setup.qmd */>}}
+
+## Recent winners
+
+...
+
+{{</* include _data-source.md */>}}
+```
+
+. . .
+
+Includes are pasted in *before* code runs, so `_setup.qmd` can hold the code cell that loads packages and data.
+
+## Other kinds of includes {.smaller}
+
+| To reuse... | Use | Example |
+|---|---|---|
+| Text and code cells | `include` shortcode | `{{</* include _setup.qmd */>}}` |
+| A script, shown with syntax highlighting | [`include-code-files`](https://github.com/quarto-ext/include-code-files) extension | ```` ```{.stata include="analysis.do"}``` ```` |
+| YAML options across documents | `metadata-files` | `metadata-files: [_slides.yml]` |
+| HTML or LaTeX in the page head or body | `include-in-header`, `include-before-body`, `include-after-body` | `include-in-header: _analytics.html` |
+
+. . .
+
+Shortcodes don't work inside code blocks, so to show a `.R`, `.py` or `.do` script you need the extension:
+
+```{.bash}
+quarto add quarto-ext/include-code-files
+```
+
+::: notes
+include-code-files is maintained by the Quarto team (quarto-ext). Extensions run code when you render, so only install ones you trust.
+This deck uses metadata-files: ../_slides.yml.
+More detail, including Stata examples: cynthiahqy.github.io/monash-quarto-aea (linked in the wrap-up).
+:::
+
+## Demo: split out repeated content {.task .smaller}
+
+:::: columns
+::: {.column width="50%"}
+**Coding agent**
+
+> Some pages in this project repeat the same content, like the setup code cell and the note about the data source. Move each repeated piece into its own file starting with `_` and replace the copies with `{{</* include */>}}` shortcodes. Render with `quarto render` and check every page still works.
+:::
+
+::: {.column width="50%"}
+**Web chat**
+
+Attach the Quarto skills, then:
+
+> Explain the different ways to include and reuse content in a Quarto project. For each one, say what it's for, show a short example, and say when I'd pick it over the others. Link to the quarto.org page for each.
+:::
+::::
+
+Coding agent check: new `_*.qmd` / `_*.md` files, one `include` per copy, and the pages look the same as before.
+
+Web chat check: does it match the last slide? Follow the links to confirm the options are real.
+
+::: notes
+Run on the website from the build demo: report.qmd and any new pages each load the data in a setup cell and say where the data came from.
+Good things to see: the agent asks or explains which pieces it chose; it doesn't move content that only appears once.
+:::
+
 ## A prompt template for web chat {.smaller}
 
 Attach the Quarto skills and the files the AI needs, then fill in the blanks:

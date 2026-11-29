@@ -38,6 +38,7 @@ More:
 - Brand your site with [`_brand.yml`](https://quarto.org/docs/authoring/brand.html), or let AI draft it with the [brand.yml skill](https://github.com/stephenturner/skill-brand-yml)
 - Publish it: [quarto.org/docs/publishing](https://quarto.org/docs/publishing/)
 - More hands-on practice: [Introduction to Quarto](https://academy.posit.co/introduction-to-quarto) (Posit Academy)
+- Includes, extensions and Stata code: [Advanced Quarto slides](https://cynthiahqy.github.io/monash-quarto-aea/) (Monash AEA workshop)
 - Skills for R: [Claude skills for R users](https://rworks.dev/posts/claude-skills-for-r-users/) (R Works)
 
 ::: notes
