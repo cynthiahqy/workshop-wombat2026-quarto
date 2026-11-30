@@ -5,6 +5,19 @@ metadata-files:
   - ../_slides.yml
 ---
 
+## Quarto, in summary
+
+An open-source publishing system that turns plain text and code into finished documents
+
+- **Write once:** text, code and YAML in a `.qmd`
+- **Render:** `knitr` or Jupyter runs the code, Pandoc makes the output
+- **Many formats:** HTML, PDF, Word, slides from the same source
+- **Scale up:** add a `_quarto.yml` and a folder becomes a website or book
+
+::: notes
+Call back to "Quarto ..." and "Under the hood" in 1b, and projects in 1d. About 1 minute.
+:::
+
 ## What we built
 
 - **Session 1:** a report you can render, edit and fix yourself
