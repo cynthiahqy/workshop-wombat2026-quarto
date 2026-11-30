@@ -73,3 +73,12 @@ format:
     toc: true
     code-copy: true
     code-overflow: wrap
+    include-in-header:
+      text: |
+        <script>
+          // The teaching.cynthiahqy.com proxy serves folder URLs without adding
+          // the trailing slash, which breaks relative links. Add it here.
+          if (/\/(quarto-ai|[12][a-f]-[^\/.]+)$/.test(location.pathname)) {
+            location.replace(location.pathname + "/" + location.search + location.hash);
+          }
+        </script>
