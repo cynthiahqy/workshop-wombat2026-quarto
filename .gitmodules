@@ -1,0 +1,3 @@
+[submodule "demo/eurovision"]
+	path = demo/eurovision
+	url = https://github.com/cynthiahqy/wombat2026-eurovision.git
